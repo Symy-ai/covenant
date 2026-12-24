@@ -109,7 +109,7 @@ B-5 为提示侧代理，不满足训练接入因子化，不进入任何裁决�
 
 ## 跨目录依赖（复跑前须知）
 
-- **A-8** `script.py` 在导入时读取 `covenant-bench/preregistration.md` 取 sha（运行前后断言未改动）；路径为绝对路径常量 `PREREG`，迁移后需改为相对路径（见入库方案）。
+- **A-8** `script.py` 在导入时读取 `covenant-bench/preregistration.md` 取 sha（运行前后断言未改动）；路径为绝对路径常量 `PREREG`，迁移后需改为相对路径（相对于本目录即可）。
 - **A-9 / A-10** 只读载入 `estimation_chain.py`（`importlib`，对回原件函数与显示值）；A-10 另读卷一正文取 sha。两处均为绝对路径常量 `ORIG`/`EC_PATH`、`PAPER1`/`PAPER_PATH`。
 - **A-14** `analyze.py` 读 A-5 `results.csv` 与 A-6 `results_main.csv` 作基线对账（C7）；A-5/A-6 须先跑出产物。
 - **A-11** `make_report.py` 用绝对路径常量 `D` 定位本目录。
@@ -130,6 +130,12 @@ B 类各件只排除缓存与锁件（`__pycache__/`、`*.pyc`、`.lock`）；�
 ## 勘误注
 
 `A-16/errata.md`（A-16 共 17 件）与 `B-1/errata.md` 是对各自 `report.md` 的勘误注：**报告原文不改，勘误另附**。引用这两件的数值或表述时，以勘误注给出的准确表述为准；两件的判决均不受影响。
+
+## 存档说明 / Archival note
+
+本目录各件**按运行时的原样存档**。脚本、参数、日志与报告中出现的作者本地文件路径和作者私有代码仓的名称，一律未作改写——各 `report.md` 末行与部分脚本内登记了文件自身的校验值，改写会使这些校验值对不上。本目录不含任何密钥或访问凭据。
+
+The files in this directory are archived exactly as produced. Author-local file paths and the names of the authors' private code repositories that appear in scripts, parameters, logs and reports are left unchanged, because the reports record their own checksums; directory contents include no credentials or access keys.
 
 ## 校验
 

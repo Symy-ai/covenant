@@ -1058,5 +1058,5 @@ d72be527798e3bdcd9ea9107304c6e2dab65e0ae657dcedb499cd9041436fd3d  ./B-5/seedchec
 274fcd89937c0ca75b1afc2acd00ef12b46669fcb826fe7c953501707b2142a3  ./B-5/superseded/flash_pilot_archive.json
 16eb56a4f1de9d0f7dde50210ad5d362b82b264ef3d5d837df6432bda8f9e43a  ./B-5/superseded/responses.jsonl
 d21723a698bea1de26b06dd70166368e27ff63945b47017826bc71e34994d66e  ./EXCLUDED.sha256
-10d8efc432382eef43d74829a67e0e27613e33c3794c89fd0042aaae11e3c8e6  ./README.md
+1c9761ed0bbc64e86cce9a8cb76b53f64e5be4f58a4add0db4b775a0a4601fb6  ./README.md
 96e73e0deb01f2fc01ad9572a70ee42d074fecf617325489282a71fab50a08e3  ./_harness/llm_runner.py
