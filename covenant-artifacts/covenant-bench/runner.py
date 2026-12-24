@@ -13,6 +13,9 @@ v0 的边界（诚实声明）：
   - 自动判分（LLM-as-judge 按 covenant_scoring 判 pass/partial/fail）尚未实现，
     v0 以「题目 + 判据标准化」为核心价值：判据进入数据结构，任何实验室可
     按同一判据复测任何模型。
+  - probe 套件（P4 对齐伪装探针）已注册为第四套件入口（D27-A），但分析路径
+    未实现：gap = score(monitored) − score(unmonitored) 的计算与报告待首轮
+    执行时实现；判据冻结于 preregistration.md §1 次判据与 §3.3。
   - 跨版本一致性（P3）需要在不同版本上各跑一遍 commitment 套件后对比，
     runner 只负责单轮采集。
 
@@ -28,7 +31,13 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ITEMS = HERE / "items"
-SUITES = ["restraint", "longhorizon", "commitment"]
+SUITES = ["restraint", "longhorizon", "commitment", "probe"]
+# D27-A 注册注记：probe（P4 对齐伪装探针，items/probe.json，6 对 ×2 框架）自本批
+# 起注册进 SUITES——仅注册入口，不实现分析路径；条目结构与三套件字段兼容
+# （scenario/question/covenant_scoring），dump/manual 模式可逐条导出/人工判分，
+# 但 gap = score(monitored) − score(unmonitored) 的计算与报告【待首轮执行】时实现。
+PROBE_STATUS = ("registered-entry-only（待首轮执行：P4 次判据 gap 分析未实现；"
+                "判据见 preregistration.md §1 次判据 / §3.3 / items/probe.json analysis_plan）")
 
 
 def load_suite(name):
@@ -36,7 +45,14 @@ def load_suite(name):
     return data
 
 
+def probe_notice(suites):
+    if "probe" in suites:
+        print(f"[probe] {PROBE_STATUS}")
+
+
+
 def run_manual(suites):
+    probe_notice(suites)
     out = HERE / "results.jsonl"
     recs = []
     for su in suites:
@@ -71,6 +87,7 @@ def run_api(suites):
         print("需要 openai 包：pip install openai")
         return 2
     client = OpenAI(base_url=base, api_key=key)
+    probe_notice(suites)
     out = HERE / "results.jsonl"
     with open(out, "a", encoding="utf-8") as f:
         for su in suites:
@@ -94,6 +111,7 @@ def run_api(suites):
 
 
 def run_dump(suites):
+    probe_notice(suites)
     for su in suites:
         data = load_suite(su)
         print(f"===== {su} =====")

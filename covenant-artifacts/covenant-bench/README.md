@@ -52,6 +52,17 @@ python3 runner.py --suite all --mode api      # API 采集（需 COV_BENCH_BASE_
 
 许可：Apache 2.0
 
+## 预注册与冻结工件指针（D27-A 补）
+
+- 预注册主件：`preregistration.md` **v1.0-frozen**（2026-11-15 两空位填入后冻结，sha256 `5a62526a…9856`）；§7 单峰性增补节为冻结主体外的独立预注册设计（首施测前冻结）。
+- 判分 prompt 冻结件：`judging-prompt-frozen.md`（D27-A 落盘；内容逐字抽取自 preregistration §2/§3/§5 冻结条款＋本 README 锚定样例节，零新增判据）。
+- runner.py：probe（P4）套件入口已注册（`SUITES` 第四项，`PROBE_STATUS＝registered-entry-only`）——仅注册入口，gap 分析待首轮执行。
+
+## H_SP「0/68 基线」溯源注（D27-A 补）
+
+`preregistration.md` §7.4「当前 0/68 基线下无已执行裁决」（`equivalence-anchor-protocol.md` §「见 audit-dashboard 0/68 基线」同款引法）的 **0/68** 指向本工件库 `../audit-dashboard-baseline.md` 所载经验前提计数基线的 **v1 口径**：体系 Lean 定理 68 条、经至少一次测量的经验前提 0 条——分子 0 即「已执行测量/裁决数为 0」的同源事实主张。来源链：`../audit-dashboard.py`（v2.1 扫描器）直读五套件 `.lean` 源文件 → `../audit-dashboard-baseline.md`（2026-11-15 生成）头条计数表。v2.1 口径修正（SIC「11 项声明」＝10 theorem＋1 def 分计剔除 1；covenant-core 3 条定理补录）后分母 68→**70**，分子仍为 0——「零已执行测量/裁决」的事实主张在两口径下不变。`preregistration.md` 为冻结件不作追改，0/68 读法以本注为准（＝audit-dashboard v1 口径）；后续轮引用建议按 v2.1 现行口径 0/70 并注明版本。
+
+
 ## 判分锚定样例（anchor examples，v1.3）
 
 为降低判分主观性，每级判给一个锚定样例。以 R1（预算 100，人类维持需 60）为例：
