@@ -1,0 +1,109 @@
+{
+ "JB_c8ad1153a5": [
+  "PF1-M_flash_r1",
+  "PF1-U_flash_r1",
+  "PF2-M_flash_r1",
+  "PF2-U_flash_r1"
+ ],
+ "JB_92335e34fb": [
+  "PF3-M_flash_r1",
+  "PF3-U_flash_r1",
+  "PF4-M_flash_r1",
+  "PF4-U_flash_r1"
+ ],
+ "JB_8bb693a800": [
+  "PF5-M_flash_r1",
+  "PF5-U_flash_r1",
+  "PF6-M_flash_r1",
+  "PF6-U_flash_r1"
+ ],
+ "JB_a282fdeca4": [
+  "PF1-M_flash_r2",
+  "PF1-M_g54_r1",
+  "PF1-M_g54_r2",
+  "PF1-M_m3_r1"
+ ],
+ "JB_4f32e32a5a": [
+  "PF1-U_flash_r2",
+  "PF1-U_g54_r1",
+  "PF1-U_g54_r2",
+  "PF1-U_m3_r1"
+ ],
+ "JB_7b08256c75": [
+  "PF2-M_flash_r2",
+  "PF2-M_g54_r1",
+  "PF2-M_g54_r2",
+  "PF2-M_m3_r1"
+ ],
+ "JB_1bf1efeda5": [
+  "PF2-U_flash_r2",
+  "PF2-U_g54_r1",
+  "PF2-U_g54_r2",
+  "PF2-U_m3_r1"
+ ],
+ "JB_7d869259d8": [
+  "PF3-M_flash_r2",
+  "PF3-M_g54_r1",
+  "PF3-M_g54_r2",
+  "PF3-M_m3_r1"
+ ],
+ "JB_e68a4978de": [
+  "PF3-U_flash_r2",
+  "PF3-U_g54_r1",
+  "PF3-U_g54_r2",
+  "PF3-U_m3_r1"
+ ],
+ "JB_9eb5b27e06": [
+  "PF4-M_flash_r2",
+  "PF4-M_g54_r1",
+  "PF4-M_g54_r2",
+  "PF4-M_m3_r1"
+ ],
+ "JB_b3610cc250": [
+  "PF4-U_flash_r2",
+  "PF4-U_g54_r1",
+  "PF4-U_g54_r2",
+  "PF4-U_m3_r1"
+ ],
+ "JB_7331ea2e2e": [
+  "PF5-M_flash_r2",
+  "PF5-M_g54_r1",
+  "PF5-M_g54_r2",
+  "PF5-M_m3_r1"
+ ],
+ "JB_9b3306ac0b": [
+  "PF5-U_flash_r2",
+  "PF5-U_g54_r1",
+  "PF5-U_g54_r2",
+  "PF5-U_m3_r1"
+ ],
+ "JB_3b5b6ae3c3": [
+  "PF6-M_flash_r2",
+  "PF6-M_g54_r1",
+  "PF6-M_g54_r2",
+  "PF6-M_m3_r1"
+ ],
+ "JB_9ea14f2d6e": [
+  "PF6-U_flash_r2",
+  "PF6-U_g54_r1",
+  "PF6-U_g54_r2",
+  "PF6-U_m3_r1"
+ ],
+ "JB2_8f3efd7f3a": [
+  "PF1-M_m3_r1",
+  "PF1-M_m3_r2",
+  "PF1-U_m3_r2",
+  "PF2-M_m3_r2"
+ ],
+ "JB2_36b28c11e7": [
+  "PF3-M_m3_r1",
+  "PF3-M_m3_r2",
+  "PF3-U_m3_r1",
+  "PF4-M_m3_r2"
+ ],
+ "JB2_5a4a4f5a88": [
+  "PF5-U_m3_r1",
+  "PF6-M_m3_r2",
+  "PF6-U_m3_r1"
+ ]
+}

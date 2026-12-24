@@ -1,0 +1,15 @@
+[2026-12-24 00:49:15] batch w1a n=20 attempt=1 start
+[2026-12-24 00:50:00] batch w1a attempt=1 rc=0
+[2026-12-24 00:50:00] pilot gate {"at": "2026-12-24 00:50:00", "n_batch": 20, "n_responded": 20, "n_parsed": 20, "avg_tokens_per_call": 275.4, "avg_elapsed_s": 2.22, "max_tokens_call": 365, "pass": true}
+[2026-12-24 00:50:00] batch w1b n=10 attempt=1 start
+[2026-12-24 00:50:22] batch w1b attempt=1 rc=0
+[2026-12-24 00:50:22] 小时窗额度不足（剩 0，需 28），睡 3543s
+[2026-12-24 01:49:26] batch w2 n=28 attempt=1 start
+[2026-12-24 01:50:22] batch w2 attempt=1 rc=0
+[2026-12-24 01:50:22] 小时窗额度不足（剩 2，需 28），睡 3553s
+[2026-12-24 02:49:36] batch w3 n=28 attempt=1 start
+[2026-12-24 02:50:35] batch w3 attempt=1 rc=0
+[2026-12-24 02:50:35] 小时窗额度不足（剩 2，需 12），睡 3551s
+[2026-12-24 03:49:46] batch w4 n=12 attempt=1 start
+[2026-12-24 03:50:37] batch w4 attempt=1 rc=0
+[2026-12-24 03:50:37] ALL DONE

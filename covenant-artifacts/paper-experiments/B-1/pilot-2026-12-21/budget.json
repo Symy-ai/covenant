@@ -1,0 +1,12 @@
+{
+ "total_tokens": 0,
+ "requests": 1,
+ "hour_start": 1797822929.6370447,
+ "hour_requests": 1,
+ "limits": {
+  "total": 150000,
+  "requests": 100,
+  "per_hour": 60
+ },
+ "stopped": "2026-12-21 11:15:29 429 rate limit（硬停不轰炸）"
+}

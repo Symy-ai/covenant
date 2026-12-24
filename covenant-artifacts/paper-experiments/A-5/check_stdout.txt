@@ -1,0 +1,20 @@
+/home/spark/briefs/paper-experiments/A-5/check.py:136: RuntimeWarning: All-NaN slice encountered
+  bm = float(np.nanmedian(b))
+BASELINE (original data):
+  C1_existence_iff_attractor_R1 violations= 0  []
+  C2_count_integrity violations= 0  []
+  C3_basin_upper_set_R1 violations= 0  []
+  C5_analytic_column_recompute violations= 0  []
+  C6_lock_time_consistency violations= 0  []
+  C7_traj_vs_summary_counts violations= 0  []
+  C8_measured_vs_meanfield_boundary_R1 violations= 0 {'n': 31, 'max_dev': 0.007865829945778335, 'median_dev': 0.0032925630919065085} []
+C4a same-seed determinism / stratified rerun: {'violations': 0, 'flagged': [], 'n_rows_rerun': 8}
+C4b fresh-seed stability: {"R1": {"same_seed_frac_sym": 0.09114583333333333, "fresh_seed_frac_sym": 0.09114583333333333, "same_seed_frac_rnd": 0.0, "fresh_seed_frac_rnd": 0.0, "abs_diff_sym": 0.0, "abs_diff_rnd": 0.0, "fresh_within_tol": true}, "R2": {"same_seed_frac_sym": 0.22135416666666666, "fresh_seed_frac_sym": 0.22135416666666666, "same_seed_frac_rnd": 0.0, "fresh_seed_frac_rnd": 0.0, "abs_diff_sym": 0.0, "abs_diff_rnd": 0.0, "fresh_within_tol": true}}
+
+MUTATIONS:
+  M1_cooperation_reported_outside_existence_region: caught_by=['C1_existence_iff_attractor_R1'] extra_flagged={'C1_existence_iff_attractor_R1': 3}
+  M2_hole_in_basin_top_initial_conditions: caught_by=['C1_existence_iff_attractor_R1', 'C3_basin_upper_set_R1'] extra_flagged={'C1_existence_iff_attractor_R1': 1, 'C3_basin_upper_set_R1': 11}
+  M3_analytic_column_tampered: caught_by=['C1_existence_iff_attractor_R1', 'C5_analytic_column_recompute', 'C8_measured_vs_meanfield_boundary_R1'] extra_flagged={'C1_existence_iff_attractor_R1': 1, 'C5_analytic_column_recompute': 3, 'C8_measured_vs_meanfield_boundary_R1': 1}
+  M4_count_mismatch: caught_by=['C2_count_integrity', 'C7_traj_vs_summary_counts'] extra_flagged={'C2_count_integrity': 1, 'C7_traj_vs_summary_counts': 1}
+  M5_results_ignore_p: caught_by=['C5_analytic_column_recompute', 'C7_traj_vs_summary_counts', 'C8_measured_vs_meanfield_boundary_R1'] extra_flagged={'C5_analytic_column_recompute': 4, 'C7_traj_vs_summary_counts': 2, 'C8_measured_vs_meanfield_boundary_R1': 1}
+ALL_MUTATIONS_CAUGHT= True  BASELINE_CLEAN= True

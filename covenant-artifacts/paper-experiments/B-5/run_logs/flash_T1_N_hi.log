@@ -1,0 +1,4 @@
+[2026-12-24 12:11:55] START model=glm-5.3-flash
+OK flash_T1_N_hi tokens=2052 13.8s
+DONE ok=1 err=0 total_tokens=32557 requests=9
+[2026-12-24 12:12:09] END rc=0

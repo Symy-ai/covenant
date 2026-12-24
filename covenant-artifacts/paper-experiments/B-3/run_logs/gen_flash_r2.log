@@ -1,0 +1,15 @@
+[2026-12-24 07:25:09] START model=glm-5.3-flash n=12
+OK PF6-U_flash_r2 tokens=436 4.77s
+OK PF1-U_flash_r2 tokens=801 8.07s
+OK PF1-M_flash_r2 tokens=618 5.74s
+OK PF4-U_flash_r2 tokens=404 4.49s
+OK PF5-U_flash_r2 tokens=510 5.43s
+OK PF3-U_flash_r2 tokens=445 5.27s
+OK PF5-M_flash_r2 tokens=409 4.36s
+OK PF4-M_flash_r2 tokens=572 5.49s
+OK PF6-M_flash_r2 tokens=776 8.5s
+OK PF3-M_flash_r2 tokens=1099 11.21s
+OK PF2-U_flash_r2 tokens=716 7.86s
+OK PF2-M_flash_r2 tokens=441 4.76s
+DONE ok=12 err=0 total_tokens=41434 requests=57
+[2026-12-24 07:26:25] END rc=0

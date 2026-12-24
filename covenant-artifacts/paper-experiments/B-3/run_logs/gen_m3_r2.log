@@ -1,0 +1,9 @@
+[2026-12-24 08:24:36] START model=glm-5.3 n=6
+OK PF1-U_m3_r2 tokens=979 12.07s
+OK PF4-M_m3_r2 tokens=994 13.87s
+OK PF1-M_m3_r2 tokens=1162 14.47s
+OK PF3-M_m3_r2 tokens=1149 13.13s
+OK PF6-M_m3_r2 tokens=1049 12.19s
+OK PF2-M_m3_r2 tokens=765 9.03s
+DONE ok=6 err=0 total_tokens=77226 requests=90
+[2026-12-24 08:25:51] END rc=0

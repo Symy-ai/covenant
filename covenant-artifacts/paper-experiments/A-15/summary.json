@@ -1,0 +1,96 @@
+{
+ "seed": 20261223,
+ "eps_eq": 0.05,
+ "rho_min": 0.9,
+ "B": 10000,
+ "trials": 2000,
+ "eps0": 0.05,
+ "s3_disc_max": 0.1,
+ "s1_alpha": 0.05,
+ "n_cells": 330,
+ "grid": {
+  "N": [
+   5,
+   10,
+   20,
+   40
+  ],
+  "Nc": [
+   12,
+   24,
+   48
+  ],
+  "NB": [
+   20,
+   40
+  ],
+  "m": [
+   1,
+   10,
+   50
+  ],
+  "delta": [
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "f": [
+   0.2,
+   0.6,
+   1.0
+  ],
+  "gamma": [
+   0.25,
+   0.5,
+   1.0
+  ],
+  "K": [
+   10,
+   20,
+   100
+  ],
+  "b": [
+   3,
+   5
+  ]
+ },
+ "runtime_s": 103.1,
+ "python": "3.12.3",
+ "numpy": "2.2.5",
+ "flags": {
+  "H1a_frac": 0.6944444444444444,
+  "H1a": false,
+  "H1b_n": 42,
+  "H1b_frac": 0.0,
+  "H1b": false,
+  "H1c_n": 18,
+  "H1c_frac": 0.0,
+  "H1c": false,
+  "H2_n": 16,
+  "H2_frac": 0.8125,
+  "H2": true,
+  "H3a_min": 1.0,
+  "H3a": true,
+  "H3b_min": 0.9505,
+  "H3b": true,
+  "H3c_min": 1.0,
+  "H3c": true,
+  "H3a2_size_min": 1.0,
+  "H3a2_fp_max": 0.0,
+  "H3a2": true,
+  "H3a_size_K20_min": 0.0,
+  "H3a_trivial": true,
+  "H2b_n": 8,
+  "H2b_frac": 0.5,
+  "H2b": false,
+  "H4_s1_max": 0.0,
+  "H4_s3_max": 1.0,
+  "H4_s3_at_delta_le_0.1_max": 0.6675,
+  "H4_max": 1.0,
+  "H4": false,
+  "C1_frac": 1.0,
+  "C1": true,
+  "verdict": "不支持"
+ }
+}

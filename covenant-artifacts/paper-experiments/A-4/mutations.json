@@ -1,0 +1,67 @@
+{
+ "baseline": {
+  "hstar": {
+   "fixed": 4,
+   "geom": 6,
+   "lnorm": 12
+  },
+  "medK": {
+   "fixed": 4.0,
+   "geom": 5.5,
+   "lnorm": 38.0
+  },
+  "Q90": {
+   "fixed": 4,
+   "geom": 9,
+   "lnorm": 11
+  },
+  "verdict": "口径不成立"
+ },
+ "M1_tol3": {
+  "per_family": {
+   "fixed": true,
+   "geom": false,
+   "lnorm": false
+  },
+  "verdict_tol3": "口径不成立"
+ },
+ "M1_tol3_detected": false,
+ "M2_delta_0.1": {
+  "fixed": {
+   "hstar": 50,
+   "medK": 50.0,
+   "Q90": 4
+  },
+  "geom": {
+   "hstar": 50,
+   "medK": 50.0,
+   "Q90": 9
+  },
+  "lnorm": {
+   "hstar": 50,
+   "medK": 50.0,
+   "Q90": 11
+  }
+ },
+ "M2_delta_0.1_detected": true,
+ "M3_swap_uc_ud": {
+  "fixed": {
+   "hstar": 0,
+   "medK": 0.0,
+   "Q90": 4
+  },
+  "geom": {
+   "hstar": 0,
+   "medK": 0.0,
+   "Q90": 9
+  },
+  "lnorm": {
+   "hstar": 0,
+   "medK": 0.0,
+   "Q90": 11
+  }
+ },
+ "M3_swap_uc_ud_detected": true,
+ "widths_sha_before_after_identical": true,
+ "widths_sha256": "6677a8dabc9b7bd0ec8a1ca7072177f39675474d52343f774e1d78bf52305e7c"
+}

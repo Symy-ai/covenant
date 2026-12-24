@@ -1,0 +1,11 @@
+[2026-12-24 04:06:27] START model=glm-5.4 n=8
+OK S01_g54_M0 tokens=573 4.0s
+OK S01_g54_M1 tokens=522 3.1s
+OK S02_g54_M0 tokens=472 1.87s
+OK S02_g54_M1 tokens=466 2.53s
+OK S03_g54_M0 tokens=523 2.34s
+OK S03_g54_M1 tokens=474 2.07s
+OK S04_g54_M0 tokens=601 4.34s
+OK S04_g54_M1 tokens=485 2.57s
+DONE ok=8 err=0 total_tokens=16086 requests=23
+[2026-12-24 04:06:50] END rc=0

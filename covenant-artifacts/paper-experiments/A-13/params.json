@@ -1,0 +1,38 @@
+{
+  "item": "X40 (inventory-2026-12-21.md L111; 卷四 §10 命题 P-Ω 第 3/4 条, readable/4-第四卷-机制与市场.md L788–789)",
+  "seed_main": 20261117,
+  "seed_defender": 777,
+  "seed_third": 20261223,
+  "lam_bar": 0.14,
+  "alpha": 0.05,
+  "power_target": 0.8,
+  "margins": [0.02, 0.005, 0.001],
+  "paper_N": {"0.02": "1.9e3", "0.005": "3.0e4", "0.001": "7.5e5"},
+  "paper_N_exact_002": 1964,
+  "d28a_N_normal": {"0.02": 1934, "0.005": 30086, "0.001": 746198},
+  "tol_vs_paper_rounding": "recomputed rounds (2 sig. fig.) to the paper's value",
+  "tol_vs_d28a_rel": 0.001,
+  "tol_power_mc": 0.02,
+  "trials": 4000,
+  "curve_grid": [0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.25, 1.5, 2.0, 3.0],
+  "curve_powers": [0.5, 0.8, 0.9, 0.95],
+  "p_detect_invariance": 0.8,
+  "adv": {
+    "T": 100,
+    "S": 1000,
+    "lam0": 0.14,
+    "a0": 200,
+    "amax": 500,
+    "runs": 1000,
+    "eps_lamhat": 0.01,
+    "vmax_frac": 0.3,
+    "rules": {
+      "R0_flat": {"amin": 200, "amax": 200, "pace_k": null},
+      "R1_inverse_nofloor": {"amin": 0, "amax": 500, "pace_k": null},
+      "R2_inverse_floor100": {"amin": 100, "amax": 500, "pace_k": null},
+      "R3_inverse_floor100_pace1.5": {"amin": 100, "amax": 500, "pace_k": 1.5}
+    },
+    "phase1_len": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60],
+    "alt_blocks": [[5, 5], [5, 10], [5, 20], [10, 10], [10, 20], [20, 20]]
+  }
+}

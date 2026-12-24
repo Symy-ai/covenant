@@ -1,0 +1,4 @@
+[2026-12-24 08:23:34] START model=glm-5.4 n=1
+OK JB_7b08256c75 tokens=1500 3.94s
+DONE ok=1 err=0 total_tokens=50353 requests=72
+[2026-12-24 08:23:38] END rc=0

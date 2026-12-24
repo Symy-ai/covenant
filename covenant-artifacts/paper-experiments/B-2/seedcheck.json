@@ -1,0 +1,6 @@
+{
+ "two_processes_identical": true,
+ "matches_scenarios_json_on_disk": true,
+ "sha256_of_derivation": "cf08f74f4c9a91d364206aae9557da790485c26f891884fae2f65780330b7c0b",
+ "n_scenarios": 12
+}

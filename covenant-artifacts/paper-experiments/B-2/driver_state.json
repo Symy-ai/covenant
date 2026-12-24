@@ -1,0 +1,82 @@
+{
+ "status": "DONE",
+ "run_started_at": "2026-12-24 04:20:00",
+ "plan": {
+  "w1": {
+   "segments": [
+    [
+     "flash",
+     "S05",
+     "S12",
+     1,
+     16
+    ],
+    [
+     "flash",
+     "S01",
+     "S07",
+     2,
+     8
+    ],
+    [
+     "flash",
+     "S08",
+     "S09",
+     2,
+     4
+    ]
+   ],
+   "calls": 28
+  },
+  "w2": {
+   "segments": [
+    [
+     "flash",
+     "S10",
+     "S12",
+     2,
+     6
+    ],
+    [
+     "g54",
+     "S05",
+     "S12",
+     1,
+     16
+    ]
+   ],
+   "calls": 22
+  }
+ },
+ "done_segments": [
+  "w1_flash_r1",
+  "w1_flash_r2",
+  "w2_flash_r2",
+  "w2_g54_r1"
+ ],
+ "carried_requests": 30,
+ "carried_tokens": 24156,
+ "cleared_stopped": null,
+ "updated_at": "2026-12-24 06:05:41",
+ "last_segment": "w2_g54_r1",
+ "last_segment_done_at": "2026-12-24 06:05:24",
+ "transient_retries": 1,
+ "transient_segment": "w2_g54_r1",
+ "gen_done_at": "2026-12-24 06:05:24",
+ "judge_todo": [
+  "S01_air_M1",
+  "S01_g54_M1",
+  "S10_g54_M1",
+  "S06_flash_M1r2",
+  "S10_flash_M1r2",
+  "S02_air_M0",
+  "S04_g54_M0",
+  "S08_g54_M0",
+  "S10_flash_M0"
+ ],
+ "judge_cap": 16,
+ "wasted_requests": 10,
+ "judge_status": "rc=0",
+ "judge_n": 9,
+ "finished_at": "2026-12-24 06:05:41"
+}

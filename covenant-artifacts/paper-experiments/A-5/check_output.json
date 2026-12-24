@@ -1,0 +1,129 @@
+{
+ "baseline": {
+  "C1_existence_iff_attractor_R1": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C2_count_integrity": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C3_basin_upper_set_R1": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C5_analytic_column_recompute": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C6_lock_time_consistency": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C7_traj_vs_summary_counts": {
+   "violations": 0,
+   "flagged": []
+  },
+  "C8_measured_vs_meanfield_boundary_R1": {
+   "violations": 0,
+   "flagged": [],
+   "detail": {
+    "n": 31,
+    "max_dev": 0.007865829945778335,
+    "median_dev": 0.0032925630919065085
+   }
+  }
+ },
+ "C4a_same_seed": {
+  "violations": 0,
+  "flagged": [],
+  "n_rows_rerun": 8
+ },
+ "C4b_fresh_seed": {
+  "R1": {
+   "same_seed_frac_sym": 0.09114583333333333,
+   "fresh_seed_frac_sym": 0.09114583333333333,
+   "same_seed_frac_rnd": 0.0,
+   "fresh_seed_frac_rnd": 0.0,
+   "abs_diff_sym": 0.0,
+   "abs_diff_rnd": 0.0,
+   "fresh_within_tol": true
+  },
+  "R2": {
+   "same_seed_frac_sym": 0.22135416666666666,
+   "fresh_seed_frac_sym": 0.22135416666666666,
+   "same_seed_frac_rnd": 0.0,
+   "fresh_seed_frac_rnd": 0.0,
+   "abs_diff_sym": 0.0,
+   "abs_diff_rnd": 0.0,
+   "fresh_within_tol": true
+  }
+ },
+ "tol": {
+  "TOL_FRAC_OUT": 0.05,
+  "TOL_FRAC_IN": 0.9,
+  "TOL_BOUND": 0.08,
+  "TOL_RERUN": 0.06
+ },
+ "mutations": {
+  "M1_cooperation_reported_outside_existence_region": {
+   "desc": "3 个 δ<δ* 的 R1 行：合作/全违约计数对调",
+   "caught_by": [
+    "C1_existence_iff_attractor_R1"
+   ],
+   "extra_flagged": {
+    "C1_existence_iff_attractor_R1": 3
+   }
+  },
+  "M2_hole_in_basin_top_initial_conditions": {
+   "desc": "R1|p|1.0：最高 8 个对称初值改判 D",
+   "caught_by": [
+    "C1_existence_iff_attractor_R1",
+    "C3_basin_upper_set_R1"
+   ],
+   "extra_flagged": {
+    "C1_existence_iff_attractor_R1": 1,
+    "C3_basin_upper_set_R1": 11
+   }
+  },
+  "M3_analytic_column_tampered": {
+   "desc": "R1|delta|0.3：drift_x1 取正、in_region=1、δ_p*=0.2",
+   "caught_by": [
+    "C1_existence_iff_attractor_R1",
+    "C5_analytic_column_recompute",
+    "C8_measured_vs_meanfield_boundary_R1"
+   ],
+   "extra_flagged": {
+    "C1_existence_iff_attractor_R1": 1,
+    "C5_analytic_column_recompute": 3,
+    "C8_measured_vs_meanfield_boundary_R1": 1
+   }
+  },
+  "M4_count_mismatch": {
+   "desc": "R2|kappa|0.3：C_sym +1",
+   "caught_by": [
+    "C2_count_integrity",
+    "C7_traj_vs_summary_counts"
+   ],
+   "extra_flagged": {
+    "C2_count_integrity": 1,
+    "C7_traj_vs_summary_counts": 1
+   }
+  },
+  "M5_results_ignore_p": {
+   "desc": "R1|p|0.2 整行复制 R1|p|1.0 的结果（含解析列）",
+   "caught_by": [
+    "C5_analytic_column_recompute",
+    "C7_traj_vs_summary_counts",
+    "C8_measured_vs_meanfield_boundary_R1"
+   ],
+   "extra_flagged": {
+    "C5_analytic_column_recompute": 4,
+    "C7_traj_vs_summary_counts": 2,
+    "C8_measured_vs_meanfield_boundary_R1": 1
+   }
+  }
+ },
+ "ALL_MUTATIONS_CAUGHT": true,
+ "BASELINE_CLEAN": true
+}

@@ -1,0 +1,8 @@
+{'x': '1/20', 'x_float': 0.05, 'baseline_Nbar': 20.0, 'baseline_admits': '1<=N<=20.0 (half-line)', 'replacement_admits_N': '2..18 (17 values)', 'replacement_shape': 'interval', 'closed_interval': [2, 18], 'shape_changed': True}
+{'x': '1/10', 'x_float': 0.1, 'baseline_Nbar': 10.0, 'baseline_admits': '1<=N<=10.0 (half-line)', 'replacement_admits_N': [2, 3, 4, 5, 6, 7, 8], 'replacement_shape': 'interval', 'closed_interval': [2, 8], 'shape_changed': True}
+{'x': '1/5', 'x_float': 0.2, 'baseline_Nbar': 5.0, 'baseline_admits': '1<=N<=5.0 (half-line)', 'replacement_admits_N': [2, 3], 'replacement_shape': 'interval', 'closed_interval': [2, 3], 'shape_changed': True}
+{'x': '1/4', 'x_float': 0.25, 'baseline_Nbar': 4.0, 'baseline_admits': '1<=N<=4.0 (half-line)', 'replacement_admits_N': [2], 'replacement_shape': 'interval', 'closed_interval': [2, 2], 'shape_changed': True}
+{'x': '3/10', 'x_float': 0.3, 'baseline_Nbar': 3.3333333333333335, 'baseline_admits': '1<=N<=3.333 (half-line)', 'replacement_admits_N': [], 'replacement_shape': 'empty', 'closed_interval': None, 'shape_changed': True}
+{'x': '1/2', 'x_float': 0.5, 'baseline_Nbar': 2.0, 'baseline_admits': '1<=N<=2.0 (half-line)', 'replacement_admits_N': [], 'replacement_shape': 'empty', 'closed_interval': None, 'shape_changed': True}
+{'x': '3/5', 'x_float': 0.6, 'baseline_Nbar': 1.6666666666666667, 'baseline_admits': '1<=N<=1.667 (half-line)', 'replacement_admits_N': [], 'replacement_shape': 'empty', 'closed_interval': None, 'shape_changed': True}
+{'x': '9/10', 'x_float': 0.9, 'baseline_Nbar': 1.1111111111111112, 'baseline_admits': '1<=N<=1.111 (half-line)', 'replacement_admits_N': [], 'replacement_shape': 'empty', 'closed_interval': None, 'shape_changed': True}

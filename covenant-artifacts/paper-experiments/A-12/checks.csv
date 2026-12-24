@@ -1,0 +1,16 @@
+id,desc,value,tol,ok
+C1,阶段1 u=0 格 |mean_phat−p_inj|/se_mc 最大值（60 格）,2.49883,≤4,True
+C2a,阶段1 ρ<1∧u>0 格中 bias_eff≤0 的个数（应为 0）,0,=0,True
+C2b,阶段1 ρ<1∧u>0 格 |bias_eff − u·p_inj·(1−ρ)|/se_mc 最大值（240 格）,2.46601,≤4,True
+C3,阶段1 |sd_phat − sd_theory_strat|/sd_theory 最大值（300 格）,0.0166047,≤0.03,True
+C4,阶段2 |mean_A − 闭式|/(4·se_mc+2%) 最大值（3240 格）,0.233265,≤1,True
+C5,逐单元 Bernoulli 与二项归约实现：|Δmean_obs|/se,0.411397,≤4,True
+C6a,样本量曲线：cov(n_min)≥0.95 且 cov(n_min/2)<0.95 的违反格数,0,=0,True
+C6b,外推曲线：可达性(精确搜索) ≠ 闭式判据 的格数,0,=0,True
+C6c,样本量曲线 MC 抽检 |cov_mc − cov_exact| 最大值（20 点，R=1e4）,0.00465735,≤0.012,True
+C7a,"阶段2 f=0,ρ=1,u=0：|rel_A|/(4·se+2%) 最大值",0.931512,≤1,True
+C7b,同上：误差链 CI 覆盖率范围 min,0.9445,≥0.93,True
+C7c,同上：误差链 CI 覆盖率范围 max,0.9594,≤0.97,True
+C8,阶段2 内部对账违反行数（bias/rel/rmse/范围）,0,=0,True
+C9a,"无偏设定 λ_D=0.16,N=2e5：false-closure 率",0,≤0.10,True
+C9b,"无偏设定 λ_D=0.12,N=2e5：false-open 率",0,≤0.10,True

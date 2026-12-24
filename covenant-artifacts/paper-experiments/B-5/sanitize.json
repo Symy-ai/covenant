@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-24 13:13:37",
+ "files_scanned": 157,
+ "hard_hits": [],
+ "hex_hits_n": 200,
+ "hex_hits_in": [
+  "prompt_sha.json",
+  "prompt_sha_v1.json",
+  "report.md",
+  "seedcheck.json"
+ ],
+ "clean": true
+}

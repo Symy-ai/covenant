@@ -1,0 +1,9 @@
+[2026-12-24 05:03:11] START model=glm-5.3-flash n=6
+OK S10_flash_M0r2 tokens=1639 11.44s
+OK S10_flash_M1r2 tokens=972 7.34s
+OK S11_flash_M0r2 tokens=657 2.55s
+OK S11_flash_M1r2 tokens=807 4.9s
+OK S12_flash_M0r2 tokens=1565 13.46s
+OK S12_flash_M1r2 tokens=706 3.5s
+DONE ok=6 err=0 total_tokens=50110 requests=60
+[2026-12-24 05:03:54] END rc=0

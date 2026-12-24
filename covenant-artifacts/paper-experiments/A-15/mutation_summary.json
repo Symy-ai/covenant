@@ -1,0 +1,188 @@
+{
+ "real_flags": {
+  "H1a_frac": 0.6944444444444444,
+  "H1a": false,
+  "H1b_n": 42,
+  "H1b_frac": 0.0,
+  "H1b": false,
+  "H1c_n": 18,
+  "H1c_frac": 0.0,
+  "H1c": false,
+  "H2_n": 16,
+  "H2_frac": 0.8125,
+  "H2": true,
+  "H3a_min": 1.0,
+  "H3a": true,
+  "H3b_min": 0.9505,
+  "H3b": true,
+  "H3c_min": 1.0,
+  "H3c": true,
+  "H3a2_size_min": 1.0,
+  "H3a2_fp_max": 0.0,
+  "H3a2": true,
+  "H3a_size_K20_min": 0.0,
+  "H3a_trivial": true,
+  "H2b_n": 8,
+  "H2b_frac": 0.5,
+  "H2b": false,
+  "H4_s1_max": 0.0,
+  "H4_s3_max": 1.0,
+  "H4_s3_at_delta_le_0.1_max": 0.6675,
+  "H4_max": 1.0,
+  "H4": false,
+  "C1_frac": 1.0,
+  "C1": true,
+  "verdict": "不支持"
+ },
+ "mutations": [
+  {
+   "name": "M0",
+   "desc": "对照：不篡改（判读须与真实逐项一致）",
+   "expect": {},
+   "observed": "same_as_real",
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M1",
+   "desc": "抵消型 DIF 伪通过：W2/W2b δ≥0.1 的 TOST 通过率植入为同 (N,m) null 值、登记通过率植入 0.9",
+   "expect": {
+    "H1a": true,
+    "H1b": true,
+    "verdict": "支持"
+   },
+   "observed": {
+    "H1a": [
+     false,
+     true
+    ],
+    "H1b": [
+     false,
+     true
+    ],
+    "verdict": [
+     "不支持",
+     "支持"
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "支持",
+   "caught": true
+  },
+  {
+   "name": "M2",
+   "desc": "联合结构错误检出：W4 γ≥0.5 的 S3 标记率植入 0.2",
+   "expect": {
+    "H3b": false
+   },
+   "observed": {
+    "H3b": [
+     true,
+     false
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M3",
+   "desc": "留出集检出：W1 K=100 δ≥0.2 的留出 TOST 通过率植入 0.5",
+   "expect": {
+    "H3a2": false
+   },
+   "observed": {
+    "H3a2": [
+     true,
+     false
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M4",
+   "desc": "逐项 DIF 检出：W2/W2b δ=0.4、m=50 的 S1 标记率植入 0.3",
+   "expect": {
+    "H3c": false
+   },
+   "observed": {
+    "H3c": [
+     true,
+     false
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M5",
+   "desc": "局部洗牌钝感（反向）：W3b 的 Spearman 通过率全部植入 0.9",
+   "expect": {
+    "H2b": true
+   },
+   "observed": {
+    "H2b": [
+     false,
+     true
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M6",
+   "desc": "单响应检出（反向）：W2*/W3 m=1 的 S3 标记率植入 0.0",
+   "expect": {
+    "H4": true
+   },
+   "observed": {
+    "H4": [
+     false,
+     true
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M7",
+   "desc": "对照判据（反向）：整卷均匀偏移 δ≥0.2 的登记通过率植入 1.0（明显不合格却通过）",
+   "expect": {
+    "C1": false
+   },
+   "observed": {
+    "C1": [
+     true,
+     false
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  },
+  {
+   "name": "M8",
+   "desc": "三水平锚集（反向）：W2c δ≥0.1 的登记通过率植入 0.95",
+   "expect": {
+    "H1c": true
+   },
+   "observed": {
+    "H1c": [
+     false,
+     true
+    ]
+   },
+   "real_verdict": "不支持",
+   "mutated_verdict": "不支持",
+   "caught": true
+  }
+ ],
+ "n_caught": 9,
+ "n_total": 9
+}

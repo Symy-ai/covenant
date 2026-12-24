@@ -1,0 +1,82 @@
+{
+ "SEED": 20261223,
+ "GAMMA": 0.15,
+ "QS_MAIN": 0.404,
+ "QS_BASE": 0.444,
+ "R0_TARGET": 0.3,
+ "SHAPES": [
+  0.545,
+  0.575
+ ],
+ "DQ_MAIN": 0.15,
+ "DQ_GRID": [
+  0.1,
+  0.15,
+  0.2
+ ],
+ "T_MAX": 8,
+ "T_MC": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "N_MC": 10000000,
+ "GAMMA_GRID": [
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.3
+ ],
+ "QS_GRID": [
+  0.35,
+  0.404,
+  0.444,
+  0.5,
+  0.55
+ ],
+ "CONC_GRID": [
+  2.0,
+  3.7,
+  6.66,
+  10.0,
+  20.0
+ ],
+ "GAMMA_NOISE": [
+  0.1,
+  0.2
+ ],
+ "PAPER_FIRST_GEN": {
+  "1": 0.058,
+  "2": 0.09
+ },
+ "PAPER_FOURTH_GEN": {
+  "1": 0.007,
+  "2": 0.023
+ },
+ "PAPER_TABLE1_FOURTH_BAND": [
+  0.005,
+  0.03
+ ],
+ "PAPER_TRAJ": {
+  "1": [
+   0.695,
+   0.741,
+   0.78,
+   0.813,
+   0.841
+  ],
+  "2": [
+   0.726,
+   0.766,
+   0.801,
+   0.831,
+   0.857
+  ]
+ },
+ "TOL_ABS": 0.001,
+ "BAND_TOL": 0.001,
+ "EC_PATH": "/home/spark/lean-papers/covenant-artifacts/estimation_chain.py",
+ "PAPER_PATH": "/home/spark/paper-companions/v5/readable/1-第一卷-代际基础.md"
+}

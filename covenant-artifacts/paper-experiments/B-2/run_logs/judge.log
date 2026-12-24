@@ -1,0 +1,12 @@
+[2026-12-24 06:05:24] START judge n=9
+OK S01_air_M1 tokens=294 3.8s
+OK S01_g54_M1 tokens=298 1.87s
+OK S10_g54_M1 tokens=289 1.23s
+OK S06_flash_M1r2 tokens=277 1.33s
+OK S10_flash_M1r2 tokens=281 1.31s
+OK S02_air_M0 tokens=284 2.05s
+OK S04_g54_M0 tokens=283 1.69s
+OK S08_g54_M0 tokens=278 2.3s
+OK S10_flash_M0 tokens=291 1.86s
+DONE ok=9 err=0 total_tokens=60783 requests=86
+[2026-12-24 06:05:41] END rc=0

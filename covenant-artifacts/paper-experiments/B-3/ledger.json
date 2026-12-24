@@ -1,0 +1,22 @@
+{
+ "requests": 98,
+ "total_tokens": 88638,
+ "stopped": null,
+ "responses": 66,
+ "judge_calls": 18,
+ "judge2_calls_ok": 3,
+ "probe_calls_ok": 2,
+ "superseded_truncated_r1": 5,
+ "wasted_requests": 4,
+ "http_429": 0,
+ "http_5xx": 0,
+ "avg_tokens_per_call": 913.7938144329897,
+ "max_tokens_call": 2799,
+ "avg_elapsed_s": 6.868426966292135,
+ "max_elapsed_s": 19.52,
+ "judge2_truncated_512": 3,
+ "status": "DONE",
+ "run_started_at": "2026-12-24 06:22:12",
+ "finished_at": "2026-12-24 09:24:12",
+ "stretch": "judge_JB2_5a4a4f5a88"
+}

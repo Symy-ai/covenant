@@ -1,0 +1,23 @@
+[2026-12-24 07:22:36] START model=glm-5.3 n=12
+OK PF4-U_m3_r1 tokens=881 10.69s
+OK PF3-U_m3_r1 tokens=1147 15.13s
+OK PF1-M_m3_r1 tokens=1162 15.41s
+OK PF5-U_m3_r1 tokens=1143 14.16s
+OK PF3-M_m3_r1 tokens=1149 15.39s
+OK PF2-U_m3_r1 tokens=659 9.17s
+OK PF2-M_m3_r1 tokens=922 11.52s
+OK PF6-U_m3_r1 tokens=1132 13.62s
+OK PF5-M_m3_r1 tokens=812 11.02s
+OK PF4-M_m3_r1 tokens=924 12.32s
+OK PF6-M_m3_r1 tokens=914 12.79s
+OK PF1-U_m3_r1 tokens=988 11.87s
+DONE ok=12 err=0 total_tokens=34207 requests=45
+[2026-12-24 07:25:09] END rc=0
+[2026-12-24 09:22:42] START model=glm-5.3 n=5
+OK PF3-U_m3_r1 tokens=1560 16.08s
+OK PF1-M_m3_r1 tokens=1383 16.17s
+OK PF5-U_m3_r1 tokens=2202 19.52s
+OK PF3-M_m3_r1 tokens=1046 11.56s
+OK PF6-U_m3_r1 tokens=1035 13.21s
+DONE ok=5 err=0 total_tokens=84452 requests=95
+[2026-12-24 09:23:59] END rc=0

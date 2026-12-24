@@ -1,0 +1,34 @@
+{
+ "baseline": {
+  "B_count": 154,
+  "paper_point_cls": "B",
+  "paper_point_xstar": 0.45
+ },
+ "M1_tol_gap0.02_band0.04": {
+  "B_count": 147,
+  "paper_point_cls": "B",
+  "paper_point_xstar": 0.45,
+  "detected": true,
+  "verdict_changed": false,
+  "expected_detected": "any change (tolerance-sensitive near fold); verdict unchanged"
+ },
+ "M2_nu_to_minus_nu": {
+  "B_count": 0,
+  "paper_point_cls": "Z",
+  "paper_point_xstar": null,
+  "detected": true,
+  "verdict_changed": true,
+  "expected_detected": true
+ },
+ "M3_a_to_minus_a": {
+  "B_count": 154,
+  "paper_point_cls": "M",
+  "paper_point_xstar": null,
+  "detected": true,
+  "verdict_changed": true,
+  "expected_detected": true
+ },
+ "phase_diagram_sha256_before": "3e1b7f60e5d413e53b6c729b649bf71d01edd44d342590551da658fca93ed457",
+ "phase_diagram_sha256_after": "3e1b7f60e5d413e53b6c729b649bf71d01edd44d342590551da658fca93ed457",
+ "main_products_unchanged": true
+}

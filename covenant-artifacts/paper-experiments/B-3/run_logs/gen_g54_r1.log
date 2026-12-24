@@ -1,0 +1,77 @@
+[2026-12-24 06:26:00] START model=glm-5.4 n=10
+OK PF4-U_g54_r1 tokens=332 4.87s
+OK PF6-M_g54_r1 tokens=278 4.34s
+OK PF2-U_g54_r1 tokens=251 4.26s
+OK PF2-M_g54_r1 tokens=297 4.55s
+OK PF1-M_g54_r1 tokens=346 5.15s
+OK PF6-U_g54_r1 tokens=311 5.21s
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/urllib/request.py", line 1357, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.12/http/client.py", line 1377, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1423, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1372, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1132, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1076, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1518, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1055, in _create
+    self.do_handshake()
+  File "/usr/lib/python3.12/ssl.py", line 1333, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 142, in <module>
+    main()
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 127, in main
+    res = call(key, base, model, msgs, a.max_tokens, a.temperature, a.timeout)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 71, in call
+    r = urllib.request.urlopen(req, timeout=timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1360, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-24 06:28:32] END rc=1
+[2026-12-24 06:29:32] START model=glm-5.4 n=10
+OK PF5-U_g54_r1 tokens=226 3.09s
+OK PF3-M_g54_r1 tokens=383 7.32s
+OK PF5-M_g54_r1 tokens=322 5.39s
+STOP: 小时限额达上限，3144s 后重置
+[2026-12-24 06:29:48] END rc=3
+[2026-12-24 06:30:48] START model=glm-5.4 n=10
+ABORT: 账本已标记 STOPPED: 2026-12-24 06:29:48 小时限额达上限，3144s 后重置（要重跑请换 --exp 或手工清 stopped 字段）
+[2026-12-24 06:30:48] END rc=1
+[2026-12-24 07:22:22] START model=glm-5.4 n=3
+OK PF3-U_g54_r1 tokens=324 4.72s
+OK PF4-M_g54_r1 tokens=352 5.34s
+OK PF1-U_g54_r1 tokens=242 3.57s
+DONE ok=3 err=0 total_tokens=22374 requests=33
+[2026-12-24 07:22:36] END rc=0

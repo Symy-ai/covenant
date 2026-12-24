@@ -1,0 +1,7 @@
+{
+ "seed": 20261223,
+ "generator": "numpy.random.default_rng (PCG64)",
+ "python": "3.12.3",
+ "numpy": "2.2.5",
+ "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+}

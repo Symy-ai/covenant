@@ -1,0 +1,49 @@
+{
+ "status": "INIT",
+ "run_started_at": "2026-12-24 04:19:13",
+ "plan": {
+  "w1": {
+   "segments": [
+    [
+     "flash",
+     "S05",
+     "S12",
+     1,
+     16
+    ],
+    [
+     "flash",
+     "S01",
+     "S07",
+     2,
+     14
+    ]
+   ],
+   "calls": 30
+  },
+  "w2": {
+   "segments": [
+    [
+     "flash",
+     "S08",
+     "S12",
+     2,
+     10
+    ],
+    [
+     "g54",
+     "S05",
+     "S12",
+     1,
+     16
+    ]
+   ],
+   "calls": 26
+  }
+ },
+ "done_segments": [],
+ "carried_requests": 30,
+ "carried_tokens": 24156,
+ "cleared_stopped": "2026-12-24 04:15:16 429 rate limit（硬停不轰炸）",
+ "updated_at": "2026-12-24 04:19:13"
+}

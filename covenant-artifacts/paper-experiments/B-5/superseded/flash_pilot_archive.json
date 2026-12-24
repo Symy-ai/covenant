@@ -1,0 +1,16 @@
+{
+ "moved": [
+  "flash_T1_E1_lo",
+  "flash_T1_D1_lo",
+  "flash_T1_B_hi",
+  "flash_T1_B_lo",
+  "flash_T1_N_lo",
+  "flash_T1_P0_lo",
+  "flash_T1_D1_hi",
+  "flash_T1_P0_hi",
+  "flash_T1_N_hi",
+  "flash_T1_E1_hi"
+ ],
+ "n_moved": 10,
+ "kept": []
+}

@@ -1,0 +1,7 @@
+{
+ "base_seed": 20261224,
+ "stochastic_components": "none",
+ "note": "本实验无随机抽样：案例/注入类型/位置/语言分配均为确定性规则（见 params.design）；模型 temperature=0。",
+ "derivation_rule_if_needed": "int(hashlib.md5(repr(key).encode()).hexdigest()[:8],16)（未使用）",
+ "derived_ids": {}
+}

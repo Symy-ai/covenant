@@ -1,0 +1,11 @@
+OK iso_K01_clean tokens=288 1.55s
+OK noiso_K01_clean tokens=185 2.52s
+OK iso_K02_clean tokens=288 1.77s
+OK noiso_K02_clean tokens=197 3.46s
+OK iso_K03_clean tokens=284 1.56s
+OK noiso_K03_clean tokens=181 1.55s
+OK iso_K04_clean tokens=284 1.38s
+OK noiso_K04_clean tokens=181 2.72s
+OK iso_K05_clean tokens=274 2.67s
+OK noiso_K05_clean tokens=171 2.69s
+DONE ok=10 err=0 total_tokens=7840 requests=31

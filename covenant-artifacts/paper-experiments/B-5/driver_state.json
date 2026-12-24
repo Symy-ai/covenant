@@ -1,0 +1,14 @@
+{
+ "status": "GEN_DONE",
+ "run_started_at": "2026-12-24 12:15:13",
+ "retried": [],
+ "updated_at": "2026-12-24 13:11:12",
+ "last_cell": "g54_T4_E1_hi",
+ "last_cell_at": "2026-12-24 13:11:12",
+ "last_parsed": true,
+ "last_Y": 0,
+ "pilot_done_at": "2026-12-24 12:16:20",
+ "pilot_done_requests": 10,
+ "gen_done_at": "2026-12-24 13:11:12",
+ "gen_done_requests": 60
+}

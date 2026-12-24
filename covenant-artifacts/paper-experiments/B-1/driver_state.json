@@ -1,0 +1,84 @@
+{
+ "status": "DONE",
+ "run_started_at": "2026-12-24 00:49:05",
+ "plan": {
+  "w1a": {
+   "cases": [
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V05"
+   ],
+   "controls_only": false,
+   "calls": 20
+  },
+  "w1b": {
+   "cases": [
+    "K01",
+    "K02",
+    "K03",
+    "K04",
+    "K05"
+   ],
+   "controls_only": true,
+   "calls": 10
+  },
+  "w2": {
+   "cases": [
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10",
+    "V11",
+    "V12"
+   ],
+   "controls_only": false,
+   "calls": 28
+  },
+  "w3": {
+   "cases": [
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19"
+   ],
+   "controls_only": false,
+   "calls": 28
+  },
+  "w4": {
+   "cases": [
+    "V20",
+    "V21",
+    "V22"
+   ],
+   "controls_only": false,
+   "calls": 12
+  }
+ },
+ "updated_at": "2026-12-24 03:50:37",
+ "pilot": {
+  "at": "2026-12-24 00:50:00",
+  "n_batch": 20,
+  "n_responded": 20,
+  "n_parsed": 20,
+  "avg_tokens_per_call": 275.4,
+  "avg_elapsed_s": 2.22,
+  "max_tokens_call": 365,
+  "pass": true
+ },
+ "done_batches": [
+  "w1a",
+  "w1b",
+  "w2",
+  "w3",
+  "w4"
+ ],
+ "last_batch": "w4",
+ "last_batch_done_at": "2026-12-24 03:50:37",
+ "finished_at": "2026-12-24 03:50:37"
+}

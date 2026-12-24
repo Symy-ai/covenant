@@ -1,0 +1,6 @@
+[2026-12-24 07:26:25] START model=glm-5.4 n=3
+OK PF4-U_g54_r2 tokens=298 4.78s
+OK PF2-M_g54_r2 tokens=333 5.29s
+OK PF3-U_g54_r2 tokens=301 4.63s
+DONE ok=3 err=0 total_tokens=42366 requests=60
+[2026-12-24 07:26:40] END rc=0

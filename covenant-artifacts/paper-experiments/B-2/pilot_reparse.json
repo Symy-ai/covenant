@@ -1,0 +1,11 @@
+{
+ "dropped_truncated": [
+  "S01_air_M0"
+ ],
+ "segments_to_rerun": [
+  "air"
+ ],
+ "w0_ids": 20,
+ "w0_parsed_after_parser_fix": 19,
+ "w0_parsed_if_truncated_rerun_ok": null
+}

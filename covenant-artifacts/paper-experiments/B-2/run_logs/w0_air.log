@@ -1,0 +1,11 @@
+[2026-12-24 04:06:50] START model=glm-4.5-air n=4
+OK S01_air_M0 tokens=1709 14.64s
+OK S01_air_M1 tokens=1344 10.47s
+OK S02_air_M0 tokens=1410 11.32s
+OK S02_air_M1 tokens=651 2.67s
+DONE ok=4 err=0 total_tokens=21200 requests=27
+[2026-12-24 04:07:30] END rc=0
+[2026-12-24 04:10:37] START model=glm-4.5-air n=4
+OK S01_air_M0 tokens=1347 8.66s
+DONE ok=1 err=0 total_tokens=22547 requests=28
+[2026-12-24 04:10:46] END rc=0

@@ -1,0 +1,161 @@
+== A-6 analyze ==
+rows main=378 sens=70 per_ic=363258
+C1_NE_indifference_and_params {"ok": true, "violations": [], "n_checked": 448}
+C2_FP_converges_fixed_interior {"ok": true, "violations": [], "strict_rate_lt099_censored": [[0, 0.05, 0.7201, 1.0, 9505.0], [3, 0.05, 0.8585, 1.0, 9302.0], [6, 0.05, 0.9896, 1.0, 8237.0], [9, 0.05, 0.7971, 1.0, 9447.5], [12, 0.05, 0.6368, 1.0, 9584.0], [15, 0.05, 0.7201, 1.0, 9419.0], [24, 0.05, 0.6576, 1.0, 9590.0]]}
+C3_RD_jacobian_structure {"ok": true, "violations": [], "stats": [{"idx": 3, "mode": "fixed", "lam_bar": 0.05, "trace": 0.0, "det": 0.0066755026241113145, "foc_interior": false}, {"idx": 4, "mode": "fixed", "lam_bar": 0.14, "trace": 0.0, "det": 0.016920642440905322, "foc_interior": false}, {"idx": 5, "mode": "fixed", "lam_bar": 0.3, "trace": 0.0, "det": 0.02951274844262035, "foc_interior": false}, {"idx": 3, "mode": "fixed", "lam_bar": 0.05, "trace": 0.0, "det": 0.0066755026241113145, "foc_interior": false}, {"idx": 4, "mode": "fixed", "lam_bar": 0.14, "trace": 0.0, "det": 0.016920642440905322, "foc_interior": false},
+C4_results_vs_per_ic_internal {"ok": true, "violations": []}
+C5_recompute_from_script {"ok": true, "n_checked": 11, "mismatches": [], "WF_statistical": [{"idx": 4, "rate_recompute": 0.0, "rate_csv": 0.0, "abs_diff": 0.0, "ok": true}, {"idx": 31, "rate_recompute": 0.0, "rate_csv": 0.0, "abs_diff": 0.0, "ok": true}]}
+C6_RD_center_amplitude_preservation {"ok": true, "amp0": [0.12224299097802478, 0.24895761516925535, 0.21783666277525365], "amp1": [0.12224299833565973, 0.24896134321709504, 0.21783672341470606], "ratio": [1.0000000601886037, 1.0000149746286617, 1.0000002783711963]}
+BASELINE_CLEAN true
+M1_mu_star_flipped {"caught": true, "by": "C1", "violations": [4]}
+M2_FP_auditor_reversed {"caught": true, "by": "C2", "rate_mutant": 0.0, "rate_clean_rerun": 1.0, "final_mutant": [0.9994024407083101, 0.00010237071530942143]}
+M3_AI_sign_flip {"caught": true, "by": "C3", "trace": 0.0, "det": -0.016920642440905322}
+M4_basin_frac_tampered {"caught": true, "by": "C4"}
+M5_T_med_exceeds_Tmax {"caught": true, "by": "C4"}
+M6_per_ic_conv_flag_flipped {"caught": true, "by": "C4", "cell": 3844, "flipped_to": 0}
+ALL_MUTATIONS_CAUGHT True
+p_k*(G=15): inequality-form=0.123628; printed-form with Δ=G−R=0.123628; printed-form with Δ=0=-0.196815; paper example 0.1236
+
+== 主表（动力学 × 运营方模式；内点格点） ==
+FP        NR  fixed n=22 rate[min/mean/max]=0.637/0.926/1.000 ≥.9:16 <.5: 0 | 锚点 rate=1.000 Bx=1.00 By=1.00 T[Q25/med/Q75/Q90]=3712.0/4105.0/4535.0/4891.0 avg_conv=1.000 amp1=0.013 corner=0.00
+FP        NR  track n=22 rate[min/mean/max]=0.633/0.926/1.000 ≥.9:16 <.5: 0 | 锚点 rate=1.000 Bx=1.00 By=1.00 T[Q25/med/Q75/Q90]=3714.0/4105.0/4532.0/4891.0 avg_conv=1.000 amp1=0.013 corner=0.00
+HEDGE     NR  fixed n=22 rate[min/mean/max]=0.000/0.002/0.005 ≥.9: 0 <.5:22 | 锚点 rate=0.002 Bx=0.03 By=0.06 T[Q25/med/Q75/Q90]=2378.5/4757.0/7135.5/8562.6 avg_conv=0.004 amp1=0.040 corner=0.51
+HEDGE     NR  track n=22 rate[min/mean/max]=0.000/0.066/0.927 ≥.9: 1 <.5:21 | 锚点 rate=0.002 Bx=0.03 By=0.06 T[Q25/med/Q75/Q90]=2378.5/4757.0/7135.5/8562.6 avg_conv=0.004 amp1=0.062 corner=0.45
+RD        REP fixed n=22 rate[min/mean/max]=0.001/0.002/0.003 ≥.9: 0 <.5:22 | 锚点 rate=0.002 Bx=0.03 By=0.06 T[Q25/med/Q75/Q90]=2478.0/4956.0/7434.0/8920.8 avg_conv=0.125 amp1=0.650 corner=0.49
+RD        REP track n=22 rate[min/mean/max]=0.001/0.092/1.000 ≥.9: 2 <.5:20 | 锚点 rate=0.002 Bx=0.03 By=0.06 T[Q25/med/Q75/Q90]=2478.0/4956.0/7434.0/8920.8 avg_conv=0.125 amp1=0.642 corner=0.27
+LRD       REP fixed n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.000 corner=0.00
+LRD       REP track n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.000 corner=0.00
+WF        REP fixed n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.000 corner=1.00
+WF        REP track n=22 rate[min/mean/max]=0.000/0.019/0.274 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.000 corner=1.00
+HEDGE_BR  BR  fixed n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.001 corner=1.00
+HEDGE_BR  BR  track n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.001 corner=1.00
+RD_BR     BR  fixed n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.001 corner=1.00
+RD_BR     BR  track n=22 rate[min/mean/max]=0.000/0.000/0.000 ≥.9: 0 <.5:22 | 锚点 rate=0.000 Bx=0.00 By=0.00 T[Q25/med/Q75/Q90]=-1.0/-1.0/-1.0/-1.0 avg_conv=0.000 amp1=0.001 corner=1.00
+
+== 按λ̄（内点格点均值） ==
+FP     fixed λ̄=0.05 n=8 rate mean=0.796 [min 0.637, max 0.991] avg_conv=1.000 T_med(med)=9433.25
+FP     fixed λ̄=0.14 n=8 rate mean=1.000 [min 1.000, max 1.000] avg_conv=1.000 T_med(med)=5168.0
+FP     fixed λ̄=0.30 n=6 rate mean=0.999 [min 0.994, max 1.000] avg_conv=1.000 T_med(med)=3963.5
+FP     track λ̄=0.05 n=8 rate mean=0.796 [min 0.633, max 0.997] avg_conv=1.000 T_med(med)=9453.5
+FP     track λ̄=0.14 n=8 rate mean=1.000 [min 1.000, max 1.000] avg_conv=1.000 T_med(med)=4557.0
+FP     track λ̄=0.30 n=6 rate mean=0.999 [min 0.994, max 1.000] avg_conv=1.000 T_med(med)=3963.0
+HEDGE  fixed λ̄=0.05 n=8 rate mean=0.003 [min 0.001, max 0.005] avg_conv=0.003 T_med(med)=4647.5
+HEDGE  fixed λ̄=0.14 n=8 rate mean=0.001 [min 0.000, max 0.002] avg_conv=0.003 T_med(med)=4843.25
+HEDGE  fixed λ̄=0.30 n=6 rate mean=0.001 [min 0.001, max 0.003] avg_conv=0.013 T_med(med)=9344.0
+HEDGE  track λ̄=0.05 n=8 rate mean=0.003 [min 0.001, max 0.005] avg_conv=0.003 T_med(med)=4647.5
+HEDGE  track λ̄=0.14 n=8 rate mean=0.179 [min 0.000, max 0.927] avg_conv=0.173 T_med(med)=4605.0
+HEDGE  track λ̄=0.30 n=6 rate mean=0.001 [min 0.001, max 0.003] avg_conv=0.013 T_med(med)=9344.0
+RD     fixed λ̄=0.05 n=8 rate mean=0.002 [min 0.001, max 0.003] avg_conv=0.099 T_med(med)=4941.0
+RD     fixed λ̄=0.14 n=8 rate mean=0.002 [min 0.001, max 0.002] avg_conv=0.099 T_med(med)=4956.0
+RD     fixed λ̄=0.30 n=6 rate mean=0.001 [min 0.001, max 0.001] avg_conv=0.088 T_med(med)=9997.0
+RD     track λ̄=0.05 n=8 rate mean=0.002 [min 0.001, max 0.003] avg_conv=0.309 T_med(med)=4941.0
+RD     track λ̄=0.14 n=8 rate mean=0.251 [min 0.001, max 1.000] avg_conv=0.303 T_med(med)=4940.0
+RD     track λ̄=0.30 n=6 rate mean=0.001 [min 0.001, max 0.001] avg_conv=0.106 T_med(med)=9997.0
+LRD    fixed λ̄=0.05 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+LRD    fixed λ̄=0.14 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+LRD    fixed λ̄=0.30 n=6 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+LRD    track λ̄=0.05 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+LRD    track λ̄=0.14 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+LRD    track λ̄=0.30 n=6 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+WF     fixed λ̄=0.05 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+WF     fixed λ̄=0.14 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+WF     fixed λ̄=0.30 n=6 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+WF     track λ̄=0.05 n=8 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+WF     track λ̄=0.14 n=8 rate mean=0.053 [min 0.000, max 0.274] avg_conv=0.139 T_med(med)=9998.0
+WF     track λ̄=0.30 n=6 rate mean=0.000 [min 0.000, max 0.000] avg_conv=0.000 T_med(med)=-1
+
+== 同向性 ==
+FP_vs_RD {'n_interior': 44, 'same_side': 2, 'opposite': 30, 'other': 12}
+FP_vs_LRD {'n_interior': 44, 'same_side': 0, 'opposite': 32, 'other': 12}
+HEDGE_vs_RD {'n_interior': 44, 'same_side': 43, 'opposite': 1, 'other': 0}
+class_best_NR_vs_class_best_REP {'n_interior': 44, 'same_side': 2, 'opposite': 30, 'other': 12}
+
+== 判决 == {"anchor_idx": 4, "anchor": {"lam_bar": 0.14, "G": 15.0, "q_je": 0.5, "qO_mode": "fixed", "eps": 0.02, "T_max": 10000}, "rates_fixed": {"FP": 1.0, "HEDGE": 0.002081165452653486, "RD": 0.002081165452653486, "LRD": 0.0, "WF": 0.0}, "verdict_fixed": "不支持", "rates_track": {"FP": 1.0, "HEDGE": 0.002081165452653486, "RD": 0.002081165452653486, "LRD": 0.0, "WF": 0.0}, "T_conv_fixed": {"FP": {"q25": 3712.0, "med": 4105.0, "q75": 4535.0, "q90": 4891.0}, "HEDGE": {"q25": 2378.5, "med": 4757.0, "q75": 7135.5, "q90": 8562.6}, "RD": {"q25": 2478.0, "med": 4956.0, "q75": 7434.0, "q90": 8920.8}, "LRD": {"q25": -1.0, "med": -1.0, "q75": -1.0, "q90": -1.0}, "WF": {"q25": -1.0, "med": -1.0, "q75": -1.0, "q90": -1.0}}, "T_conv_track": {"FP": {"q25": 3714.0, "med": 4105.0, "q75": 4532.0, "q90": 4891.0}, "HEDGE": {"q25": 2378.5, "med": 4757.0, "q75": 7135.5, "q90": 8562.6}, "RD": {"q25": 2478.0, "med": 4956.0, "q75": 7434.0, "q90": 8920.8}, "LRD": {"q25": -1.0, "med": -1.0, "q75": -1.0, "q90": -1.0}, "WF": {"q25": -1.0, "med": -1.0, "q75": -1.0, "q90": -1.0}}, "avg_conv_fixed": {"FP": 1.0, "HEDGE": 0.004162330905306972, "RD": 0.12486992715920915, "LRD": 0.0, "WF": 0.0}, "avg_conv_track": {"FP": 1.0, "HEDGE": 0.004162330905306972, "RD": 0.12486992715920915, "LRD": 0.0, "WF": 0.0}, "criterion": "支持 ⇔ 五种动力学锚点收敛率均≥0.9；不支持 ⇔ 任一<0.5；否则不确定（预登记，script.py 头注 E5）"}
+
+== 敏感性（锚点 λ̄=0.14,G=15,q_J^e=0.5；21×21 初值） ==
+sens_bO   RD    fixed b_O=0.10 q_je=0.3 {}                                       int=1 qO*=0.040 rate=0.000 avg=0.261 T_med=-1.0 amp1=0.499 corner=0.55 final=(0.043,0.031)
+sens_bO   HEDGE fixed b_O=0.10 q_je=0.3 {}                                       int=1 qO*=0.040 rate=0.000 avg=0.002 T_med=-1.0 amp1=0.031 corner=0.59 final=(0.039,0.024)
+sens_bO   RD    track b_O=0.10 q_je=0.3 {}                                       int=1 qO*=0.040 rate=1.000 avg=0.998 T_med=1919.0 amp1=0.000 corner=0.00 final=(0.140,0.149)
+sens_bO   HEDGE track b_O=0.10 q_je=0.3 {}                                       int=1 qO*=0.040 rate=0.499 avg=0.465 T_med=2161.5 amp1=0.000 corner=0.13 final=(0.143,0.129)
+sens_bO   RD    fixed b_O=0.10 q_je=0.5 {}                                       int=1 qO*=0.000 rate=0.002 avg=0.113 T_med=9977.0 amp1=0.653 corner=0.48 final=(0.034,0.123)
+sens_bO   HEDGE fixed b_O=0.10 q_je=0.5 {}                                       int=1 qO*=0.000 rate=0.000 avg=0.005 T_med=-1.0 amp1=0.045 corner=0.51 final=(0.022,0.084)
+sens_bO   RD    track b_O=0.10 q_je=0.5 {}                                       int=1 qO*=0.000 rate=0.002 avg=0.113 T_med=9977.0 amp1=0.642 corner=0.27 final=(0.058,0.129)
+sens_bO   HEDGE track b_O=0.10 q_je=0.5 {}                                       int=1 qO*=0.000 rate=0.000 avg=0.005 T_med=-1.0 amp1=0.061 corner=0.46 final=(0.035,0.087)
+sens_bO   RD    fixed b_O=0.02 q_je=0.3 {}                                       int=0 qO*=0.358 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_bO   HEDGE fixed b_O=0.02 q_je=0.3 {}                                       int=0 qO*=0.358 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_bO   RD    track b_O=0.02 q_je=0.3 {}                                       int=0 qO*=0.358 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.033,0.000)
+sens_bO   HEDGE track b_O=0.02 q_je=0.3 {}                                       int=0 qO*=0.358 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.033,0.000)
+sens_bO   RD    fixed b_O=0.02 q_je=0.5 {}                                       int=1 qO*=0.022 rate=0.005 avg=0.188 T_med=9956.0 amp1=0.621 corner=0.58 final=(0.020,0.025)
+sens_bO   HEDGE fixed b_O=0.02 q_je=0.5 {}                                       int=1 qO*=0.022 rate=0.000 avg=0.005 T_med=-1.0 amp1=0.035 corner=0.57 final=(0.032,0.031)
+sens_bO   RD    track b_O=0.02 q_je=0.5 {}                                       int=1 qO*=0.022 rate=1.000 avg=0.998 T_med=2107.0 amp1=0.000 corner=0.00 final=(0.140,0.119)
+sens_bO   HEDGE track b_O=0.02 q_je=0.5 {}                                       int=1 qO*=0.022 rate=0.444 avg=0.410 T_med=3603.5 amp1=0.000 corner=0.25 final=(0.148,0.087)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 0.25, "schedule": "decay"}      int=1 qO*=0.000 rate=0.000 avg=0.002 T_med=-1.0 amp1=0.001 corner=0.55 final=(0.002,0.053)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 0.25, "schedule": "decay"}      int=1 qO*=0.000 rate=0.000 avg=0.002 T_med=-1.0 amp1=0.001 corner=0.55 final=(0.002,0.049)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 0.25, "schedule": "fixed"}      int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.969 corner=0.92 final=(0.000,0.005)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 0.25, "schedule": "fixed"}      int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.693 corner=0.64 final=(0.012,0.046)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 0.5, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.002 T_med=-1.0 amp1=0.020 corner=0.50 final=(0.023,0.051)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 0.5, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.002 T_med=-1.0 amp1=0.023 corner=0.49 final=(0.025,0.052)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 0.5, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.999 corner=1.00 final=(0.000,0.000)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 0.5, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.723 corner=0.70 final=(0.010,0.070)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 1.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.005 T_med=-1.0 amp1=0.045 corner=0.51 final=(0.022,0.084)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 1.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.005 T_med=-1.0 amp1=0.061 corner=0.46 final=(0.035,0.087)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 1.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.999 corner=1.00 final=(0.000,0.001)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 1.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.764 corner=0.78 final=(0.004,0.032)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 2.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.082 T_med=-1.0 amp1=0.082 corner=0.57 final=(0.014,0.066)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 2.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.082 T_med=-1.0 amp1=0.183 corner=0.42 final=(0.026,0.081)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 2.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.999 corner=1.00 final=(0.000,0.000)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 2.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.813 corner=0.80 final=(0.002,0.030)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 4.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.036 T_med=-1.0 amp1=0.227 corner=0.73 final=(0.002,0.028)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 4.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.127 T_med=-1.0 amp1=0.630 corner=0.48 final=(0.023,0.084)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 4.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.999 corner=1.00 final=(0.000,0.023)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 4.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.855 corner=0.87 final=(0.000,0.002)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 8.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.638 corner=0.93 final=(0.000,0.006)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 8.0, "schedule": "decay"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.667 corner=0.57 final=(0.020,0.067)
+sens_eta  HEDGE fixed b_O=0.10 q_je=0.5 {"eta0": 8.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=1.000 corner=1.00 final=(0.000,0.002)
+sens_eta  HEDGE track b_O=0.10 q_je=0.5 {"eta0": 8.0, "schedule": "fixed"}       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.881 corner=0.98 final=(0.000,0.001)
+sens_h    RD    fixed b_O=0.10 q_je=0.5 {"h": 0.05}                              int=1 qO*=0.000 rate=0.000 avg=0.152 T_med=-1.0 amp1=0.470 corner=0.46 final=(0.031,0.084)
+sens_h    RD    track b_O=0.10 q_je=0.5 {"h": 0.05}                              int=1 qO*=0.000 rate=0.000 avg=0.211 T_med=-1.0 amp1=0.528 corner=0.31 final=(0.060,0.095)
+sens_h    RD    fixed b_O=0.10 q_je=0.5 {"h": 0.1}                               int=1 qO*=0.000 rate=0.002 avg=0.113 T_med=9977.0 amp1=0.653 corner=0.48 final=(0.034,0.123)
+sens_h    RD    track b_O=0.10 q_je=0.5 {"h": 0.1}                               int=1 qO*=0.000 rate=0.002 avg=0.113 T_med=9977.0 amp1=0.642 corner=0.27 final=(0.058,0.129)
+sens_h    RD    fixed b_O=0.10 q_je=0.5 {"h": 0.2}                               int=1 qO*=0.000 rate=0.000 avg=0.125 T_med=-1.0 amp1=0.710 corner=0.48 final=(0.023,0.071)
+sens_h    RD    track b_O=0.10 q_je=0.5 {"h": 0.2}                               int=1 qO*=0.000 rate=0.000 avg=0.125 T_med=-1.0 amp1=0.640 corner=0.30 final=(0.033,0.115)
+sens_mut  LRD   fixed b_O=0.10 q_je=0.5 {"eps_mut": 0.001}                       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.113,0.246)
+sens_mut  LRD   track b_O=0.10 q_je=0.5 {"eps_mut": 0.001}                       int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.113,0.246)
+sens_mut  LRD   fixed b_O=0.10 q_je=0.5 {"eps_mut": 0.01}                        int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.240,0.613)
+sens_mut  LRD   track b_O=0.10 q_je=0.5 {"eps_mut": 0.01}                        int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.240,0.613)
+sens_mut  LRD   fixed b_O=0.10 q_je=0.5 {"eps_mut": 0.05}                        int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.439,0.565)
+sens_mut  LRD   track b_O=0.10 q_je=0.5 {"eps_mut": 0.05}                        int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=0.00 final=(0.439,0.565)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 100, "s": 1.0}                     int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 100, "s": 1.0}                     int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 100, "s": 5.0}                     int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 100, "s": 5.0}                     int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 100, "s": 20.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 100, "s": 20.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 1000, "s": 1.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 1000, "s": 1.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 1000, "s": 5.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 1000, "s": 5.0}                    int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 1000, "s": 20.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 1000, "s": 20.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 10000, "s": 1.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 10000, "s": 1.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 10000, "s": 5.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 10000, "s": 5.0}                   int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,0.000)
+sens_wf   WF    fixed b_O=0.10 q_je=0.5 {"N": 10000, "s": 20.0}                  int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+sens_wf   WF    track b_O=0.10 q_je=0.5 {"N": 10000, "s": 20.0}                  int=1 qO*=0.000 rate=0.000 avg=0.000 T_med=-1.0 amp1=0.000 corner=1.00 final=(0.000,1.000)
+
+== 桥接（A-3 式瞬时审计者） ==
+HEDGE_BR  fixed λ̄=0.05 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.0500 y=1占比=0.346 (μ*=0.164) amp1=0.0003
+HEDGE_BR  fixed λ̄=0.14 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.1399 y=1占比=0.346 (μ*=0.164) amp1=0.0007
+HEDGE_BR  fixed λ̄=0.30 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.2999 y=1占比=0.346 (μ*=0.164) amp1=0.0013
+HEDGE_BR  track λ̄=0.05 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.0500 y=1占比=0.346 (μ*=0.164) amp1=0.0003
+HEDGE_BR  track λ̄=0.14 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.1399 y=1占比=0.346 (μ*=0.164) amp1=0.0007
+HEDGE_BR  track λ̄=0.30 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.2999 y=1占比=0.346 (μ*=0.164) amp1=0.0013
+RD_BR     fixed λ̄=0.05 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.0499 y=1占比=0.345 (μ*=0.164) amp1=0.0005
+RD_BR     fixed λ̄=0.14 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.1398 y=1占比=0.345 (μ*=0.164) amp1=0.0014
+RD_BR     fixed λ̄=0.30 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.2996 y=1占比=0.345 (μ*=0.164) amp1=0.0024
+RD_BR     track λ̄=0.05 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.0499 y=1占比=0.345 (μ*=0.164) amp1=0.0005
+RD_BR     track λ̄=0.14 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.1398 y=1占比=0.345 (μ*=0.164) amp1=0.0014
+RD_BR     track λ̄=0.30 2D-rate=0.000 |x_T−λ̄|<0.02 比例=1.000 x_T中位=0.2995 y=1占比=0.345 (μ*=0.164) amp1=0.0024
+HEDGE_BR {'n': 44, 'x_within_02_mean': 0.972873900293255, 'combos_x_frac_ge09': 40, 'rate_2d_max': 0.0, 'y1_frac_med': 0.6799999999999999, 'y1_vs_mu_maxdev': 0.4165679490213272}
+RD_BR {'n': 44, 'x_within_02_mean': 0.972873900293255, 'combos_x_frac_ge09': 40, 'rate_2d_max': 0.0, 'y1_frac_med': 0.6795, 'y1_vs_mu_maxdev': 0.4165679490213272}

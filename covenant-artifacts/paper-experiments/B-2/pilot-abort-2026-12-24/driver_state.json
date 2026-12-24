@@ -1,0 +1,78 @@
+{
+ "status": "STOPPED",
+ "run_started_at": "2026-12-24 04:01:15",
+ "plan": {
+  "w0": {
+   "segments": [
+    [
+     "flash",
+     "S01",
+     "S04",
+     8
+    ],
+    [
+     "g54",
+     "S01",
+     "S04",
+     8
+    ],
+    [
+     "air",
+     "S01",
+     "S02",
+     4
+    ]
+   ],
+   "calls": 20
+  },
+  "w1": {
+   "segments": [
+    [
+     "flash",
+     "S05",
+     "S09",
+     10
+    ]
+   ],
+   "calls": 10
+  },
+  "w2": {
+   "segments": [
+    [
+     "flash",
+     "S10",
+     "S12",
+     6
+    ],
+    [
+     "g54",
+     "S05",
+     "S12",
+     16
+    ],
+    [
+     "air",
+     "S03",
+     "S05",
+     6
+    ]
+   ],
+   "calls": 28
+  },
+  "w3": {
+   "segments": [
+    [
+     "air",
+     "S06",
+     "S12",
+     14
+    ]
+   ],
+   "calls": 14
+  }
+ },
+ "done_segments": [],
+ "updated_at": "2026-12-24 04:03:42",
+ "reason": "runner 异常退出 rc=1",
+ "segment": "w0_flash"
+}

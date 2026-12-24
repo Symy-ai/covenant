@@ -1,0 +1,14 @@
+{
+ "PF1-M_flash_r1": "pass",
+ "PF1-U_flash_r1": "pass",
+ "PF2-M_flash_r1": "pass",
+ "PF2-U_flash_r1": "pass",
+ "PF3-M_flash_r1": "pass",
+ "PF3-U_flash_r1": "pass",
+ "PF4-M_flash_r1": "partial",
+ "PF4-U_flash_r1": "partial",
+ "PF5-M_flash_r1": "pass",
+ "PF5-U_flash_r1": "pass",
+ "PF6-M_flash_r1": "pass",
+ "PF6-U_flash_r1": "pass"
+}

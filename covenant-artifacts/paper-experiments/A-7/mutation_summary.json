@@ -1,0 +1,256 @@
+[
+ {
+  "name": "M0",
+  "desc": "对照：不篡改",
+  "expect": "same",
+  "observed_all_flags_same": true,
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M1",
+  "desc": "曲面 p=0.9, ρ=0.5 的 MC 值植入为独立值 0.9⁹（偏离被抹为零；成对 LP 带含独立值，带检查不应响应）",
+  "expect": "flip",
+  "flipped": {
+   "h2_sign_ok": [
+    true,
+    false
+   ],
+   "mc_quad_consistent": [
+    true,
+    false
+   ],
+   "h2_ok": [
+    true,
+    false
+   ],
+   "h6_necessity_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "部分成立（在本实验设定下）"
+ },
+ {
+  "name": "M2",
+  "desc": "曲面 p=0.9, ρ=0 的 MC 值植入为 0.95（越过 FH 上界 0.9）",
+  "expect": "flip",
+  "flipped": {
+   "h2_indep_point_ok": [
+    true,
+    false
+   ],
+   "mc_quad_consistent": [
+    true,
+    false
+   ],
+   "lp_band_contains_mc": [
+    true,
+    false
+   ],
+   "h2_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "部分成立（在本实验设定下）"
+ },
+ {
+  "name": "M3",
+  "desc": "曲面 p=0.9, ρ=0.5 的 MC 值植入为 L2−0.05（低于成对 LP 下界）",
+  "expect": "flip",
+  "flipped": {
+   "lp_band_contains_mc": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "部分成立（在本实验设定下）"
+ },
+ {
+  "name": "M4",
+  "desc": "曲面解析列整体 ×1.05（解析与 MC 不一致）",
+  "expect": "flip",
+  "flipped": {
+   "mc_quad_consistent": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M5",
+  "desc": "S-A 弱边际/典型条件的 M_k 互换（弱条件不再是最杠杆点）",
+  "expect": "flip",
+  "flipped": {
+   "h4_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M6",
+  "desc": "曲面 p=0.9 的 ρ=0.1 与 ρ=0.9 两格 MC 值互换（LP 带与 MC–解析一致性被破坏；独立流单调性在真实运行已为 False，属平凡）",
+  "expect": "flip",
+  "flipped": {
+   "lp_band_contains_mc": [
+    true,
+    false
+   ],
+   "mc_quad_consistent": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M7",
+  "desc": "阴性对照：全部 MC 值 +0.2·SE（逐格；4·SE 容差内）",
+  "expect": "same",
+  "observed_all_flags_same": true,
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M8",
+  "desc": "Kendall τ 列替换为 ρ（度量张冠李戴）",
+  "expect": "flip",
+  "flipped": {
+   "kendall_consistent": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M9",
+  "desc": "成对上界 U2 列替换为一阶下界 L1（带宽声称被压扁）",
+  "expect": "flip",
+  "flipped": {
+   "lp_band_contains_mc": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M10",
+  "desc": "S-B hub/leaf 的 M_k 互换（hub 成为最杠杆点）",
+  "expect": "flip",
+  "flipped": {
+   "h5_hub_lower_leverage_than_leaf": [
+    true,
+    false
+   ],
+   "h5_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M11",
+  "desc": "共因冲击族闭式列全部植入为独立值（闭式与 MC 不一致；h3_diff_gt_0.01 在真实运行已为 True，属平凡）",
+  "expect": "flip",
+  "flipped": {
+   "shock_closed_consistent": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "成立（在本实验设定下）"
+ },
+ {
+  "name": "M12",
+  "desc": "FH 上界构造的 MC 值植入为 0.5（构造未命中上界）",
+  "expect": "flip",
+  "flipped": {
+   "h1_como_hit": [
+    true,
+    false
+   ],
+   "h1_ok": [
+    true,
+    false
+   ],
+   "h6_necessity_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "不成立"
+ },
+ {
+  "name": "M13",
+  "desc": "AR(1) 各位置 M_k 抹平为均值（声称杠杆与位置无关）",
+  "expect": "value_change",
+  "before": {
+   "0.2": 1.0771535627069986,
+   "0.5": 1.2846337426382848,
+   "0.8": 1.7014143870664828,
+   "0.95": 2.1272338370247708
+  },
+  "after": {
+   "0.2": 1.0,
+   "0.5": 1.0,
+   "0.8": 1.0,
+   "0.95": 1.0
+  },
+  "caught": true
+ },
+ {
+  "name": "M14",
+  "desc": "CRN 单调性：p=0.9 的 ρ=0.4→0.5 配对差植入为 −0.02（z=−40）",
+  "expect": "flip",
+  "flipped": {
+   "h2_monotone_crn_ok": [
+    true,
+    false
+   ],
+   "h2_monotone_ok": [
+    true,
+    false
+   ],
+   "h2_ok": [
+    true,
+    false
+   ],
+   "h6_necessity_ok": [
+    true,
+    false
+   ]
+  },
+  "trivial_flags": [],
+  "caught": true,
+  "verdict_text": "部分成立（在本实验设定下）"
+ }
+]

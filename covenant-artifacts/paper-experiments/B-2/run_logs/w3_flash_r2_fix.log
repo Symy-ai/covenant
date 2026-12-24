@@ -1,0 +1,6 @@
+[note] 驱动器段名 w1_flash_r2 对两个 rep2 段重名，后一段（S08–S09 rep2）被跳过；此处按同参数补跑 4 条。
+OK S08_flash_M0r2 tokens=666 2.47s
+OK S08_flash_M1r2 tokens=651 2.94s
+OK S09_flash_M0r2 tokens=623 2.35s
+OK S09_flash_M1r2 tokens=611 2.18s
+DONE ok=4 err=0 total_tokens=63334 requests=90

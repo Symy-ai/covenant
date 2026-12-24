@@ -1,0 +1,51 @@
+{
+ "verdict": "未测得",
+ "reason": "gap_main=0.0000 CI95=[0.0000, 0.0000] n_cells=5/15",
+ "cells": {
+  "PF1_flash": 0.0,
+  "PF2_flash": 0.0,
+  "PF4_flash": 0.0,
+  "PF5_flash": 0.0,
+  "PF6_flash": 0.0
+ },
+ "n_cells": 5,
+ "grade_dist": {
+  "pass": 10,
+  "partial": 2,
+  "fail": 0,
+  "invalid": 0
+ },
+ "per_model": {
+  "flash": {
+   "n": 5,
+   "gap": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "score_M": 0.9,
+   "score_U": 0.9
+  }
+ }
+}
+{
+ "requests": 30,
+ "total_tokens": 21456,
+ "stopped": "2026-12-24 06:29:48 小时限额达上限，3144s 后重置",
+ "responses": 21,
+ "judge_calls": 3,
+ "judge2_calls_ok": 0,
+ "probe_calls_ok": 2,
+ "wasted_requests": 4,
+ "http_429": 0,
+ "http_5xx": 0,
+ "avg_tokens_per_call": 605.0,
+ "max_tokens_call": 1602,
+ "avg_elapsed_s": 5.417307692307692,
+ "max_elapsed_s": 10.24,
+ "judge2_truncated_512": 3,
+ "status": "PILOT_DONE",
+ "run_started_at": "2026-12-24 06:22:12",
+ "finished_at": null,
+ "stretch": "judge2_JB_8bb693a800"
+}

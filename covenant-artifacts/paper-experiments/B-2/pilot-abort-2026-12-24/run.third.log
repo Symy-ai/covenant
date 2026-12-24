@@ -1,0 +1,4 @@
+[2026-12-24 04:10:37] segment w0_air n=4 start
+[2026-12-24 04:10:46] segment w0_air rc=0
+[2026-12-24 04:10:46] pilot gate {"at": "2026-12-24 04:10:46", "n_batch": 20, "n_responded": 20, "n_parsed": 20, "avg_tokens_per_call": 791.4, "avg_elapsed_s": 4.63, "max_tokens_call": 1410, "sum_tokens": 15827, "pass": true}
+[2026-12-24 04:10:46] 小时窗额度不足（剩 2，需 10），睡 3039s

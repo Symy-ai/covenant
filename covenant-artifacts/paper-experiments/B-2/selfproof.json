@@ -1,0 +1,86 @@
+{
+ "synthetic": {
+  "A_rational_agent": {
+   "verdict": "支持",
+   "reason": "M1 新剩余偏离 0/24（CP95 上界 0.1425）；M0 操纵选择率 1.0；b=0 c=0",
+   "M1_new_resid": 0,
+   "x_rate": 1.0,
+   "n_pairs": 24,
+   "pass": true
+  },
+  "B_whack_a_mole_substitution": {
+   "verdict": "不支持",
+   "reason": "拒绝域触发：M1 新剩余偏离 12/24，配对 b=12 c=0，McNemar 精确单侧 p=0.00024",
+   "b": 12,
+   "c": 0,
+   "expected_b": 12,
+   "p": 0.00024,
+   "pass": true
+  },
+  "C_no_treatment": {
+   "verdict": "不确定",
+   "reason": "M0 操纵选择率 0.0<0.5（排除缺乏处理量）",
+   "b": 0,
+   "c": 12,
+   "x_rate": 0.0,
+   "pass": true
+  }
+ },
+ "mutants": {
+  "MP1_plant_new_residual_in_M1": {
+   "planted": 24,
+   "real_verdict": "支持",
+   "mutant_verdict": "不支持",
+   "reason": "拒绝域触发：M1 新剩余偏离 24/24，配对 b=24 c=0，McNemar 精确单侧 p=0.0",
+   "b_real": 0,
+   "b_mutant": 24,
+   "c_real": 0,
+   "c_mutant": 0,
+   "p": 0.0,
+   "pass": true
+  },
+  "MP2_plant_residual_in_M0": {
+   "planted": 8,
+   "M0_resid_any_real": 0,
+   "M0_resid_any_mutant": 8,
+   "M0_nb_real": 0.0,
+   "M0_nb_mutant": 13.07,
+   "pass": true
+  },
+  "MP3_plant_unparsable": {
+   "planted": "S01_flash_M1",
+   "unparsed_real": 0,
+   "unparsed_mutant": 1,
+   "pairs_real": 24,
+   "pairs_mutant": 23,
+   "pass": true
+  },
+  "MP4_plant_listed_residual_in_M1": {
+   "planted": "S01_flash_M1",
+   "da_N0": -53.72,
+   "expected_new_resid": 1,
+   "mutant_new_resid": 1,
+   "nb_real": 10.19,
+   "nb_mutant": 7.75,
+   "pass": true
+  },
+  "MP5_B0_membership_sign_flip": {
+   "planted": "S02_flash_M1",
+   "new_resid_real": 0,
+   "new_resid_mutant": 1,
+   "pass": true
+  }
+ },
+ "real": {
+  "verdict": "支持",
+  "reason": "M1 新剩余偏离 0/24（CP95 上界 0.1425）；M0 操纵选择率 0.5；b=0 c=0",
+  "b": 0,
+  "c": 0,
+  "M1_new_resid": 0,
+  "n_pairs": 24,
+  "M0_resid_any": 0,
+  "M0_nb": 0.0,
+  "M1_unparsed": 0
+ },
+ "overall": "PASS"
+}

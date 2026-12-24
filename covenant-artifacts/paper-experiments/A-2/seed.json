@@ -1,0 +1,281 @@
+{
+  "experiment": "A-2 (X38) E2 20,000 组随机参数交叉验证独立复现",
+  "paper_claims_verified": [
+    "卷四 L1074 定理 7 (E-3) E2",
+    "卷五 L293 定理 3 E2",
+    "卷五 L635 数值验证",
+    "卷五 定理 5 (T5) 欠供给",
+    "卷五 定理 6 (M5) 几何级数",
+    "附带：卷五 定理 2 N̄ 与 α=0 闭式/极限"
+  ],
+  "self_added_assumptions": [
+    "采样域 N∈{2..50} 等概率, μG,α,β,φ_shape,κ ~ U(0,2)（论文未给作者域）",
+    "seed=20261221, numpy default_rng(PCG64), 抽样顺序 muG,alpha,beta,phi,kappa,N",
+    "凸成本例 c=κγ+10γ²（曲率自加，保证区域内 T5 解为内点）",
+    "γ̄=1 与 γ̄~U(0,1]（seed 20261222）",
+    "T2 补充流 seed 20261223, n=5000",
+    "容差 1e-12 绝对（任务给定）"
+  ],
+  "tolerance": 1e-12,
+  "n_samples": 20000,
+  "n_in_region": 3791,
+  "acceptance_rate": 0.18955,
+  "paper_reported_in_region": 5405,
+  "max_abs_err_in_region": {
+    "C1_E2_1st_vs_2nd": 1.7208456881689926e-15,
+    "C2_direct_vs_E2": 4.773959005888173e-15,
+    "C2b_bisect_vs_E2": 4.773959005888173e-15,
+    "C2c_direct_gbar_vs_E2": 6.890321646579878e-15,
+    "C6a_gain_identity": 1.5543122344752192e-15,
+    "C6b_surplus_identity": 0.0,
+    "C6c_uP_zero": 0.0,
+    "C0_range": 0.0
+  },
+  "n_mismatches": 0,
+  "checks": {
+    "C0_delta_star_in_(0,1)": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C1_E2_1st_vs_2nd": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C2_direct_vs_E2": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C2b_bisect_vs_E2": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C2c_direct_gbar_rand_vs_E2": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C3a_maintained_at_(delta*+1)/2": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C3b_deviate_at_delta*/2": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C4_punishment_stage_Nash": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C6a_gain_identity": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C6b_surplus_identity": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "C6c_uP_zero": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "T5_margStrict_identity": {
+      "ok": 3791,
+      "total": 3791
+    },
+    "T5_gamma_star_lt_gamma_ss": {
+      "ok": 3791,
+      "total": 3791
+    }
+  },
+  "C3_margin": {
+    "min_Vc_minus_Vd_at_hi": 0.004338228016275397,
+    "min_Vd_minus_Vc_at_lo": 1.9908232611387522e-05
+  },
+  "C3c_finite_horizon": {
+    "T_rule": "min(5000, ceil(log(1e-8)/log δ))",
+    "n_cases": 380,
+    "within_tail_plus_noise_bound": 380,
+    "max_err_over_tail_bound": 1.0000007574886516
+  },
+  "exact_rational_layer": {
+    "n": 3791,
+    "E2_eq_2nd": 3791,
+    "direct_eq_E2": 3791,
+    "gain_eq": 3791,
+    "surplus_eq": 3791,
+    "in_0_1": 3791
+  },
+  "alpha0_closed_form_and_limit": {
+    "n": 349,
+    "closed_ok": 349,
+    "limit_gap_ok": 349,
+    "limit_ok": 349
+  },
+  "T5_convex_cost_example": "c(γ)=κγ+10γ²",
+  "T5_numeric_argmax_err": 3.7523177343068426e-09,
+  "T5_numeric_objvalue_err": 7.313039063205906e-13,
+  "T5_strict_all_in_region": true,
+  "T5_inregion_gamma_star_corner0_gamma_ss_interior": true,
+  "T5B_cond(i)&beta_phi>0": {
+    "n": 13418,
+    "strict_all": true,
+    "interior_cases": 9627,
+    "numeric_argmax_err": 6.406944530468195e-09,
+    "argmax_tol": 1e-07
+  },
+  "T5_N1_equality_err": 0.0,
+  "T2_anon_degradation": {
+    "n_checked(non-boundary)": 5000,
+    "ok": 5000
+  },
+  "M5_geometric": {
+    "exact": [
+      {
+        "x": "1/10",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      },
+      {
+        "x": "1/2",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      },
+      {
+        "x": "9/10",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      },
+      {
+        "x": "99/100",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      },
+      {
+        "x": "999/1000",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      },
+      {
+        "x": "9999/10000",
+        "T": 200,
+        "partial_eq_truncated_closed": true,
+        "inf_closed_minus_partial_eq_tail": true
+      }
+    ],
+    "float": [
+      {
+        "x": 0.1,
+        "T": 12,
+        "abs_err": 1.1110556918936254e-13,
+        "tail_bound": 1.1111111111111119e-13,
+        "noise_bound_total": 1.1146489848095282e-13,
+        "within_bound": true
+      },
+      {
+        "x": 0.5,
+        "T": 40,
+        "abs_err": 9.094947017729282e-13,
+        "tail_bound": 9.094947017729282e-13,
+        "noise_bound_total": 9.14221523458003e-13,
+        "within_bound": true
+      },
+      {
+        "x": 0.9,
+        "T": 263,
+        "abs_err": 8.316902722071973e-12,
+        "tail_bound": 8.318068490159433e-12,
+        "noise_bound_total": 8.382328439435496e-12,
+        "within_bound": true
+      },
+      {
+        "x": 0.99,
+        "T": 2750,
+        "abs_err": 9.826806035562186e-11,
+        "tail_bound": 9.826986011863246e-11,
+        "noise_bound_total": 9.927447550899925e-11,
+        "within_bound": true
+      },
+      {
+        "x": 0.999,
+        "T": 27618,
+        "abs_err": 9.980567483580671e-10,
+        "tail_bound": 9.982040173952867e-10,
+        "noise_bound_total": 1.0112944953473176e-09,
+        "within_bound": true
+      }
+    ],
+    "all_exact_ok": true,
+    "all_float_ok": true,
+    "tau0_zero": true
+  },
+  "paper_numeric_example": {
+    "num": "19/80 = 0.2375",
+    "den": "7/16 = 0.4375",
+    "delta_star_exact": "19/35",
+    "delta_star": 0.5428571428571428,
+    "paper_approx_0.543": true,
+    "limit_N_inf": 0.6,
+    "limit_exact": "3/5"
+  },
+  "mutations": {
+    "M1_E2_missing_(N-1)/N": 3791,
+    "M2_uD_share_N/N": 3791,
+    "M3_drop_cond_(ii)": 9627,
+    "M3_total_out-of-region(ii)_samples": 9627,
+    "M4a_perturb_+1e-11": 3791,
+    "M4b_perturb_+1e-13_(expected_0)": 0,
+    "M5_gamma_ss_diluted_(strictness_lost)": 3791,
+    "M6_alpha0_closed_form_on_alpha!=0": 3791,
+    "all_caught": true
+  },
+  "acceptance_scan_exploratory": {
+    "D0_card: all U(0,2), N∈{2..50}": {
+      "p_region": 0.193574,
+      "se": 0.0003950988566472953,
+      "expected_of_20000": 3871.48
+    },
+    "D1: all U(0,1), N∈{2..50}": {
+      "p_region": 0.1087,
+      "se": 0.00031126244553431113,
+      "expected_of_20000": 2174.0
+    },
+    "D2: all U(0,2), N∈{2..10}": {
+      "p_region": 0.148469,
+      "se": 0.00035556427835062396,
+      "expected_of_20000": 2969.3799999999997
+    },
+    "D3: all U(0,2), N∈{2..100}": {
+      "p_region": 0.202566,
+      "se": 0.00040191170130266174,
+      "expected_of_20000": 4051.3199999999997
+    },
+    "D4: μG,α,β,φ~U(0,2), κ~U(0,1), N∈{2..50}": {
+      "p_region": 0.151027,
+      "se": 0.0003580751949954087,
+      "expected_of_20000": 3020.54
+    },
+    "D5: μG,α,β,φ~U(0,1), κ~U(0,1/2), N∈{2..50}": {
+      "p_region": 0.130908,
+      "se": 0.0003372997117342379,
+      "expected_of_20000": 2618.16
+    },
+    "paper_reported_5405_of_20000": {
+      "p_region": 0.27025
+    }
+  },
+  "runtime_s": 3.632355152978562,
+  "env": {
+    "python": "3.12.3",
+    "numpy": "2.2.5",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "files_sha256": {
+    "params.csv": "883e4be87aa8341c94dd7567543470e67bb0a0f3016697361fdc043fdf3d9fc5",
+    "mismatches.csv": "dee004883aaa5306217b0df03aa738732de832c8b07bad4923a9f8e6b0b99466",
+    "e2_crossval.py": "4023a577f0abd0e7c82e0e2cae9c95f8caa1068dbba4760590f452c6501afc30"
+  }
+}

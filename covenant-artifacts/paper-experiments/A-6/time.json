@@ -1,0 +1,10 @@
+{
+ "total_s": 657.8229322433472,
+ "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+ "numpy": "2.2.5",
+ "stages": [
+  "main",
+  "sens"
+ ],
+ "script_sha256": "ed8f4a7e61cc41ccf6344809d3858eec4514e910267a10c89cdd59370380d549"
+}

@@ -1,0 +1,12 @@
+[2026-12-24 12:05:57] START phase=pilot py=/home/spark/venv/bin/python
+Traceback (most recent call last):
+  File "/home/spark/briefs/paper-experiments/B-5/driver.py", line 241, in <module>
+    main()
+  File "/home/spark/briefs/paper-experiments/B-5/driver.py", line 229, in main
+    cells = cells_for(a.run)
+            ^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/B-5/driver.py", line 171, in cells_for
+    order = load_json(os.path.join(HERE, "seed.json"))["cell_order_full"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: load_json() missing 1 required positional argument: 'default'
+[2026-12-24 12:05:57] END phase=pilot rc=1

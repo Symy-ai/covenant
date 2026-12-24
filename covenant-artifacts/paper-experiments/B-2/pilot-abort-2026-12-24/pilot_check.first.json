@@ -1,0 +1,11 @@
+{
+ "at": "2026-12-24 04:07:30",
+ "n_batch": 20,
+ "n_responded": 20,
+ "n_parsed": 16,
+ "avg_tokens_per_call": 809.5,
+ "avg_elapsed_s": 4.93,
+ "max_tokens_call": 1709,
+ "sum_tokens": 16189,
+ "pass": false
+}

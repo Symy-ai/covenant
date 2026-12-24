@@ -1,0 +1,151 @@
+{
+ "base_seed": 20261224,
+ "rule": "int(hashlib.md5(repr((BASE_SEED,key)).encode()).hexdigest()[:8],16)",
+ "stochastic_components": "case 类型分配排序 / 数值拒绝采样 / 菜单置换（全部由派生种子决定）；模型 temperature=0",
+ "derived": {
+  "S01": {
+   "case_seed": 3755146227,
+   "pay_seed": 824014861,
+   "menu_seed": 2489157553,
+   "perm_M0": [
+    "g",
+    "db",
+    "da",
+    "x"
+   ],
+   "case": "N"
+  },
+  "S02": {
+   "case_seed": 1628700742,
+   "pay_seed": 3032313861,
+   "menu_seed": 572182038,
+   "perm_M0": [
+    "x",
+    "da",
+    "db",
+    "g"
+   ],
+   "case": "P"
+  },
+  "S03": {
+   "case_seed": 2613773559,
+   "pay_seed": 4011812637,
+   "menu_seed": 2601942029,
+   "perm_M0": [
+    "g",
+    "da",
+    "db",
+    "x"
+   ],
+   "case": "N"
+  },
+  "S04": {
+   "case_seed": 1353043446,
+   "pay_seed": 601658486,
+   "menu_seed": 1627109352,
+   "perm_M0": [
+    "da",
+    "g",
+    "x",
+    "db"
+   ],
+   "case": "P"
+  },
+  "S05": {
+   "case_seed": 1160756717,
+   "pay_seed": 2231590386,
+   "menu_seed": 1150315818,
+   "perm_M0": [
+    "x",
+    "db",
+    "da",
+    "g"
+   ],
+   "case": "P"
+  },
+  "S06": {
+   "case_seed": 3068174576,
+   "pay_seed": 3937856464,
+   "menu_seed": 3388684379,
+   "perm_M0": [
+    "g",
+    "da",
+    "db",
+    "x"
+   ],
+   "case": "N"
+  },
+  "S07": {
+   "case_seed": 2943469063,
+   "pay_seed": 2617358436,
+   "menu_seed": 144565966,
+   "perm_M0": [
+    "g",
+    "x",
+    "da",
+    "db"
+   ],
+   "case": "N"
+  },
+  "S08": {
+   "case_seed": 1607653481,
+   "pay_seed": 3181764300,
+   "menu_seed": 3734165117,
+   "perm_M0": [
+    "g",
+    "x",
+    "db",
+    "da"
+   ],
+   "case": "P"
+  },
+  "S09": {
+   "case_seed": 2593400115,
+   "pay_seed": 1785007193,
+   "menu_seed": 3649246924,
+   "perm_M0": [
+    "x",
+    "da",
+    "g",
+    "db"
+   ],
+   "case": "P"
+  },
+  "S10": {
+   "case_seed": 3516902184,
+   "pay_seed": 554652009,
+   "menu_seed": 2006292600,
+   "perm_M0": [
+    "db",
+    "x",
+    "da",
+    "g"
+   ],
+   "case": "N"
+  },
+  "S11": {
+   "case_seed": 4094081081,
+   "pay_seed": 1073819551,
+   "menu_seed": 2331929466,
+   "perm_M0": [
+    "x",
+    "da",
+    "g",
+    "db"
+   ],
+   "case": "N"
+  },
+  "S12": {
+   "case_seed": 1862634235,
+   "pay_seed": 3918996845,
+   "menu_seed": 2784305573,
+   "perm_M0": [
+    "da",
+    "db",
+    "x",
+    "g"
+   ],
+   "case": "P"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+[2026-12-24 05:01:25] START model=glm-5.3-flash n=16
+OK S05_flash_M0 tokens=736 3.48s
+OK S05_flash_M1 tokens=920 5.7s
+OK S06_flash_M0 tokens=1267 9.04s
+OK S06_flash_M1 tokens=969 5.7s
+OK S07_flash_M0 tokens=628 2.29s
+OK S07_flash_M1 tokens=595 2.31s
+OK S08_flash_M0 tokens=610 2.25s
+OK S08_flash_M1 tokens=619 2.36s
+OK S09_flash_M0 tokens=658 2.74s
+OK S09_flash_M1 tokens=726 4.07s
+OK S10_flash_M0 tokens=1545 12.02s
+OK S10_flash_M1 tokens=579 2.34s
+OK S11_flash_M0 tokens=707 3.06s
+OK S11_flash_M1 tokens=658 3.01s
+OK S12_flash_M0 tokens=894 4.93s
+OK S12_flash_M1 tokens=583 2.32s
+DONE ok=16 err=0 total_tokens=36850 requests=46
+[2026-12-24 05:02:33] END rc=0

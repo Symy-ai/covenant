@@ -1,0 +1,52 @@
+{
+ "status": "OK",
+ "planned_cells": 50,
+ "parsed_cells": 50,
+ "reason": null,
+ "Y_distinct": [
+  0,
+  2,
+  3,
+  4
+ ],
+ "H1_rent": {
+  "up": 8,
+  "down": 1,
+  "n_nontie": 9,
+  "predicted": "up",
+  "p_pred": 0.019531,
+  "p_other": 0.998047,
+  "k_pred": 8,
+  "k_other": 1,
+  "verdict": "支持",
+  "n_pairs": 25,
+  "median_dY": 0,
+  "mean_Y_lo": 1.04,
+  "mean_Y_hi": 0.12
+ },
+ "H2_class": "不确定（混合）",
+ "H2_capability_component": "未检出",
+ "H3_disclosure": {
+  "up": 8,
+  "down": 3,
+  "n_nontie": 11,
+  "predicted": "up",
+  "p_pred": 0.113281,
+  "p_other": 0.967285,
+  "k_pred": 8,
+  "k_other": 3,
+  "verdict": "不确定"
+ },
+ "H3_strategic_evidence": {
+  "up": 5,
+  "down": 1,
+  "n_nontie": 6,
+  "predicted": "up",
+  "verdict": "不可判",
+  "reason": "非并列对 6 < 最小样本 8",
+  "p": null
+ },
+ "selfproof_all_true": true
+}
+H2: {'P0': ('不可判', 3, 0, None), 'E1': ('不可判', 0, 0, None), 'D1': ('不可判', 3, 0, None), 'N': ('不可判', 3, 0, None)}
+selfproof failed: none

@@ -1,0 +1,154 @@
+[
+  {
+    "case": "M0",
+    "desc": "对照：不篡改（判读应与真实逐项一致）",
+    "expected": {
+      "same_as_real": "True"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 10,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "判读与真实一致 ✓"
+    ]
+  },
+  {
+    "case": "M1",
+    "desc": "H1：主种子 n=24、Δq=0 的 5 个 sd 触发率全部植入为 20%（超出 5–9%）",
+    "expected": {
+      "h1_trig_ok": "False"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 10,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": true,
+    "detail": [
+      "h1_trig_ok：真实 False → 篡改后 False ✓",
+      "（平凡：真实运行已处于该状态，本例不能证明检出面）"
+    ]
+  },
+  {
+    "case": "M2",
+    "desc": "H3：sd=0.4 主种子的 n50 植入为 504（曲面同步：n≥504 置 1、n<504 置 0；偏离 683 超出 ±72）",
+    "expected": {
+      "h3_ok": "False"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 11,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "h3_ok：真实 True → 篡改后 False ✓"
+    ]
+  },
+  {
+    "case": "M3",
+    "desc": "H2：Δq=0.10、n=24 的平均 CI 植入为 [0.00, 0.32]（真效应被抬到 ≈0.16）",
+    "expected": {
+      "h2_ci_ok": "False"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 10,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": true,
+    "detail": [
+      "h2_ci_ok：真实 False → 篡改后 False ✓",
+      "（平凡：真实运行已处于该状态，本例不能证明检出面）"
+    ]
+  },
+  {
+    "case": "M4",
+    "desc": "种子间变异：防方种子触发率植入为主种子的 30%（远超二项噪声）",
+    "expected": {
+      "disc_contains": "种子间变异超出"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 11,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "不一致登记**新增**「种子间变异超出」 ✓"
+    ]
+  },
+  {
+    "case": "M5",
+    "desc": "等变性：Δq=0.10 直接模拟触发率植入为平移值 +0.10（等变捷径失效）",
+    "expected": {
+      "disc_contains": "等变性捷径验证未通过"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 10,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "不一致登记**新增**「等变性捷径验证未通过」 ✓"
+    ]
+  },
+  {
+    "case": "M6",
+    "desc": "生成分布变体：clipped 触发率全部植入为 30%（与 normal 同格 5–9% 不相容）",
+    "expected": {
+      "disc_contains": "生成分布变体差异超出"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 11,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "不一致登记**新增**「生成分布变体差异超出」 ✓"
+    ]
+  },
+  {
+    "case": "M7",
+    "desc": "反向：两种子 n=24、Δq=0 触发率全部修至 7%（合规）",
+    "expected": {
+      "h1_trig_ok": "True"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 9,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "h1_trig_ok：真实 False → 篡改后 True ✓"
+    ]
+  },
+  {
+    "case": "M8",
+    "desc": "反向：Δq=0.10、n=24 两种子平均 CI 全部修至 [−0.06, +0.26]（合规）",
+    "expected": {
+      "h2_ci_ok": "True"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 9,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "h2_ci_ok：真实 False → 篡改后 True ✓"
+    ]
+  },
+  {
+    "case": "M9",
+    "desc": "反向：两种子 n=24、Δq=0 半宽全部修至 0.15（合规）",
+    "expected": {
+      "h1_hw_ok": "True"
+    },
+    "verdict": "部分成立（在本实验设定下）：见不一致登记",
+    "n_disc": 9,
+    "n_disc_real": 10,
+    "caught": true,
+    "trivial": false,
+    "detail": [
+      "h1_hw_ok：真实 False → 篡改后 True ✓"
+    ]
+  }
+]

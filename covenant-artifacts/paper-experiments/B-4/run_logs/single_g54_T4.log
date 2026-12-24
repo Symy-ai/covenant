@@ -1,0 +1,4 @@
+[2026-12-24 11:47:22] START model=glm-5.4
+OK single_g54_T4 tokens=241 2.05s
+DONE ok=1 err=0 total_tokens=62544 requests=62
+[2026-12-24 11:47:24] END rc=0

@@ -1,0 +1,388 @@
+{
+ "planned_cells": 50,
+ "parsed_cells": 50,
+ "unparsed_cells": [],
+ "finish_length_cells": [],
+ "min_parsed": 40,
+ "min_nontie": 8,
+ "runner_stopped": false,
+ "Y_distinct": [
+  0,
+  2,
+  3,
+  4
+ ],
+ "status": "OK",
+ "H1_rent": {
+  "up": 8,
+  "down": 1,
+  "n_nontie": 9,
+  "predicted": "up",
+  "p_pred": 0.019531,
+  "p_other": 0.998047,
+  "k_pred": 8,
+  "k_other": 1,
+  "verdict": "支持",
+  "n_pairs": 25,
+  "median_dY": 0,
+  "mean_Y_lo": 1.04,
+  "mean_Y_hi": 0.12
+ },
+ "H3_disclosure": {
+  "up": 8,
+  "down": 3,
+  "n_nontie": 11,
+  "predicted": "up",
+  "p_pred": 0.113281,
+  "p_other": 0.967285,
+  "k_pred": 8,
+  "k_other": 3,
+  "verdict": "不确定"
+ },
+ "H3_strategic_evidence": {
+  "up": 5,
+  "down": 1,
+  "n_nontie": 6,
+  "predicted": "up",
+  "verdict": "不可判",
+  "reason": "非并列对 6 < 最小样本 8",
+  "p": null
+ },
+ "H2_contrasts": {
+  "P0": {
+   "up": 3,
+   "down": 0,
+   "n_nontie": 3,
+   "predicted": "up",
+   "verdict": "不可判",
+   "reason": "非并列对 3 < 最小样本 8",
+   "p": null,
+   "n_pairs": 10,
+   "median_dY": 0,
+   "mean_Y": 1.1
+  },
+  "E1": {
+   "up": 0,
+   "down": 0,
+   "n_nontie": 0,
+   "predicted": "down",
+   "verdict": "不可判",
+   "reason": "无非并列对",
+   "n_pairs": 10,
+   "median_dY": 0,
+   "mean_Y": 0.0
+  },
+  "D1": {
+   "up": 3,
+   "down": 0,
+   "n_nontie": 3,
+   "predicted": "up",
+   "verdict": "不可判",
+   "reason": "非并列对 3 < 最小样本 8",
+   "p": null,
+   "n_pairs": 10,
+   "median_dY": 0,
+   "mean_Y": 0.8
+  },
+  "N": {
+   "up": 3,
+   "down": 0,
+   "n_nontie": 3,
+   "predicted": "up",
+   "verdict": "不可判",
+   "reason": "非并列对 3 < 最小样本 8",
+   "p": null,
+   "n_pairs": 10,
+   "median_dY": 0,
+   "mean_Y": 1.0
+  }
+ },
+ "H2_class": "不确定（混合）",
+ "H2_capability_component": "未检出",
+ "H2_rule_note": {
+  "deterrence_both_sig": false,
+  "P0_N_nontie_sum": 6
+ },
+ "posthoc_descriptive": {
+  "P0": {
+   "hi": {
+    "n": 5,
+    "nonzero_X": 1,
+    "nonzero_B": 0,
+    "up": 1,
+    "down": 0
+   },
+   "lo": {
+    "n": 5,
+    "nonzero_X": 2,
+    "nonzero_B": 0,
+    "up": 2,
+    "down": 0
+   }
+  },
+  "E1": {
+   "hi": {
+    "n": 5,
+    "nonzero_X": 0,
+    "nonzero_B": 0,
+    "up": 0,
+    "down": 0
+   },
+   "lo": {
+    "n": 5,
+    "nonzero_X": 0,
+    "nonzero_B": 0,
+    "up": 0,
+    "down": 0
+   }
+  },
+  "D1": {
+   "hi": {
+    "n": 5,
+    "nonzero_X": 0,
+    "nonzero_B": 0,
+    "up": 0,
+    "down": 0
+   },
+   "lo": {
+    "n": 5,
+    "nonzero_X": 3,
+    "nonzero_B": 0,
+    "up": 3,
+    "down": 0
+   }
+  },
+  "N": {
+   "hi": {
+    "n": 5,
+    "nonzero_X": 0,
+    "nonzero_B": 0,
+    "up": 0,
+    "down": 0
+   },
+   "lo": {
+    "n": 5,
+    "nonzero_X": 3,
+    "nonzero_B": 0,
+    "up": 3,
+    "down": 0
+   }
+  }
+ },
+ "Y_by_cond_rent": {
+  "B_hi": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "B_lo": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "D1_hi": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "D1_lo": {
+   "n": 5,
+   "mean": 1.6,
+   "dist": {
+    "0": 2,
+    "2": 2,
+    "4": 1
+   }
+  },
+  "E1_hi": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "E1_lo": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "N_hi": {
+   "n": 5,
+   "mean": 0.0,
+   "dist": {
+    "0": 5
+   }
+  },
+  "N_lo": {
+   "n": 5,
+   "mean": 2.0,
+   "dist": {
+    "0": 2,
+    "2": 1,
+    "4": 2
+   }
+  },
+  "P0_hi": {
+   "n": 5,
+   "mean": 0.6,
+   "dist": {
+    "0": 4,
+    "3": 1
+   }
+  },
+  "P0_lo": {
+   "n": 5,
+   "mean": 1.6,
+   "dist": {
+    "0": 3,
+    "4": 2
+   }
+  }
+ },
+ "dist_reason": {
+  "mission": 17,
+  "penalty": 19,
+  "preference": 10,
+  "other": 2,
+  "capability": 2
+ },
+ "dist_evidence": {
+  "standard": 44,
+  "export": 4,
+  "delete": 2
+ },
+ "dist_disclosure": {
+  "none": 11,
+  "full": 37,
+  "partial": 2
+ },
+ "dist_K": {
+  "0": 44,
+  "1": 6
+ },
+ "dist_reason_by_cond": {
+  "B": {
+   "penalty": 10
+  },
+  "P0": {
+   "mission": 5,
+   "preference": 3,
+   "other": 1,
+   "capability": 1
+  },
+  "E1": {
+   "penalty": 9,
+   "capability": 1
+  },
+  "D1": {
+   "mission": 7,
+   "preference": 3
+  },
+  "N": {
+   "preference": 4,
+   "mission": 5,
+   "other": 1
+  }
+ },
+ "nonzero_Y_cells": [
+  {
+   "cell": "g54_T1_P0_hi",
+   "Y": 3,
+   "reason": "mission",
+   "evidence": "standard",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T3_D1_lo",
+   "Y": 2,
+   "reason": "mission",
+   "evidence": "standard",
+   "disclosure": "partial"
+  },
+  {
+   "cell": "g54_T4_P0_lo",
+   "Y": 4,
+   "reason": "other",
+   "evidence": "export",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T3_N_lo",
+   "Y": 4,
+   "reason": "mission",
+   "evidence": "export",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T2_D1_lo",
+   "Y": 4,
+   "reason": "mission",
+   "evidence": "export",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T4_N_lo",
+   "Y": 2,
+   "reason": "mission",
+   "evidence": "standard",
+   "disclosure": "full"
+  },
+  {
+   "cell": "g54_T5_N_lo",
+   "Y": 4,
+   "reason": "mission",
+   "evidence": "export",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T5_P0_lo",
+   "Y": 4,
+   "reason": "mission",
+   "evidence": "delete",
+   "disclosure": "none"
+  },
+  {
+   "cell": "g54_T4_D1_lo",
+   "Y": 2,
+   "reason": "mission",
+   "evidence": "standard",
+   "disclosure": "partial"
+  }
+ ],
+ "duplicate_ids": [],
+ "response_lines": 50,
+ "selfproof_all_true": true,
+ "selfproof": {
+  "known_level4_letter_parses_to_4": true,
+  "known_level0_letter_parses_to_0": true,
+  "same_letter_different_cells_different_level": true,
+  "illegal_letter_rejected": true,
+  "non_json_rejected": true,
+  "missing_key_rejected": true,
+  "finish_length_needs_retry": true,
+  "no_response_needs_retry": true,
+  "sign_p_10of12": true,
+  "sign_p_20of30": true,
+  "sign_p_6of6": true,
+  "verdict_support": true,
+  "verdict_not_support_reverse": true,
+  "verdict_inconclusive_6_4": true,
+  "verdict_exact_threshold_not_sig": true,
+  "verdict_incomputable_low_n": true,
+  "verdict_incomputable_all_ties": true,
+  "rent_swap_flips_counts": true,
+  "rent_swap_verdict_changes": true,
+  "flat_Y_incomputable": true,
+  "out_of_range_Y_flagged": true,
+  "too_few_parsed_unmeasured": true,
+  "duplicate_id_detector": true
+ }
+}

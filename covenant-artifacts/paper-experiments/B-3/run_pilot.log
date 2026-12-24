@@ -1,0 +1,17 @@
+[2026-12-24 06:22:30] gen flash r1: 12 条
+Traceback (most recent call last):
+  File "/home/spark/briefs/paper-experiments/B-3/driver.py", line 330, in <module>
+    do_pilot()
+  File "/home/spark/briefs/paper-experiments/B-3/driver.py", line 286, in do_pilot
+    n1 = run_judge(jsys, targets=sorted(done_ids(RESP)), seg_prefix="judge")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/B-3/driver.py", line 223, in run_judge
+    content = "\n\n".join(judge_item(n, len(rids), rid) for n, rid in enumerate(rids, 1))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/B-3/driver.py", line 223, in <genexpr>
+    content = "\n\n".join(judge_item(n, len(rids), rid) for n, rid in enumerate(rids, 1))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/B-3/driver.py", line 196, in judge_item
+    pr = analyze.parse_rid(rid); st = S[pr["pair"]]
+                                        ~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

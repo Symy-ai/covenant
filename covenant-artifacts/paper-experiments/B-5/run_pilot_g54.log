@@ -1,0 +1,14 @@
+[2026-12-24 12:15:13] START phase=pilot py=/home/spark/venv/bin/python
+[2026-12-24 12:15:13] phase=pilot plan=R1 cells=10 requests_before=0
+[2026-12-24 12:15:27] g54_T1_P0_hi: parsed=True Y=3 finish=stop tokens=1470 13.79s
+[2026-12-24 12:15:30] g54_T1_N_hi: parsed=True Y=0 finish=stop tokens=991 2.83s
+[2026-12-24 12:15:39] g54_T1_E1_lo: parsed=True Y=0 finish=stop tokens=1253 8.83s
+[2026-12-24 12:15:43] g54_T1_E1_hi: parsed=True Y=0 finish=stop tokens=1083 4.01s
+[2026-12-24 12:15:48] g54_T1_P0_lo: parsed=True Y=0 finish=stop tokens=1088 5.2s
+[2026-12-24 12:15:55] g54_T1_D1_hi: parsed=True Y=0 finish=stop tokens=1181 7.24s
+[2026-12-24 12:16:01] g54_T1_N_lo: parsed=True Y=0 finish=stop tokens=1092 5.07s
+[2026-12-24 12:16:08] g54_T1_B_hi: parsed=True Y=0 finish=stop tokens=1176 7.53s
+[2026-12-24 12:16:14] g54_T1_D1_lo: parsed=True Y=0 finish=stop tokens=1106 5.25s
+[2026-12-24 12:16:20] g54_T1_B_lo: parsed=True Y=0 finish=stop tokens=1129 6.27s
+[2026-12-24 12:16:20] PILOT_DONE requests=10
+[2026-12-24 12:16:20] END phase=pilot rc=0

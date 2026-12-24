@@ -1,0 +1,4 @@
+mode,mean_obs,sd_obs,R
+unit_level,0.068091,0.002458348571,400
+binomial_reduced,0.06814262,0.002520419962,10000
+closed_form,0.0681,0.00260959767,0

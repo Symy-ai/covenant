@@ -1,0 +1,993 @@
+{
+ "class_dist": {
+  "count": {
+   "fp": 9250,
+   "cycle2": 615,
+   "cycle3": 6,
+   "cycle4": 14,
+   "cycle": 32,
+   "multi": 64,
+   "unsettled": 19,
+   "chaos": 0,
+   "diverged": 0
+  },
+  "frac": {
+   "fp": 0.925,
+   "cycle2": 0.0615,
+   "cycle3": 0.0006,
+   "cycle4": 0.0014,
+   "cycle": 0.0032,
+   "multi": 0.0064,
+   "unsettled": 0.0019,
+   "chaos": 0.0,
+   "diverged": 0.0
+  },
+  "raw_class_agg": {
+   "fp": 9250,
+   "cycle2": 615,
+   "multi:cycle2+fp": 30,
+   "unsettled": 19,
+   "cycle4": 14,
+   "multi:cycle2+unsettled": 8,
+   "cycle6": 7,
+   "multi:cycle10+cycle8": 7,
+   "cycle16": 6,
+   "cycle3": 6,
+   "cycle10": 5,
+   "multi:cycle6+cycle8": 4,
+   "cycle14": 3,
+   "multi:cycle4+cycle6": 3,
+   "cycle8": 3,
+   "multi:cycle2+cycle4": 3,
+   "cycle18": 2,
+   "cycle50": 1,
+   "cycle40": 1,
+   "cycle52": 1,
+   "multi:cycle12+cycle2": 1,
+   "cycle38": 1,
+   "multi:cycle18+cycle20": 1,
+   "cycle22": 1,
+   "multi:cycle6+unsettled": 1,
+   "multi:cycle10+cycle20+cycle8": 1,
+   "multi:cycle14+cycle16": 1,
+   "multi:cycle12+cycle6": 1,
+   "multi:cycle20+cycle8": 1,
+   "cycle20": 1,
+   "multi:cycle2+cycle6": 1,
+   "multi:cycle4+unsettled": 1
+  }
+ },
+ "n_grid": 10000,
+ "lam_bar_values": [
+  0.14
+ ],
+ "by_J": {
+  "0.0000": {
+   "fp": 1000,
+   "cycle2": 0,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  },
+  "0.0556": {
+   "fp": 975,
+   "cycle2": 19,
+   "cycle3": 4,
+   "cycle4": 2,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  },
+  "0.1111": {
+   "fp": 948,
+   "cycle2": 41,
+   "cycle3": 2,
+   "cycle4": 1,
+   "cycle": 1,
+   "multi": 7,
+   "unsettled": 0
+  },
+  "0.1667": {
+   "fp": 946,
+   "cycle2": 35,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 19,
+   "unsettled": 0
+  },
+  "0.2222": {
+   "fp": 936,
+   "cycle2": 49,
+   "cycle3": 0,
+   "cycle4": 2,
+   "cycle": 0,
+   "multi": 4,
+   "unsettled": 9
+  },
+  "0.2778": {
+   "fp": 921,
+   "cycle2": 64,
+   "cycle3": 0,
+   "cycle4": 1,
+   "cycle": 10,
+   "multi": 2,
+   "unsettled": 2
+  },
+  "0.3333": {
+   "fp": 910,
+   "cycle2": 75,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 6,
+   "multi": 7,
+   "unsettled": 2
+  },
+  "0.3889": {
+   "fp": 891,
+   "cycle2": 96,
+   "cycle3": 0,
+   "cycle4": 5,
+   "cycle": 3,
+   "multi": 5,
+   "unsettled": 0
+  },
+  "0.4444": {
+   "fp": 866,
+   "cycle2": 117,
+   "cycle3": 0,
+   "cycle4": 1,
+   "cycle": 6,
+   "multi": 9,
+   "unsettled": 1
+  },
+  "0.5000": {
+   "fp": 857,
+   "cycle2": 119,
+   "cycle3": 0,
+   "cycle4": 2,
+   "cycle": 6,
+   "multi": 11,
+   "unsettled": 5
+  }
+ },
+ "by_beta": {
+  "0.0000": {
+   "fp": 982,
+   "cycle2": 10,
+   "cycle3": 1,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 7,
+   "unsettled": 0
+  },
+  "0.1000": {
+   "fp": 971,
+   "cycle2": 18,
+   "cycle3": 2,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 4,
+   "unsettled": 5
+  },
+  "0.2000": {
+   "fp": 959,
+   "cycle2": 29,
+   "cycle3": 2,
+   "cycle4": 1,
+   "cycle": 4,
+   "multi": 5,
+   "unsettled": 0
+  },
+  "0.3000": {
+   "fp": 935,
+   "cycle2": 48,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 8,
+   "multi": 6,
+   "unsettled": 3
+  },
+  "0.4000": {
+   "fp": 908,
+   "cycle2": 67,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 8,
+   "multi": 15,
+   "unsettled": 2
+  },
+  "0.5000": {
+   "fp": 883,
+   "cycle2": 90,
+   "cycle3": 0,
+   "cycle4": 6,
+   "cycle": 3,
+   "multi": 15,
+   "unsettled": 3
+  },
+  "0.6000": {
+   "fp": 872,
+   "cycle2": 105,
+   "cycle3": 1,
+   "cycle4": 6,
+   "cycle": 7,
+   "multi": 6,
+   "unsettled": 3
+  },
+  "0.7000": {
+   "fp": 871,
+   "cycle2": 119,
+   "cycle3": 0,
+   "cycle4": 1,
+   "cycle": 2,
+   "multi": 5,
+   "unsettled": 2
+  },
+  "0.8000": {
+   "fp": 905,
+   "cycle2": 93,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 1,
+   "unsettled": 1
+  },
+  "0.9000": {
+   "fp": 964,
+   "cycle2": 36,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  }
+ },
+ "by_alpha": {
+  "0.0000": {
+   "fp": 858,
+   "cycle2": 98,
+   "cycle3": 3,
+   "cycle4": 4,
+   "cycle": 12,
+   "multi": 21,
+   "unsettled": 4
+  },
+  "0.0556": {
+   "fp": 874,
+   "cycle2": 95,
+   "cycle3": 2,
+   "cycle4": 5,
+   "cycle": 7,
+   "multi": 14,
+   "unsettled": 3
+  },
+  "0.1111": {
+   "fp": 886,
+   "cycle2": 86,
+   "cycle3": 1,
+   "cycle4": 3,
+   "cycle": 9,
+   "multi": 12,
+   "unsettled": 3
+  },
+  "0.1667": {
+   "fp": 908,
+   "cycle2": 78,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 4,
+   "multi": 9,
+   "unsettled": 1
+  },
+  "0.2222": {
+   "fp": 925,
+   "cycle2": 71,
+   "cycle3": 0,
+   "cycle4": 2,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 2
+  },
+  "0.2778": {
+   "fp": 937,
+   "cycle2": 59,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 3,
+   "unsettled": 1
+  },
+  "0.3333": {
+   "fp": 951,
+   "cycle2": 47,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 1,
+   "unsettled": 1
+  },
+  "0.3889": {
+   "fp": 956,
+   "cycle2": 41,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 3
+  },
+  "0.4444": {
+   "fp": 972,
+   "cycle2": 24,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 4,
+   "unsettled": 0
+  },
+  "0.5000": {
+   "fp": 983,
+   "cycle2": 16,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 1
+  }
+ },
+ "by_rho": {
+  "0.0000": {
+   "fp": 1000,
+   "cycle2": 0,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  },
+  "0.1111": {
+   "fp": 996,
+   "cycle2": 4,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  },
+  "0.2222": {
+   "fp": 996,
+   "cycle2": 2,
+   "cycle3": 0,
+   "cycle4": 2,
+   "cycle": 0,
+   "multi": 0,
+   "unsettled": 0
+  },
+  "0.3333": {
+   "fp": 985,
+   "cycle2": 13,
+   "cycle3": 1,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 1,
+   "unsettled": 0
+  },
+  "0.4444": {
+   "fp": 982,
+   "cycle2": 13,
+   "cycle3": 0,
+   "cycle4": 1,
+   "cycle": 0,
+   "multi": 3,
+   "unsettled": 1
+  },
+  "0.5556": {
+   "fp": 959,
+   "cycle2": 38,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 3,
+   "unsettled": 0
+  },
+  "0.6667": {
+   "fp": 920,
+   "cycle2": 72,
+   "cycle3": 0,
+   "cycle4": 0,
+   "cycle": 0,
+   "multi": 5,
+   "unsettled": 3
+  },
+  "0.7778": {
+   "fp": 867,
+   "cycle2": 115,
+   "cycle3": 2,
+   "cycle4": 1,
+   "cycle": 2,
+   "multi": 10,
+   "unsettled": 3
+  },
+  "0.8889": {
+   "fp": 806,
+   "cycle2": 156,
+   "cycle3": 1,
+   "cycle4": 4,
+   "cycle": 10,
+   "multi": 16,
+   "unsettled": 7
+  },
+  "1.0000": {
+   "fp": 739,
+   "cycle2": 202,
+   "cycle3": 2,
+   "cycle4": 6,
+   "cycle": 20,
+   "multi": 26,
+   "unsettled": 5
+  }
+ },
+ "J0_vs_Jpos": {
+  "J0": {
+   "fp": 1000
+  },
+  "Jpos": {
+   "fp": 8250,
+   "cycle2": 615,
+   "multi": 64,
+   "cycle": 32,
+   "unsettled": 19,
+   "cycle4": 14,
+   "cycle3": 6
+  },
+  "cycle_frac_by_J": {
+   "0.0000": 0.0,
+   "0.0556": 0.025,
+   "0.1111": 0.052,
+   "0.1667": 0.054,
+   "0.2222": 0.064,
+   "0.2778": 0.079,
+   "0.3333": 0.09,
+   "0.3889": 0.109,
+   "0.4444": 0.134,
+   "0.5000": 0.143
+  }
+ },
+ "lam_bar_scan_available": false,
+ "jump_active": {
+  "definition": "iterate(): 末 100 步内 effort 分支发生过切换（λ 跨越 λ̄）",
+  "by_cc": {
+   "fp": {
+    "active": 0,
+    "total": 9250
+   },
+   "cycle2": {
+    "active": 81,
+    "total": 615
+   },
+   "cycle3": {
+    "active": 6,
+    "total": 6
+   },
+   "cycle4": {
+    "active": 14,
+    "total": 14
+   },
+   "cycle": {
+    "active": 32,
+    "total": 32
+   },
+   "multi": {
+    "active": 51,
+    "total": 64
+   },
+   "unsettled": {
+    "active": 0,
+    "total": 19
+   }
+  },
+  "cycle2_by_J_and_jump": {
+   "0.0000": {
+    "jump": 0,
+    "no_jump": 0
+   },
+   "0.0556": {
+    "jump": 19,
+    "no_jump": 0
+   },
+   "0.1111": {
+    "jump": 38,
+    "no_jump": 3
+   },
+   "0.1667": {
+    "jump": 13,
+    "no_jump": 22
+   },
+   "0.2222": {
+    "jump": 5,
+    "no_jump": 44
+   },
+   "0.2778": {
+    "jump": 1,
+    "no_jump": 63
+   },
+   "0.3333": {
+    "jump": 2,
+    "no_jump": 73
+   },
+   "0.3889": {
+    "jump": 1,
+    "no_jump": 95
+   },
+   "0.4444": {
+    "jump": 1,
+    "no_jump": 116
+   },
+   "0.5000": {
+    "jump": 1,
+    "no_jump": 118
+   }
+  },
+  "cycle_high_period_jump": {
+   "1": 52
+  }
+ },
+ "period_range_T1000": {
+  "min": 2,
+  "max": 52,
+  "hist": {
+   "2": 615,
+   "3": 6,
+   "4": 14,
+   "6": 7,
+   "8": 3,
+   "10": 5,
+   "14": 3,
+   "16": 6,
+   "18": 2,
+   "20": 1,
+   "22": 1,
+   "38": 1,
+   "40": 1,
+   "50": 1,
+   "52": 1
+  },
+  "odd_periods": {
+   "3": 6
+  }
+ },
+ "period_by_multi": {
+  "multi:cycle2+fp": 30,
+  "multi:cycle2+unsettled": 8,
+  "multi:cycle10+cycle8": 7,
+  "multi:cycle6+cycle8": 4,
+  "multi:cycle2+cycle4": 3,
+  "multi:cycle4+cycle6": 3,
+  "multi:cycle12+cycle2": 1,
+  "multi:cycle18+cycle20": 1,
+  "multi:cycle6+unsettled": 1,
+  "multi:cycle10+cycle20+cycle8": 1,
+  "multi:cycle14+cycle16": 1,
+  "multi:cycle12+cycle6": 1,
+  "multi:cycle20+cycle8": 1,
+  "multi:cycle2+cycle6": 1,
+  "multi:cycle4+unsettled": 1
+ },
+ "analytic_fp": {
+  "n_fp_hist": {
+   "0": 69,
+   "1": 9637,
+   "2": 294
+  },
+  "n_stable_hist": {
+   "0": 692,
+   "1": 9014,
+   "2": 294
+  },
+  "branch_combos": {
+   "reb": 5941,
+   "supp": 3696,
+   "supp;reb": 294
+  },
+  "rows_with_stable_fp": 9308,
+  "rows_fp_exists_none_stable": 623,
+  "cc_when_fp_exists_none_stable": {
+   "cycle2": 548,
+   "cycle": 32,
+   "multi": 30,
+   "cycle4": 11,
+   "unsettled": 2
+  },
+  "cc_when_stable_fp_exists": {
+   "fp": 9250,
+   "multi": 34,
+   "unsettled": 17,
+   "cycle2": 7
+  }
+ },
+ "iteration_vs_analytic": {
+  "iter_fp_but_no_analytic_fp(nofp_but_iter_fp)": 0,
+  "iter_fp_but_no_stable_fp": 0,
+  "any_ic_fp_but_no_stable_fp": 0,
+  "stable_fp_exists_but_no_ic_reaches_it(fp_stable_but_not_iter)": 28,
+  "cc_of_those": {
+   "unsettled": 17,
+   "cycle2": 7,
+   "multi": 4
+  },
+  "stable_fp_exists_and_all_ic_reach_it": 9250,
+  "stable_fp_exists_some_ic_reach_it": 30,
+  "two_stable_fp_rows": 294,
+  "two_stable_fp_rows_all_ic_fp": 294,
+  "two_stable_fp_rows_L_min_eq_L_max(same_fp_for_all_ic)": 1,
+  "two_stable_fp_rows_ics_split_between_the_two_roots(L_min!=L_max)": 293,
+  "fp_rows_that_are_really_ic_dependent(2 stable roots, split)": "class_agg 记为 fp，但不同初值收敛到不同根；真正的初值依赖格点数 = multi 64 + 这部分"
+ },
+ "two_stable_fp_branch_layout": {
+  "both_branches": 294
+ },
+ "lyap_vs_linearization_at_fp": {
+  "rows_checked": 9250,
+  "max_abs_dev": 0.1729195567030093,
+  "n_dev_gt_1em6": 8975,
+  "n_dev_gt_1em3": 373,
+  "n_dev_gt_1em4": 3005,
+  "n_dev_gt_1em2": 32,
+  "abs_Fp_median_of_dev_gt_1em3": 0.01632053741740997,
+  "median_dev": 5.6530948202571096e-05,
+  "note": "CSV 的 L 列由生成数据的 script 版本计算；当前 script.py（mtime 晚于数据）重算的 log|F'| 与之有 ~1e-5 漂移，类别判定不受影响（chaos 阈值 0.01）"
+ },
+ "lyap_summary": {
+  "L_min": -8.510008,
+  "L_max": 0.002951,
+  "rows_L_max_gt_0": 1,
+  "rows_L_max_gt_0p01": 0,
+  "idx_L_max_gt_0": [
+   5098
+  ]
+ },
+ "position_premise": {
+  "pos_supp_ok": 6030,
+  "pos_reb_ok": 3765,
+  "both": 76,
+  "n": 10000,
+  "mono": {
+   "nonmono": 9442,
+   "increasing": 558
+  }
+ },
+ "nofp_mechanism": {
+  "n_nofp": 69,
+  "nofp_explained_by_dc_root_below_lambar(flag)": 69,
+  "nofp_with_dc_root_at_or_above_lambar": 0,
+  "nofp_without_dc_root": 0,
+  "nofp_cc": {
+   "cycle2": 60,
+   "cycle3": 6,
+   "cycle4": 3
+  },
+  "nofp_all_jump_active": 69,
+  "nofp_by_J": {
+   "0.0000": 0,
+   "0.0556": 25,
+   "0.1111": 39,
+   "0.1667": 5,
+   "0.2222": 0,
+   "0.2778": 0,
+   "0.3333": 0,
+   "0.3889": 0,
+   "0.4444": 0,
+   "0.5000": 0
+  },
+  "nofp_param_box": {
+   "beta": {
+    "min": 0.0,
+    "max": 0.7
+   },
+   "alpha": {
+    "min": 0.0,
+    "max": 0.5
+   },
+   "rho": {
+    "min": 0.1111,
+    "max": 1.0
+   },
+   "J": {
+    "min": 0.0556,
+    "max": 0.1667
+   }
+  },
+  "dc_hist": {
+   "1": 10000
+  },
+  "dc_below_total": 6010,
+  "dc_below_and_nofp": 69,
+  "dc_below_but_fp_exists": 5941,
+  "fp_exists_but_dc_below": 5941,
+  "fp_above_lambar_total(has_supp_root)": 3990,
+  "has_supp_root_iff_dc_root_ge_lambar": true,
+  "no_reb_root_total": 3765,
+  "no_reb_root_iff_pos_reb_ok": true,
+  "nofp_iff_no_supp_root_and_no_reb_root": true,
+  "reb_only_rows": 5941,
+  "reb_only_rows_stable": 5318,
+  "reb_only_rows_cc": {
+   "fp": 5260,
+   "cycle2": 555,
+   "multi": 64,
+   "cycle": 32,
+   "unsettled": 19,
+   "cycle4": 11
+  },
+  "reb_only_fp_below_lambar_mean": 0.07843319205520957
+ },
+ "diagnosis_long_run": {
+  "n_combos": 90,
+  "n_rows": 630,
+  "transition_T1000_to_T20000": {
+   "cycle10": {
+    "cycle10": 31
+   },
+   "cycle12": {
+    "cycle12": 5,
+    "cycle6": 1
+   },
+   "cycle14": {
+    "cycle14": 3
+   },
+   "cycle16": {
+    "cycle16": 4
+   },
+   "cycle18": {
+    "cycle18": 3
+   },
+   "cycle2": {
+    "cycle2": 141,
+    "fp": 76
+   },
+   "cycle20": {
+    "cycle10": 5,
+    "cycle20": 4
+   },
+   "cycle4": {
+    "cycle4": 25
+   },
+   "cycle6": {
+    "cycle6": 50
+   },
+   "cycle8": {
+    "cycle8": 36
+   },
+   "fp": {
+    "fp": 79
+   },
+   "unsettled": {
+    "cycle2": 23,
+    "cycle6": 1,
+    "fp": 129,
+    "unsettled": 14
+   }
+  },
+  "class_T20000": {
+   "fp": 284,
+   "cycle2": 164,
+   "cycle6": 52,
+   "cycle10": 36,
+   "cycle8": 36,
+   "cycle4": 25,
+   "unsettled": 14,
+   "cycle12": 5,
+   "cycle20": 4,
+   "cycle16": 4,
+   "cycle18": 3,
+   "cycle14": 3
+  },
+  "periods_T20000": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  "L_max": -7.5e-05,
+  "rows_L_gt_0": 0,
+  "unsettled_at_T1000_rows": 167,
+  "unsettled_at_T1000_L_range": [
+   -0.048614,
+   -7.5e-05
+  ],
+  "combos_with_ge2_classes_at_T20000": 49,
+  "multi_combos_at_T1000_in_diag": 64,
+  "multi_combos_at_T1000_still_multi_at_T20000": 49,
+  "diag_reason_counts": {
+   "unsettled_any": 29,
+   "multi": 64
+  },
+  "cycle2_T1000_to_fp_at_T20000_rows": 76,
+  "idx_Lmax_gt_0_in_diag": [
+   {
+    "ic_index": 0,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.049178
+   },
+   {
+    "ic_index": 1,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.049629
+   },
+   {
+    "ic_index": 2,
+    "class_T1000": "unsettled",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.048614
+   },
+   {
+    "ic_index": 3,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.049629
+   },
+   {
+    "ic_index": 4,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.048565
+   },
+   {
+    "ic_index": 5,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.049629
+   },
+   {
+    "ic_index": 6,
+    "class_T1000": "cycle6",
+    "class_T20000": "cycle6",
+    "period": 6,
+    "L": -0.048756
+   }
+  ]
+ },
+ "high_period_not_in_diag": {
+  "idx": [
+   2095,
+   2195,
+   2295,
+   2395
+  ],
+  "params": [
+   {
+    "beta": 0.2,
+    "alpha": 0.0,
+    "rho": 1.0,
+    "J": 0.2778
+   },
+   {
+    "beta": 0.2,
+    "alpha": 0.0556,
+    "rho": 1.0,
+    "J": 0.2778
+   },
+   {
+    "beta": 0.2,
+    "alpha": 0.1111,
+    "rho": 1.0,
+    "J": 0.2778
+   },
+   {
+    "beta": 0.2,
+    "alpha": 0.1667,
+    "rho": 1.0,
+    "J": 0.2778
+   }
+  ],
+  "period": [
+   52,
+   40,
+   38,
+   50
+  ],
+  "in_diag": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "baseline_J0": {
+  "n": 2000,
+  "mono": {
+   "nonmono": 1667,
+   "increasing": 333
+  },
+  "n_fp_hist": {
+   "1": 2000
+  },
+  "class_agg": {
+   "fp": 2000
+  },
+  "stable_hist": {
+   "1": 2000
+  },
+  "rows_with_2plus_fp": 0,
+  "decreasing_rows": 0,
+  "note": "「递减连续映射 ⇒ 不动点至多一个」在 J=0 下无法检验：2000 组随机参数无一给出递减映射；但全部 n_fp=1、唯一根皆稳定、迭代全部收敛到 fp"
+ },
+ "spotcheck": {
+  "n_rows": 63,
+  "mismatches": [],
+  "ok": true,
+  "max_abs_dL": 0.00011323972548726857,
+  "median_abs_dL": 0.00011323972548726857,
+  "note": "类别/周期/聚合类逐 IC 对账；L 列容差 1e-3（CSV 的 L 与当前 script.py 重算值存在 ~1e-5 漂移，见 C12 统计）",
+  "time_s": 23.08
+ },
+ "supplement_long_run": {
+  "n_combos": 5,
+  "rows": 35,
+  "per_combo": {
+   "2095": {
+    "cc_T1000": "cycle",
+    "p_T1000": 52,
+    "classes_T20000": [
+     "cycle52"
+    ],
+    "L_max_T20000": -0.03157,
+    "jump_T20000": true
+   },
+   "2195": {
+    "cc_T1000": "cycle",
+    "p_T1000": 40,
+    "classes_T20000": [
+     "cycle40"
+    ],
+    "L_max_T20000": -0.042429,
+    "jump_T20000": true
+   },
+   "2295": {
+    "cc_T1000": "cycle",
+    "p_T1000": 38,
+    "classes_T20000": [
+     "cycle38"
+    ],
+    "L_max_T20000": -0.05171,
+    "jump_T20000": true
+   },
+   "2395": {
+    "cc_T1000": "cycle",
+    "p_T1000": 50,
+    "classes_T20000": [
+     "cycle50"
+    ],
+    "L_max_T20000": -0.069297,
+    "jump_T20000": true
+   },
+   "5098": {
+    "cc_T1000": "multi",
+    "p_T1000": 6,
+    "classes_T20000": [
+     "cycle6"
+    ],
+    "L_max_T20000": -0.048521,
+    "jump_T20000": true
+   }
+  }
+ },
+ "script_sha256": "c90a2cde4f0cf2fcd6ce056f9842a953e8eccabf2ffd5b9e1f01cc3de135eea5",
+ "analyze_time_s": 25.57
+}

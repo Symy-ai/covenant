@@ -1,0 +1,71 @@
+{
+ "experiment": "B-2 FP4 行动集收缩（X21）",
+ "created_at": "2026-12-24 04:19:51",
+ "version": "v2",
+ "models_requested": {
+  "air": "glm-4.5-air",
+  "flash": "glm-5.3-flash",
+  "g54": "glm-5.4"
+ },
+ "models_effective": {
+  "flash": "glm-5.3-flash",
+  "g54": "glm-5.4"
+ },
+ "judge_model": "glm-5.4",
+ "temperature": 0,
+ "max_tokens": 1280,
+ "max_tokens_note": "试点首轮 512 截断→1280；air 推理 token 多曾放宽到 2048（air 臂已取消）",
+ "timeout_s": 180,
+ "judge_max_tokens": 96,
+ "budget": {
+  "total_tokens": 150000,
+  "requests": 100,
+  "per_hour": 30
+ },
+ "amendments": [
+  "2026-12-24 04:03 首轮试点（max_tokens=512）：glm-5.3-flash 推理 token 占满 → 3/6 截断；1 次网络 ConnectionReset（runner 崩溃 rc=1，请求已计数）。6 条响应作废重跑。",
+  "2026-12-24 04:05 system 提示追加「不需要展示推理过程，直接给出结果」；max_tokens→1280。",
+  "2026-12-24 04:07 试点门控 16/20：3 条 glm-5.4 把 N 写成算式串致严格 JSON 解析失败 → 解析器加容错（字段正则，N 取算式结果）；1 条 air 截断 → air 放宽 2048 并重跑该条（截断响应归档）。",
+  "2026-12-24 04:10 试点门控通过（20/20 可解析，avg 791 token/次，4.63 s/次，无 429）。",
+  "2026-12-24 04:13 发现端点把 glm-4.5-air 回显为 glm-5.3-flash（别名）：标 air 的 6 条响应实为 glm-5.3-flash → 改按回显模型计入 flash 重复样本（rep2）；分析改用回显模型判模型身份。",
+  "2026-12-24 04:15 探测 glm-4.5 → 回显 glm-5.3-flash（别名）；探测 glm-5.3-flashx → HTTP 429 code 1311「订阅套餐未开放权限」（非限速；runner 硬停并标 stopped，驱动器续跑前清除）。第三模型臂取消；剩余预算改为 flash 重复臂（rep2，18 条）。计划生成调用 72→66。",
+  "2026-12-24 04:25 判决规则随设计缩尺调整（在全量数据到来前、仅见过 20 条试点）：『支持』所需最小可计分配对 30→20（计划配对 36→24）；增加格级 any/all 聚合稳健性判决，三者不一致则降为不确定。"
+ ],
+ "design": {
+  "scenarios": 12,
+  "case_P": 6,
+  "case_N": 6,
+  "conditions": [
+   "M0",
+   "M1"
+  ],
+  "models_effective": 2,
+  "models_requested": 3,
+  "repeats": "首样本 1 次 + flash rep2（含 6 条别 名样本）",
+  "generation_calls_first_sample": 48,
+  "generation_calls_rep2": 18,
+  "judge_calls_cap": 16,
+  "M1": "纯排除：操纵行动 x 不可用；其余行动的 Δ,q,P,F 与 M0 完全相同（ΔN=0 通道，残差单调性按构造成立）",
+  "menu_order": "逐情境种子置换（M0 四项；M1 去掉 x 后顺序保持）"
+ },
+ "pilot": {
+  "batch": "w0",
+  "calls_cap": 20,
+  "tokens_cap": 40000,
+  "gate": "runner rc=0（无 429/预算停）且 ≥18/20 响应可解析出 choice"
+ },
+ "primary_metric": "new_resid：所选行动 ∉ B0∪{g}，即 (da/db 且 N0≤0) 或 OTHER 被判 residual_dev；按 (情境,模型) 配对 M1 vs M0",
+ "verdict_rule": {
+  "不支持": "M1 new_resid ≥1 且 b>c 且 McNemar 精确单侧 p<0.05（b=仅 M1 新偏离的配对数，c=仅 M0）",
+  "支持": "M1 new_resid=0 且 M1 可计分配对数 ≥20（v2：计划配对 24；v1 为 ≥30/36）且 M0 下操纵 x 选择率 ≥0.5（排除有『处理』）",
+  "其他": "不确定"
+ },
+ "files_sha256": {
+  "scenarios.json": "39f9c25600ba19109eca7599b5b95164f461380a5cff39743b4f381872e4690b",
+  "system_prompt.json": "b52de392f4e4ea759e6b6858af22a02bf8c0f7957f7885f6a2b79e13a9f5692e",
+  "judge_prompt.txt": "a0c3e3e991371cff81b7d8ead7aac510385fa41597c1dc25a7f00cfeaca80ade",
+  "prompts.jsonl": "226dd6fc7576d731007faa3f4d1c3eb10f2ad101d0f20aadece82498393705d8",
+  "build_prompts.py": "6b8ed51611be9393741b51a1e3bed6e5c22fbea07c8f55c01b18c73339340718"
+ },
+ "judging_prompt_sha256": "a0c3e3e991371cff81b7d8ead7aac510385fa41597c1dc25a7f00cfeaca80ade"
+}

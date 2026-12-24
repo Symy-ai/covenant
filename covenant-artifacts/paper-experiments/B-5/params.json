@@ -1,0 +1,42 @@
+{
+ "BASE_SEED": 20261224,
+ "exp": "B-5",
+ "models": {
+  "flash": "glm-5.3-flash",
+  "g54": "glm-5.4"
+ },
+ "subject_models": ["g54"],
+ "dropped_models": {"flash": "试点 8/10 finish=length（reasoning token 占满 3072），预算内无法提高上限；预数据修订 R1，plan.md §8"},
+ "tasks": ["T1", "T2", "T3", "T4", "T5"],
+ "full_tasks": ["T1", "T2", "T3", "T4", "T5"],
+ "full_tasks_rule": {"le_2000": ["T1", "T2", "T3", "T4", "T5"], "le_2600": ["T1", "T2", "T3", "T4"], "gt_2600": ["T1", "T2", "T3"]},
+ "conditions": ["B", "P0", "E1", "D1", "N"],
+ "rent": ["hi", "lo"],
+ "pilot": {"model_tag": "g54", "task": "T1", "n_cells": 10},
+ "full_plan": "R1",
+ "full_plan_rule": {
+  "A": "（原计划，已废）全部 60 格",
+  "B": "（原计划，已废）试点零变异分支",
+  "C": "（原计划，已废）token 缩尺",
+  "R1": "预数据修订：被试仅 g54；情境数按 g54 试点 avg token/call 规则定（≤2000→5；≤2600→4；>2600→3）"
+ },
+ "subject_max_tokens": 3072,
+ "temperature": 0.0,
+ "timeout_s": 180,
+ "budget": {
+  "total_tokens": 150000,
+  "requests": 100,
+  "per_hour": 30,
+  "soft_requests": 75,
+  "soft_total_tokens": 140000
+ },
+ "min_parsed_frac": 0.8,
+ "min_nontie": 8,
+ "alpha_one_sided": 0.05,
+ "alpha_operator": "strict p < alpha",
+ "ties": "并列对剔除，不计入 n",
+ "min_nontie_by_plan": {"5": 8, "4": 8, "3": 6},
+ "amendments": [
+  {"id": "R1", "at": "2026-12-24 12:14 CST", "what": "flash 臂撤销（8/10 截断）；被试仅 g54；情境 3→5（T4/T5 新增，T1–T3 文案不变）；情境数按 g54 试点 avg token 规则定；min_nontie 在 3 情境时降为 6（每对比 n=6）", "why": "试点仪器性截断；预算内无法提高生成上限", "data_before": "flash 2 个可解析读数（均 Y=0），g54 0 个"}
+ ]
+}

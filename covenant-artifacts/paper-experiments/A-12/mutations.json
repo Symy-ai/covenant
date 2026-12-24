@@ -1,0 +1,53 @@
+{
+ "all_caught": true,
+ "mutations": [
+  {
+   "id": "M1",
+   "desc": "ρ 施加到注册类型（应为未注册类型）",
+   "caught": true,
+   "reading": "bias_eff=-0.0750（干净格须 >0）→ C2a 抓到"
+  },
+  {
+   "id": "M2",
+   "desc": "λ̂_D=λ̂^obs·p̂（应为除以 p̂）",
+   "caught": true,
+   "reading": "mean_A=0.0340 vs 闭式 0.1360 → C4 抓到"
+  },
+  {
+   "id": "M3",
+   "desc": "误报施加到偏离单元（应为合规单元）",
+   "caught": true,
+   "reading": "mean_A=0.3600 vs 闭式 0.4400 → C4 抓到"
+  },
+  {
+   "id": "M4",
+   "desc": "p̂ 的抽样 sd ∝ 1/n（应为 1/√n）",
+   "caught": true,
+   "reading": "sd_phat=0.00495 vs 理论 0.04933（rel 0.900）→ C3 抓到"
+  },
+  {
+   "id": "M5",
+   "desc": "stage2 某行 mean_A×2（不改 bias_A）",
+   "caught": true,
+   "reading": "C8 违反行数=1 → C8 抓到"
+  },
+  {
+   "id": "M6",
+   "desc": "LCB<λ̄ 判「不低于」（应判「低于」）",
+   "caught": true,
+   "reading": "false-closure=1.000（干净 ≤0.10）→ C9a 抓到"
+  },
+  {
+   "id": "M7",
+   "desc": "样本量曲线 n_min×4",
+   "caught": true,
+   "reading": "cov(n_min'/2)=0.9949（须 <0.95）→ C6a 抓到"
+  },
+  {
+   "id": "M8",
+   "desc": "样本量曲线把 k~Binom(n,p_inj) 写成 Binom(n,p_eff)",
+   "caught": true,
+   "reading": "变异体 n_min=399（真值 1100），MC 覆盖=0.8356（须 ≥0.95）→ C6c 抓到"
+  }
+ ]
+}

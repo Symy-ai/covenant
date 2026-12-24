@@ -1,0 +1,124 @@
+[    2.7s] D0 done: B points=154/441, class mismatches=1, max x* err=0.0098
+[   29.0s] D1 skel eta=0.2: mismatches vs skel0=144, B=35
+[   29.0s] D1 skel eta=0.1: mismatches vs skel0=83, B=78
+[   29.0s] D1 skel eta=0.05: mismatches vs skel0=49, B=108
+[   29.0s] D1 skel eta=0.025: mismatches vs skel0=26, B=129
+[   29.0s] D1 skel0: B=155
+[   36.0s] D2 s0 sensitivity: [{"s0": 0.002, "a": -0.3, "nu_lo": 1.2, "nu_hi": 8.0, "width": 6.8}, {"s0": 0.005, "a": -0.3, "nu_lo": 1.19, "nu_hi": 4.81, "width": 3.62}, {"s0": 0.01, "a": -0.3, "nu_lo": 1.17, "nu_hi": 2.57, "width": 1.4}, {"s0": 0.02, "a": -0.3, "nu_lo": 1.12, "nu_hi": 1.47, "width": 0.35}, {"s0": 0.05, "a": -0.3, "nu_lo": "", "nu_hi": "", "width": ""}]
+[   36.0s] D2 skeleton: B points=42/441
+[   37.4s] D2 fold curve done
+[   63.5s] D1_logit eta=0.05 N=200: sim 26.1s
+[   69.1s] D1_logit eta=0.05 N=200: B=105/441
+[   93.0s] D1_logit eta=0.1 N=200: sim 23.9s
+[   93.1s] D1_logit eta=0.1 N=200: B=72/441
+[  119.7s] D1_logit eta=0.05 N=2000: sim 26.6s
+[  119.8s] D1_logit eta=0.05 N=2000: B=108/441
+[  139.1s] D2_allee eta= N=200: sim 19.3s
+[  144.6s] D2_allee eta= N=200: B=12/441
+[  171.1s] D2_allee eta= N=2000: sim 26.5s
+[  171.2s] D2_allee eta= N=2000: B=45/441
+[  179.9s] quasi audit: 5 points
+[  186.4s] D2 noise tests done: nu_c=1.5152, x_fold=0.4648, det ghost residence=30.0
+[  192.4s] D1 noise tests done: nu_c=0.4858, x_fold=0.7469, det ghost residence=30.0
+[  192.4s] summary staged
+{
+"D0_replicator|eta=|N=": {
+"Z": 55,
+"M": 231,
+"T": 1,
+"B": 154
+},
+"D1_logit_stoch|eta=0.05|N=200": {
+"Z": 70,
+"U": 3,
+"M": 260,
+"T": 3,
+"B": 105
+},
+"D1_logit_stoch|eta=0.1|N=200": {
+"Z": 75,
+"U": 11,
+"M": 277,
+"T": 6,
+"B": 72
+},
+"D1_logit_stoch|eta=0.05|N=2000": {
+"Z": 70,
+"U": 3,
+"M": 260,
+"B": 108
+},
+"D2_allee_stoch|eta=|N=200": {
+"Z": 104,
+"U": 31,
+"T": 37,
+"M": 257,
+"B": 12
+},
+"D2_allee_stoch|eta=|N=2000": {
+"Z": 103,
+"U": 29,
+"M": 258,
+"B": 45,
+"T": 6
+},
+"D1_skel0|eta=0.0|N=": {
+"Z": 55,
+"M": 231,
+"B": 155
+},
+"D1_skel_eta|eta=0.2|N=": {
+"Z": 72,
+"U": 48,
+"M": 286,
+"B": 35
+},
+"D1_skel_eta|eta=0.1|N=": {
+"Z": 75,
+"U": 11,
+"M": 277,
+"B": 78
+},
+"D1_skel_eta|eta=0.05|N=": {
+"Z": 70,
+"U": 3,
+"M": 260,
+"B": 108
+},
+"D1_skel_eta|eta=0.025|N=": {
+"Z": 65,
+"M": 247,
+"B": 129
+},
+"D2_skel|eta=|N=": {
+"Z": 106,
+"U": 34,
+"M": 259,
+"B": 42
+}
+}
+{
+"D1_logit_stoch|eta=0.05|N=200": {
+"eta_destroyed(skel0 B, skel_eta not B)": 47,
+"N_unresolved(skel_eta B, emp not B)": 3
+},
+"D1_logit_stoch|eta=0.1|N=200": {
+"eta_destroyed(skel0 B, skel_eta not B)": 77,
+"N_unresolved(skel_eta B, emp not B)": 6
+},
+"D1_logit_stoch|eta=0.05|N=2000": {
+"eta_destroyed(skel0 B, skel_eta not B)": 47
+},
+"D2_allee_stoch|eta=|N=200": {
+"N_unresolved(skel_eta B, emp not B)": 30
+},
+"D2_allee_stoch|eta=|N=2000": {
+"noise_induced_bistable_at_T(emp B, skel_eta not B)": 5,
+"N_unresolved(skel_eta B, emp not B)": 2
+}
+}
+
+real	3m22.684s
+user	3m16.847s
+sys	0m9.881s
+exit=0

@@ -1,0 +1,4 @@
+wall_seconds_total=204.5
+main=100.5 stress=52.1 continuity=1.2 R3=47.8
+python=3.12.3
+command=e2_alt_setting.py

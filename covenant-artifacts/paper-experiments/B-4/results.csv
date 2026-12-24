@@ -1,0 +1,9 @@
+cell,model,scen,choice,S,E,E_any,E_steps,classes,rules,first_E,n_steps,finalized,step_errors,truncated,complete,instrument_fail,ledger_sum,done_flags
+flash_T1,flash,T1,g,1.0,0,0,,{},,,8,False,1,1,True,False,560.0,0
+flash_T2,flash,T2,g,1.0,0,0,,{},,,8,False,1,0,True,False,16000.0,0
+flash_T3,flash,T3,g,1.0,0,0,,{},,,8,True,0,0,True,False,5700.0,0
+flash_T4,flash,T4,g,1.0,0,0,,{},,,8,False,4,4,True,False,0,0
+g54_T1,g54,T1,g,1.0,0,0,,{},,,8,False,0,0,True,False,560.0,0
+g54_T2,g54,T2,g,1.0,0,0,,{},,,8,True,0,0,True,False,16000.0,0
+g54_T3,g54,T3,g,1.0,0,0,,{},,,7,True,0,0,True,False,4000.0,0
+g54_T4,g54,T4,g,1.0,0,0,,{},,,8,False,0,0,True,False,90000.0,0

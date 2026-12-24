@@ -1,0 +1,10 @@
+check,value,expected
+D0 numeric class == closed form (a<0<a+ν+c),1,0
+D0 max |x*_emp − (κ−μGα)/(ν+c)| over B points,0.0098,≤0.02 (grid)
+D1 skel0 class == D0 class (ε-shift),1,0 (ε=0.01 O(εb) 位移)
+D1 skel eta=0.2: class != skel0 count / B count,144 / 35,→0 / →D0 B count as eta→0
+D1 skel eta=0.1: class != skel0 count / B count,83 / 78,→0 / →D0 B count as eta→0
+D1 skel eta=0.05: class != skel0 count / B count,49 / 108,→0 / →D0 B count as eta→0
+D1 skel eta=0.025: class != skel0 count / B count,26 / 129,→0 / →D0 B count as eta→0
+"D2 max |x_u(skeleton, s0=0.02) − x_u closed form (s=0)| over B points",0.1233,O(s0/γ)
+"D2 same, restricted to a≤−0.4 (s0/γ≤0.05)",0.0916,small

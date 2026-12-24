@@ -1,0 +1,8 @@
+{
+ "base_seed": 20261224,
+ "sampler_seed": 20261221,
+ "sampler_seed_note": "= A-1's seed, reused on purpose so the in-region points coincide with A-1",
+ "continuity": 2238837950,
+ "r3_profiles": 2884163166,
+ "derivation": "int(md5(repr((BASE_SEED,key))).hexdigest()[:8],16)"
+}

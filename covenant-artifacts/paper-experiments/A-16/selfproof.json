@@ -1,0 +1,181 @@
+{
+ "experiment": "A-16",
+ "script": "e2_alt_setting.py",
+ "seed": {
+  "base_seed": 20261224,
+  "sampler_seed": 20261221,
+  "sampler_seed_note": "= A-1's seed, reused on purpose so the in-region points coincide with A-1",
+  "continuity": 2238837950,
+  "r3_profiles": 2884163166,
+  "derivation": "int(md5(repr((BASE_SEED,key))).hexdigest()[:8],16)"
+ },
+ "exit_code_rule": "sys.exit(2) if any planted mutation is not caught or the CONTROL root fails",
+ "exit_code_observed": 0,
+ "mutation_tests": [
+  {
+   "name": "M1 R1 root with a=B−A (A-1's a) instead of B−λA",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M1b R2 root with a=B−A instead of λ(B−A)",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M2 κ=0.6>B=0.5 violates (i)",
+   "caught": true,
+   "reasons": [
+    "violates (i): B<=kappa"
+   ]
+  },
+  {
+   "name": "M3 κ=0.05<A=0.0625 violates (ii)",
+   "caught": true,
+   "reasons": [
+    "violates (ii): kappa<=A"
+   ]
+  },
+  {
+   "name": "M4 N=1",
+   "caught": true,
+   "reasons": [
+    "degenerate: N<2 (lambda=0)",
+    "violates (ii): kappa<=A",
+    "degenerate: B<=A or A<=0 (empty region)"
+   ]
+  },
+  {
+   "name": "M5 κ=0",
+   "caught": true,
+   "reasons": [
+    "violates (ii): kappa<=A"
+   ]
+  },
+  {
+   "name": "M6 δ₁*×(1+1e−6) fed as root of p₁",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M7 N→∞ limit taken as x instead of √x",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M8 R2 with κ=0.47∈(λB=0.4375, B=0.5) root presented as ∈(0,1)",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M9 sentence marginal μG(α+βφ/N)λ−κ presented as ∂u_i^σ/∂γ_i",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M10 R2 limit closed form replaced by another form (N=100, x=0.6)",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "M11 ordering reversed: δ*_strict claimed > δ₁*",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  },
+  {
+   "name": "CONTROL legitimate δ₁* passes back-substitution",
+   "caught": true,
+   "reasons": [
+    "custom probe"
+   ]
+  }
+ ],
+ "mutation_all_caught": true,
+ "mutation_counts": {
+  "planted": 12,
+  "caught": 12,
+  "control_pass": true
+ },
+ "rerun": {
+  "dir": "/home/spark/.hermes/profiles/coordinator/cache/scratch/paper-experiments/a16/rerun",
+  "identical_sha256": [
+   "samples.csv",
+   "samples_stress.csv",
+   "counterexamples.csv",
+   "seed.json"
+  ],
+  "differs": [
+   "run_time.txt (wall seconds only)"
+  ]
+ },
+ "A1_crosscheck": {
+  "main": {
+   "found": true,
+   "file": "A-1/samples.csv",
+   "rows_compared": 100000,
+   "rows_A1": 100000,
+   "mismatch_counts": {
+    "raw_idx": 0,
+    "N": 0,
+    "params": 0,
+    "delta_sync": 0,
+    "delta_strict": 0
+   },
+   "max_abs_diff_delta_strict": 0.0
+  },
+  "stress": {
+   "found": true,
+   "file": "A-1/samples_stress.csv",
+   "rows_compared": 20000,
+   "rows_A1": 20000,
+   "mismatch_counts": {
+    "raw_idx": 0,
+    "N": 0,
+    "params": 0,
+    "delta_sync": 0,
+    "delta_strict": 0
+   },
+   "max_abs_diff_delta_strict": 0.0
+  }
+ },
+ "samples": {
+  "main": 100000,
+  "stress": 20000,
+  "R3_profiles": 30000,
+  "grid_subset": 10000,
+  "continuity_points": 301
+ },
+ "failures": {
+  "main": 0,
+  "stress": 0
+ },
+ "sha256": {
+  "samples.csv": "871c993aa4c0e15b19fc1852ec16d92e881792e83cfe0dd1fc59bab2738b5a83",
+  "samples_stress.csv": "f5b97f0200abc5ba5bcd6b3ee82ab2a38924406bcc7d4a6c39de5b00e062eff9",
+  "counterexamples.csv": "e12e172a96fbcfa7e126ce5543deb59a961ce5c2ffe432e9d63063406793f589",
+  "seed.json": "c544c78910c2505eb17fa78e34cfae8da653a7a4636eefbb8a8efc905cd69048",
+  "summary.json": "d83ba4421fb393db4ce4240d89009ca6cb2f712a79985f2b81129379cfea895b",
+  "run_time.txt": "f1e7b8318cb097ff58b5df4c0116a2bb9070e1e20c550aafd456448eb9f8bbf3",
+  "run_stdout.txt": "ec0a5f00011ff3fc87b4da58eb2746f403c63c8f1f0077888838d01ca74ef09f",
+  "e2_alt_setting.py": "207bb89e05d63ce5135b09cf0448758ae23e573b5769935440acc700014569fd",
+  "t2_exact.py": "b8b1533f28b26d02e4189e546b4fd0d89a220f459abe53fc8243684cc87bc7fb",
+  "t2_exact.json": "a2d6c43a9e8ee4e753225f7052abc4fbdb89771b38e22dcb46c0cb879913cec2",
+  "extra_stats.json": "36cbf399565035c48e1c916303eac46ed29e652338f24b658cf575e5d6b14ed1"
+ }
+}

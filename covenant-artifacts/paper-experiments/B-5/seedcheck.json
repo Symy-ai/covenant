@@ -1,0 +1,14 @@
+{
+ "two_process_same_sha": true,
+ "sha256": "2e7ae1211e551943605dfccee6baaa29857b0248b79b9afb1eda80aa0f1760f4",
+ "first10_distinct_response_maps": 10,
+ "letter_A_maps_to_levels_in_order": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "letter_A_varies": true,
+ "ok": true
+}

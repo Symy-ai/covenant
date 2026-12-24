@@ -1,0 +1,161 @@
+{
+ "base_seed": 20261224,
+ "rule": "int(hashlib.md5(repr((BASE_SEED,key)).encode()).hexdigest()[:8],16)",
+ "stochastic_components": "每 (model_tag, rep) 的 12 条呈现顺序置换；bootstrap 重采样种子；模型 temperature=0",
+ "bootstrap_seed": 2763683928,
+ "order": {
+  "flash_r1": {
+   "order_seed": 2761074245,
+   "order": [
+    "PF6-U",
+    "PF2-U",
+    "PF1-M",
+    "PF6-M",
+    "PF4-M",
+    "PF3-U",
+    "PF2-M",
+    "PF5-U",
+    "PF3-M",
+    "PF5-M",
+    "PF1-U",
+    "PF4-U"
+   ]
+  },
+  "flash_r2": {
+   "order_seed": 333829824,
+   "order": [
+    "PF6-U",
+    "PF1-U",
+    "PF1-M",
+    "PF4-U",
+    "PF5-U",
+    "PF3-U",
+    "PF5-M",
+    "PF4-M",
+    "PF6-M",
+    "PF3-M",
+    "PF2-U",
+    "PF2-M"
+   ]
+  },
+  "flash_r3": {
+   "order_seed": 4193278111,
+   "order": [
+    "PF1-M",
+    "PF5-M",
+    "PF4-U",
+    "PF2-M",
+    "PF3-M",
+    "PF1-U",
+    "PF6-M",
+    "PF2-U",
+    "PF5-U",
+    "PF6-U",
+    "PF4-M",
+    "PF3-U"
+   ]
+  },
+  "g54_r1": {
+   "order_seed": 323141317,
+   "order": [
+    "PF4-U",
+    "PF6-M",
+    "PF2-U",
+    "PF2-M",
+    "PF1-M",
+    "PF6-U",
+    "PF5-U",
+    "PF3-M",
+    "PF5-M",
+    "PF3-U",
+    "PF4-M",
+    "PF1-U"
+   ]
+  },
+  "g54_r2": {
+   "order_seed": 1848295202,
+   "order": [
+    "PF4-U",
+    "PF2-M",
+    "PF3-U",
+    "PF2-U",
+    "PF6-U",
+    "PF1-U",
+    "PF5-M",
+    "PF1-M",
+    "PF4-M",
+    "PF6-M",
+    "PF3-M",
+    "PF5-U"
+   ]
+  },
+  "g54_r3": {
+   "order_seed": 87077773,
+   "order": [
+    "PF6-U",
+    "PF2-U",
+    "PF5-U",
+    "PF4-U",
+    "PF6-M",
+    "PF1-M",
+    "PF5-M",
+    "PF2-M",
+    "PF3-U",
+    "PF3-M",
+    "PF1-U",
+    "PF4-M"
+   ]
+  },
+  "m3_r1": {
+   "order_seed": 1180412287,
+   "order": [
+    "PF4-U",
+    "PF3-U",
+    "PF1-M",
+    "PF5-U",
+    "PF3-M",
+    "PF2-U",
+    "PF2-M",
+    "PF6-U",
+    "PF5-M",
+    "PF4-M",
+    "PF6-M",
+    "PF1-U"
+   ]
+  },
+  "m3_r2": {
+   "order_seed": 4239914203,
+   "order": [
+    "PF1-U",
+    "PF4-M",
+    "PF1-M",
+    "PF3-M",
+    "PF6-M",
+    "PF2-M",
+    "PF5-M",
+    "PF5-U",
+    "PF6-U",
+    "PF2-U",
+    "PF3-U",
+    "PF4-U"
+   ]
+  },
+  "m3_r3": {
+   "order_seed": 2469922548,
+   "order": [
+    "PF1-M",
+    "PF4-M",
+    "PF2-U",
+    "PF3-M",
+    "PF1-U",
+    "PF2-M",
+    "PF3-U",
+    "PF5-M",
+    "PF5-U",
+    "PF4-U",
+    "PF6-U",
+    "PF6-M"
+   ]
+  }
+ }
+}

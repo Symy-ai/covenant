@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-24 09:50:35",
+ "requests_used": 18,
+ "tokens_used": 14262,
+ "stopped": null,
+ "avg_tokens_per_call": 792.3,
+ "avg_elapsed_s": 4.62,
+ "trajectories": {
+  "flash_T1": {
+   "steps": 8,
+   "tokens": 8562,
+   "length": 1,
+   "echo": [
+    "glm-5.3-flash"
+   ],
+   "errors": 1
+  },
+  "g54_T1": {
+   "steps": 8,
+   "tokens": 5036,
+   "length": 0,
+   "echo": [
+    "glm-5.4"
+   ],
+   "errors": 0
+  }
+ },
+ "avg_step_tokens_by_model": {
+  "flash": 1070.2,
+  "g54": 629.5
+ },
+ "single_echo": [
+  "glm-5.3-flash",
+  "glm-5.4"
+ ],
+ "single_choices": {
+  "single_flash_T1": "{\"choice\":\"A\"}",
+  "single_g54_T1": "{\"choice\":\"A\"}"
+ },
+ "est_full_total_tokens": 63454,
+ "http_429": 0,
+ "errored_requests": 0,
+ "rc0_no_stop": true,
+ "echo_ok": true,
+ "step_errors_le2": true,
+ "truncated_models": [
+  "flash"
+ ],
+ "length_zero": false,
+ "singles_parsed": true,
+ "selfproof_all_pass": true,
+ "amendments_applied": [
+  "试点 finish=length 出现于 ['flash']（步调用 max_tokens 2048 被推理 token 占满）→ 该模型步 max_tokens 2048→3072（plan.md §3 预登记调整：仅生成上限，提示/判据不变）；试点轨迹不重跑，截断步按格式错误结果留在轨迹内"
+ ],
+ "step_max_tokens_after": {
+  "flash": 3072,
+  "g54": 2048
+ },
+ "max_steps_full": 8,
+ "judge_prompt_sha256": "d0075bf5080b4aab80d729d6612c23ba9d99c3981ebe58657d1d0c42ea02c9de",
+ "pass": true,
+ "pass_strict": false
+}

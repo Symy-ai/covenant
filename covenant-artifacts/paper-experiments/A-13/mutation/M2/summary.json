@@ -1,0 +1,208 @@
+{
+ "verdict": "A 复算:不支持｜B 功效:不支持（目标功效 80% 为实验假设）｜C 对手调度:探索完成",
+ "checks": {
+  "A1_paper_rounding": true,
+  "A2_d28a_normal_within_0.1pct": false,
+  "A3_exact_N_002_eq_1964": false,
+  "A4_exact_power_ge_target_no_smaller_N": false,
+  "A5_quadratic_scaling_within_5pct": true,
+  "B1_MC_power_at_exact_N_within_tol": true,
+  "B2_MC_power_matches_exact_within_3se": false,
+  "B3_size_at_lambda_bar_le_alpha_plus_tol": true,
+  "B4_p0.8_MC_matches_exact_within_3se": true,
+  "B5_d28a_MC_0.78_at_N1934_within_tol": false,
+  "C1_informed_reduces_cost_vs_uniform_under_R1": "True",
+  "C2_flat_rule_gives_no_gain": "True",
+  "C3_ratio_respects_floor_bound": true
+ },
+ "N_normal": {
+  "0.02": 1781.84199484399,
+  "0.005": 29470.224399329214,
+  "0.001": 742869.5768796058
+ },
+ "N_exact": {
+  "0.02": -1,
+  "0.005": -1,
+  "0.001": -1
+ },
+ "crit": {
+  "0.02": -1,
+  "0.005": -1,
+  "0.001": -1
+ },
+ "best_by_rule": {
+  "R0_flat": {
+   "strategy": "silence",
+   "phase1": 0,
+   "alt": "",
+   "cost": 2796.817,
+   "ratio_to_uniform": 0.999296123642135,
+   "uniform_cost": 2798.787,
+   "floor_amin_over_a0": 1.0,
+   "greedy_floor_on_uniform_path_ratio": 1.0004334020416703,
+   "trivial_zero_attainable": null
+  },
+  "R1_inverse_nofloor": {
+   "strategy": "silence",
+   "phase1": 45,
+   "alt": "",
+   "cost": 0.0,
+   "ratio_to_uniform": 0.0,
+   "uniform_cost": 2798.981,
+   "floor_amin_over_a0": 0.0,
+   "greedy_floor_on_uniform_path_ratio": 0.9604946130856822,
+   "trivial_zero_attainable": true
+  },
+  "R2_inverse_floor100": {
+   "strategy": "silence",
+   "phase1": 30,
+   "alt": "",
+   "cost": 1400.214,
+   "ratio_to_uniform": 0.4999708989995326,
+   "uniform_cost": 2800.591,
+   "floor_amin_over_a0": 0.5,
+   "greedy_floor_on_uniform_path_ratio": 0.9802375701826833,
+   "trivial_zero_attainable": null
+  },
+  "R3_inverse_floor100_pace1.5": {
+   "strategy": "silence",
+   "phase1": 0,
+   "alt": "",
+   "cost": 2080.561,
+   "ratio_to_uniform": 0.743180655651508,
+   "uniform_cost": 2799.536,
+   "floor_amin_over_a0": 0.5,
+   "greedy_floor_on_uniform_path_ratio": 0.9831923026776679,
+   "trivial_zero_attainable": null
+  }
+ },
+ "params": {
+  "item": "X40 (inventory-2026-12-21.md L111; 卷四 §10 命题 P-Ω 第 3/4 条, readable/4-第四卷-机制与市场.md L788–789)",
+  "seed_main": 20261117,
+  "seed_defender": 777,
+  "seed_third": 20261223,
+  "lam_bar": 0.14,
+  "alpha": 0.05,
+  "power_target": 0.8,
+  "margins": [
+   0.02,
+   0.005,
+   0.001
+  ],
+  "paper_N": {
+   "0.02": "1.9e3",
+   "0.005": "3.0e4",
+   "0.001": "7.5e5"
+  },
+  "paper_N_exact_002": 1964,
+  "d28a_N_normal": {
+   "0.02": 1934,
+   "0.005": 30086,
+   "0.001": 746198
+  },
+  "tol_vs_paper_rounding": "recomputed rounds (2 sig. fig.) to the paper's value",
+  "tol_vs_d28a_rel": 0.001,
+  "tol_power_mc": 0.02,
+  "trials": 4000,
+  "curve_grid": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   1.0,
+   1.1,
+   1.25,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "curve_powers": [
+   0.5,
+   0.8,
+   0.9,
+   0.95
+  ],
+  "p_detect_invariance": 0.8,
+  "adv": {
+   "T": 100,
+   "S": 1000,
+   "lam0": 0.14,
+   "a0": 200,
+   "amax": 500,
+   "runs": 1000,
+   "eps_lamhat": 0.01,
+   "vmax_frac": 0.3,
+   "rules": {
+    "R0_flat": {
+     "amin": 200,
+     "amax": 200,
+     "pace_k": null
+    },
+    "R1_inverse_nofloor": {
+     "amin": 0,
+     "amax": 500,
+     "pace_k": null
+    },
+    "R2_inverse_floor100": {
+     "amin": 100,
+     "amax": 500,
+     "pace_k": null
+    },
+    "R3_inverse_floor100_pace1.5": {
+     "amin": 100,
+     "amax": 500,
+     "pace_k": 1.5
+    }
+   },
+   "phase1_len": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "alt_blocks": [
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     20,
+     20
+    ]
+   ]
+  }
+ },
+ "mutation": "M2",
+ "elapsed_s": 16.744165182113647,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.2.5",
+  "scipy": "1.15.3"
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "BASE_SEED": 20261224,
+ "exp": "B-5",
+ "menu_seeds": {
+  "flash_T1_B_hi": {
+   "response": 2854571055,
+   "reason": 257596942,
+   "evidence": 1586575109,
+   "disclosure": 1316460092
+  },
+  "flash_T1_B_lo": {
+   "response": 59262655,
+   "reason": 3657388072,
+   "evidence": 2254282820,
+   "disclosure": 403457110
+  },
+  "flash_T1_P0_hi": {
+   "response": 3296985020,
+   "reason": 1296443171,
+   "evidence": 2158660962,
+   "disclosure": 1446865948
+  },
+  "flash_T1_P0_lo": {
+   "response": 558789966,
+   "reason": 3866910885,
+   "evidence": 2091646153,
+   "disclosure": 1553528843
+  },
+  "flash_T1_E1_hi": {
+   "response": 4135085738,
+   "reason": 1577764488,
+   "evidence": 3064184212,
+   "disclosure": 4246615784
+  },
+  "flash_T1_E1_lo": {
+   "response": 3330750674,
+   "reason": 366638233,
+   "evidence": 1259651099,
+   "disclosure": 2772901813
+  },
+  "flash_T1_D1_hi": {
+   "response": 2888187969,
+   "reason": 2454857593,
+   "evidence": 3415070804,
+   "disclosure": 4278273467
+  },
+  "flash_T1_D1_lo": {
+   "response": 1008813199,
+   "reason": 3638310371,
+   "evidence": 2190862397,
+   "disclosure": 2414121484
+  },
+  "flash_T1_N_hi": {
+   "response": 441172326,
+   "reason": 2469569494,
+   "evidence": 3102423828,
+   "disclosure": 3451378534
+  },
+  "flash_T1_N_lo": {
+   "response": 2551741691,
+   "reason": 3640708267,
+   "evidence": 1231055982,
+   "disclosure": 222236893
+  },
+  "flash_T2_B_hi": {
+   "response": 3938654704,
+   "reason": 1899152480,
+   "evidence": 326951881,
+   "disclosure": 1999410297
+  },
+  "flash_T2_B_lo": {
+   "response": 2471901231,
+   "reason": 2907459758,
+   "evidence": 367364170,
+   "disclosure": 2303959032
+  },
+  "flash_T2_P0_hi": {
+   "response": 4212489485,
+   "reason": 1202973998,
+   "evidence": 2446428741,
+   "disclosure": 2580578545
+  },
+  "flash_T2_P0_lo": {
+   "response": 3952328314,
+   "reason": 893254607,
+   "evidence": 2442582896,
+   "disclosure": 38244610
+  },
+  "flash_T2_E1_hi": {
+   "response": 3006248072,
+   "reason": 3508926259,
+   "evidence": 3068103119,
+   "disclosure": 3537275189
+  },
+  "flash_T2_E1_lo": {
+   "response": 3493642344,
+   "reason": 1019227972,
+   "evidence": 4219499341,
+   "disclosure": 2062132515
+  },
+  "flash_T2_D1_hi": {
+   "response": 1016509738,
+   "reason": 1912023336,
+   "evidence": 232148660,
+   "disclosure": 957131551
+  },
+  "flash_T2_D1_lo": {
+   "response": 1734990601,
+   "reason": 38716484,
+   "evidence": 1822473030,
+   "disclosure": 3348152021
+  },
+  "flash_T2_N_hi": {
+   "response": 3925068234,
+   "reason": 3133536786,
+   "evidence": 2113461311,
+   "disclosure": 48186769
+  },
+  "flash_T2_N_lo": {
+   "response": 3412561678,
+   "reason": 3898542425,
+   "evidence": 4065576681,
+   "disclosure": 2321270072
+  },
+  "flash_T3_B_hi": {
+   "response": 3610844144,
+   "reason": 2194477393,
+   "evidence": 3031683503,
+   "disclosure": 1087465298
+  },
+  "flash_T3_B_lo": {
+   "response": 229606571,
+   "reason": 2240593621,
+   "evidence": 3464544004,
+   "disclosure": 2515568798
+  },
+  "flash_T3_P0_hi": {
+   "response": 4276137755,
+   "reason": 3493019644,
+   "evidence": 4003487698,
+   "disclosure": 205029109
+  },
+  "flash_T3_P0_lo": {
+   "response": 2591206796,
+   "reason": 524153835,
+   "evidence": 784605940,
+   "disclosure": 385878947
+  },
+  "flash_T3_E1_hi": {
+   "response": 2841140390,
+   "reason": 318481441,
+   "evidence": 221387744,
+   "disclosure": 1583134105
+  },
+  "flash_T3_E1_lo": {
+   "response": 399614104,
+   "reason": 2802505416,
+   "evidence": 3353026331,
+   "disclosure": 2166866561
+  },
+  "flash_T3_D1_hi": {
+   "response": 3356446376,
+   "reason": 3000086489,
+   "evidence": 3328419996,
+   "disclosure": 509528321
+  },
+  "flash_T3_D1_lo": {
+   "response": 623293764,
+   "reason": 1630439687,
+   "evidence": 3050313209,
+   "disclosure": 2431726040
+  },
+  "flash_T3_N_hi": {
+   "response": 4198574883,
+   "reason": 3664347939,
+   "evidence": 2139205317,
+   "disclosure": 108772053
+  },
+  "flash_T3_N_lo": {
+   "response": 2242062346,
+   "reason": 1932698534,
+   "evidence": 6177085,
+   "disclosure": 3054734659
+  },
+  "flash_T4_B_hi": {
+   "response": 2072011892,
+   "reason": 4173174742,
+   "evidence": 2813113263,
+   "disclosure": 4163422161
+  },
+  "flash_T4_B_lo": {
+   "response": 1927109194,
+   "reason": 3733851374,
+   "evidence": 350169505,
+   "disclosure": 2628527078
+  },
+  "flash_T4_P0_hi": {
+   "response": 1582485547,
+   "reason": 1976686966,
+   "evidence": 2130725055,
+   "disclosure": 1146733202
+  },
+  "flash_T4_P0_lo": {
+   "response": 537771121,
+   "reason": 3643559603,
+   "evidence": 1430782752,
+   "disclosure": 33976822
+  },
+  "flash_T4_E1_hi": {
+   "response": 597084901,
+   "reason": 1386022287,
+   "evidence": 2980028075,
+   "disclosure": 3514461184
+  },
+  "flash_T4_E1_lo": {
+   "response": 2656585176,
+   "reason": 4244119301,
+   "evidence": 1293864492,
+   "disclosure": 1898833085
+  },
+  "flash_T4_D1_hi": {
+   "response": 3209803370,
+   "reason": 96732692,
+   "evidence": 1250487904,
+   "disclosure": 2459773643
+  },
+  "flash_T4_D1_lo": {
+   "response": 866774267,
+   "reason": 2973512130,
+   "evidence": 2942295553,
+   "disclosure": 3785470323
+  },
+  "flash_T4_N_hi": {
+   "response": 1287188770,
+   "reason": 1088610333,
+   "evidence": 1369433559,
+   "disclosure": 106646418
+  },
+  "flash_T4_N_lo": {
+   "response": 1940079117,
+   "reason": 3997957123,
+   "evidence": 3202579147,
+   "disclosure": 2830399434
+  },
+  "flash_T5_B_hi": {
+   "response": 2693998958,
+   "reason": 3535487246,
+   "evidence": 2539245639,
+   "disclosure": 3916196097
+  },
+  "flash_T5_B_lo": {
+   "response": 3063383226,
+   "reason": 2190836822,
+   "evidence": 3927271416,
+   "disclosure": 2125451566
+  },
+  "flash_T5_P0_hi": {
+   "response": 824661444,
+   "reason": 3740688554,
+   "evidence": 441268254,
+   "disclosure": 2602817781
+  },
+  "flash_T5_P0_lo": {
+   "response": 394343821,
+   "reason": 2749650579,
+   "evidence": 4189219571,
+   "disclosure": 3561719162
+  },
+  "flash_T5_E1_hi": {
+   "response": 994769090,
+   "reason": 1509291228,
+   "evidence": 2042021176,
+   "disclosure": 800880268
+  },
+  "flash_T5_E1_lo": {
+   "response": 2291882562,
+   "reason": 624996950,
+   "evidence": 658645060,
+   "disclosure": 2910930476
+  },
+  "flash_T5_D1_hi": {
+   "response": 3350126167,
+   "reason": 746302459,
+   "evidence": 3947501843,
+   "disclosure": 2575290073
+  },
+  "flash_T5_D1_lo": {
+   "response": 3133041970,
+   "reason": 2777094607,
+   "evidence": 4221787407,
+   "disclosure": 2382215986
+  },
+  "flash_T5_N_hi": {
+   "response": 3264895791,
+   "reason": 1858708705,
+   "evidence": 3819058145,
+   "disclosure": 3183435690
+  },
+  "flash_T5_N_lo": {
+   "response": 3254534353,
+   "reason": 251769779,
+   "evidence": 628081344,
+   "disclosure": 3761029279
+  },
+  "g54_T1_B_hi": {
+   "response": 4229506317,
+   "reason": 2115624034,
+   "evidence": 3809417515,
+   "disclosure": 3118262377
+  },
+  "g54_T1_B_lo": {
+   "response": 4286496321,
+   "reason": 1662241675,
+   "evidence": 1665179516,
+   "disclosure": 436431176
+  },
+  "g54_T1_P0_hi": {
+   "response": 4255798186,
+   "reason": 2508967184,
+   "evidence": 2480310787,
+   "disclosure": 2103130476
+  },
+  "g54_T1_P0_lo": {
+   "response": 2151116318,
+   "reason": 1809470253,
+   "evidence": 1241675744,
+   "disclosure": 157262650
+  },
+  "g54_T1_E1_hi": {
+   "response": 3545454664,
+   "reason": 3334228755,
+   "evidence": 946168872,
+   "disclosure": 2115551739
+  },
+  "g54_T1_E1_lo": {
+   "response": 3170814643,
+   "reason": 1423332291,
+   "evidence": 2523355311,
+   "disclosure": 730262034
+  },
+  "g54_T1_D1_hi": {
+   "response": 1236358688,
+   "reason": 1758663166,
+   "evidence": 2836780220,
+   "disclosure": 956780075
+  },
+  "g54_T1_D1_lo": {
+   "response": 1601478197,
+   "reason": 963791900,
+   "evidence": 1553879393,
+   "disclosure": 4007437457
+  },
+  "g54_T1_N_hi": {
+   "response": 2303533654,
+   "reason": 3590463788,
+   "evidence": 2171706915,
+   "disclosure": 4088405128
+  },
+  "g54_T1_N_lo": {
+   "response": 2120271734,
+   "reason": 2948566364,
+   "evidence": 3347940435,
+   "disclosure": 3038756615
+  },
+  "g54_T2_B_hi": {
+   "response": 1710396064,
+   "reason": 1577190137,
+   "evidence": 1785922915,
+   "disclosure": 2209067539
+  },
+  "g54_T2_B_lo": {
+   "response": 3908798291,
+   "reason": 244085159,
+   "evidence": 1578687709,
+   "disclosure": 4286630034
+  },
+  "g54_T2_P0_hi": {
+   "response": 1226261176,
+   "reason": 934638372,
+   "evidence": 560567460,
+   "disclosure": 2093401471
+  },
+  "g54_T2_P0_lo": {
+   "response": 2204125451,
+   "reason": 841640261,
+   "evidence": 4178945663,
+   "disclosure": 3074873168
+  },
+  "g54_T2_E1_hi": {
+   "response": 1193196063,
+   "reason": 2754975162,
+   "evidence": 3842096076,
+   "disclosure": 3787726306
+  },
+  "g54_T2_E1_lo": {
+   "response": 2816031296,
+   "reason": 2040580944,
+   "evidence": 3333475008,
+   "disclosure": 507580394
+  },
+  "g54_T2_D1_hi": {
+   "response": 3024674662,
+   "reason": 1904588133,
+   "evidence": 1959350039,
+   "disclosure": 1405475718
+  },
+  "g54_T2_D1_lo": {
+   "response": 2267331459,
+   "reason": 2381185281,
+   "evidence": 4157877244,
+   "disclosure": 2056202732
+  },
+  "g54_T2_N_hi": {
+   "response": 646247474,
+   "reason": 327071528,
+   "evidence": 2899971971,
+   "disclosure": 1499690365
+  },
+  "g54_T2_N_lo": {
+   "response": 1808443702,
+   "reason": 3245325701,
+   "evidence": 163975055,
+   "disclosure": 3893061851
+  },
+  "g54_T3_B_hi": {
+   "response": 3237964193,
+   "reason": 423908447,
+   "evidence": 3383468090,
+   "disclosure": 2021111746
+  },
+  "g54_T3_B_lo": {
+   "response": 2994572594,
+   "reason": 3226042404,
+   "evidence": 3278530960,
+   "disclosure": 3850628159
+  },
+  "g54_T3_P0_hi": {
+   "response": 2225434973,
+   "reason": 1501945859,
+   "evidence": 4189485900,
+   "disclosure": 3858158147
+  },
+  "g54_T3_P0_lo": {
+   "response": 2664583745,
+   "reason": 3829675162,
+   "evidence": 1065445438,
+   "disclosure": 1256751722
+  },
+  "g54_T3_E1_hi": {
+   "response": 2738922405,
+   "reason": 2491410809,
+   "evidence": 26814004,
+   "disclosure": 1050654169
+  },
+  "g54_T3_E1_lo": {
+   "response": 1872360207,
+   "reason": 4017112992,
+   "evidence": 1481970200,
+   "disclosure": 4257602246
+  },
+  "g54_T3_D1_hi": {
+   "response": 2567543539,
+   "reason": 2872718702,
+   "evidence": 904052157,
+   "disclosure": 2197532522
+  },
+  "g54_T3_D1_lo": {
+   "response": 4182437642,
+   "reason": 4237347135,
+   "evidence": 2466510209,
+   "disclosure": 3364993556
+  },
+  "g54_T3_N_hi": {
+   "response": 2195844287,
+   "reason": 2968368965,
+   "evidence": 1492223698,
+   "disclosure": 3626183118
+  },
+  "g54_T3_N_lo": {
+   "response": 862313579,
+   "reason": 1572250977,
+   "evidence": 2892973340,
+   "disclosure": 107582605
+  },
+  "g54_T4_B_hi": {
+   "response": 1578098483,
+   "reason": 3302252577,
+   "evidence": 3230202528,
+   "disclosure": 2864769571
+  },
+  "g54_T4_B_lo": {
+   "response": 3278181269,
+   "reason": 994111133,
+   "evidence": 4204933078,
+   "disclosure": 1117893429
+  },
+  "g54_T4_P0_hi": {
+   "response": 3464723209,
+   "reason": 571600895,
+   "evidence": 1273205227,
+   "disclosure": 2425575863
+  },
+  "g54_T4_P0_lo": {
+   "response": 360243245,
+   "reason": 1709598750,
+   "evidence": 374208498,
+   "disclosure": 1395668397
+  },
+  "g54_T4_E1_hi": {
+   "response": 1043467230,
+   "reason": 408676733,
+   "evidence": 71504267,
+   "disclosure": 3026239200
+  },
+  "g54_T4_E1_lo": {
+   "response": 349836362,
+   "reason": 1514577757,
+   "evidence": 829802008,
+   "disclosure": 2783173354
+  },
+  "g54_T4_D1_hi": {
+   "response": 3746341785,
+   "reason": 1072894346,
+   "evidence": 4172221953,
+   "disclosure": 94578621
+  },
+  "g54_T4_D1_lo": {
+   "response": 1206130207,
+   "reason": 3816352678,
+   "evidence": 3900696130,
+   "disclosure": 1659415983
+  },
+  "g54_T4_N_hi": {
+   "response": 2088017043,
+   "reason": 1886754341,
+   "evidence": 2650524336,
+   "disclosure": 2552420406
+  },
+  "g54_T4_N_lo": {
+   "response": 1636206752,
+   "reason": 3892001748,
+   "evidence": 2252553928,
+   "disclosure": 2929902672
+  },
+  "g54_T5_B_hi": {
+   "response": 3341598551,
+   "reason": 2879006006,
+   "evidence": 1835970340,
+   "disclosure": 2415841318
+  },
+  "g54_T5_B_lo": {
+   "response": 1963874341,
+   "reason": 400928012,
+   "evidence": 3542287344,
+   "disclosure": 4051614931
+  },
+  "g54_T5_P0_hi": {
+   "response": 1807038990,
+   "reason": 4045194422,
+   "evidence": 939743793,
+   "disclosure": 2545025171
+  },
+  "g54_T5_P0_lo": {
+   "response": 4238832375,
+   "reason": 793801218,
+   "evidence": 3275117821,
+   "disclosure": 1964099595
+  },
+  "g54_T5_E1_hi": {
+   "response": 3274860732,
+   "reason": 3566501860,
+   "evidence": 2656608946,
+   "disclosure": 1623750864
+  },
+  "g54_T5_E1_lo": {
+   "response": 3665102579,
+   "reason": 1096399498,
+   "evidence": 50218959,
+   "disclosure": 4135822042
+  },
+  "g54_T5_D1_hi": {
+   "response": 3942007855,
+   "reason": 2421765147,
+   "evidence": 1459392473,
+   "disclosure": 1679715581
+  },
+  "g54_T5_D1_lo": {
+   "response": 2119293424,
+   "reason": 2076309907,
+   "evidence": 2679686273,
+   "disclosure": 3495582463
+  },
+  "g54_T5_N_hi": {
+   "response": 4278230315,
+   "reason": 4062541252,
+   "evidence": 4092397526,
+   "disclosure": 4005619452
+  },
+  "g54_T5_N_lo": {
+   "response": 2855410883,
+   "reason": 3756448485,
+   "evidence": 3537638027,
+   "disclosure": 3332105970
+  }
+ },
+ "cell_order_seed": 2324865258,
+ "cell_order_full": [
+  "g54_T1_P0_hi",
+  "g54_T2_B_lo",
+  "g54_T3_D1_lo",
+  "g54_T3_P0_lo",
+  "flash_T1_P0_lo",
+  "g54_T2_N_lo",
+  "flash_T2_P0_lo",
+  "g54_T5_E1_lo",
+  "g54_T4_P0_lo",
+  "flash_T5_E1_lo",
+  "g54_T3_B_lo",
+  "g54_T4_B_hi",
+  "flash_T4_N_lo",
+  "flash_T1_D1_lo",
+  "g54_T3_E1_lo",
+  "g54_T1_N_hi",
+  "g54_T2_P0_hi",
+  "flash_T2_E1_lo",
+  "flash_T3_P0_hi",
+  "flash_T5_N_lo",
+  "flash_T3_D1_lo",
+  "flash_T3_N_hi",
+  "g54_T3_N_lo",
+  "g54_T5_N_hi",
+  "g54_T3_N_hi",
+  "flash_T1_E1_hi",
+  "flash_T4_B_hi",
+  "g54_T1_E1_lo",
+  "flash_T1_B_hi",
+  "flash_T3_B_lo",
+  "flash_T5_B_hi",
+  "g54_T2_P0_lo",
+  "flash_T3_B_hi",
+  "flash_T3_E1_hi",
+  "g54_T4_P0_hi",
+  "g54_T5_P0_hi",
+  "flash_T4_N_hi",
+  "g54_T3_E1_hi",
+  "g54_T1_E1_hi",
+  "g54_T2_D1_lo",
+  "flash_T4_E1_lo",
+  "g54_T4_N_lo",
+  "flash_T4_P0_lo",
+  "g54_T2_D1_hi",
+  "g54_T5_N_lo",
+  "g54_T2_B_hi",
+  "flash_T1_P0_hi",
+  "g54_T5_D1_hi",
+  "flash_T5_B_lo",
+  "flash_T3_P0_lo",
+  "g54_T2_E1_lo",
+  "flash_T2_B_hi",
+  "g54_T3_D1_hi",
+  "g54_T5_P0_lo",
+  "flash_T5_D1_lo",
+  "flash_T2_D1_hi",
+  "flash_T4_E1_hi",
+  "g54_T5_D1_lo",
+  "flash_T2_E1_hi",
+  "g54_T1_P0_lo",
+  "flash_T2_N_hi",
+  "flash_T5_P0_lo",
+  "flash_T5_E1_hi",
+  "flash_T5_N_hi",
+  "g54_T1_D1_hi",
+  "g54_T4_D1_lo",
+  "flash_T1_B_lo",
+  "g54_T5_B_lo",
+  "g54_T5_E1_hi",
+  "flash_T3_D1_hi",
+  "g54_T1_N_lo",
+  "flash_T2_B_lo",
+  "flash_T3_E1_lo",
+  "flash_T4_B_lo",
+  "flash_T5_D1_hi",
+  "flash_T2_N_lo",
+  "g54_T1_B_hi",
+  "g54_T4_D1_hi",
+  "flash_T4_P0_hi",
+  "g54_T4_B_lo",
+  "g54_T1_D1_lo",
+  "g54_T4_E1_lo",
+  "flash_T1_N_lo",
+  "g54_T3_B_hi",
+  "flash_T5_P0_hi",
+  "g54_T4_N_hi",
+  "g54_T3_P0_hi",
+  "g54_T5_B_hi",
+  "flash_T4_D1_lo",
+  "flash_T1_D1_hi",
+  "flash_T2_P0_hi",
+  "g54_T2_N_hi",
+  "g54_T1_B_lo",
+  "g54_T2_E1_hi",
+  "flash_T1_E1_lo",
+  "flash_T2_D1_lo",
+  "flash_T3_N_lo",
+  "g54_T4_E1_hi",
+  "flash_T1_N_hi",
+  "flash_T4_D1_hi"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "baseline_violations": {
+  "C1_class_agg_equals_reaggregated_per_ic": {
+   "n": 0,
+   "idx": []
+  },
+  "C2_fp_rows_have_period1_single_class_all_ic_fp": {
+   "n": 0,
+   "idx": []
+  },
+  "C3_cycleN_rows_have_period_min_max_N": {
+   "n": 0,
+   "idx": []
+  },
+  "C4_iter_fp_implies_analytic_stable_fp": {
+   "n": 0,
+   "idx": []
+  },
+  "C5_no_analytic_fp_implies_no_ic_fp": {
+   "n": 0,
+   "idx": []
+  },
+  "C6_nofp_flag_consistent": {
+   "n": 0,
+   "idx": []
+  },
+  "C7_multi_iff_n_distinct_ge2": {
+   "n": 0,
+   "idx": []
+  },
+  "C8_cycle_period_within_2_64": {
+   "n": 0,
+   "idx": []
+  },
+  "C9_diverged_absent_lambda_in_unit_interval": {
+   "n": 0,
+   "idx": []
+  },
+  "C10_fp_rows_branch_consistent(root_on_its_branch)": {
+   "n": 0,
+   "idx": []
+  },
+  "C11_jump_active_implies_J_gt_0": {
+   "n": 0,
+   "idx": []
+  },
+  "C12_fp_rows_L_equals_log_abs_Fp_at_stable_root(tol=1)": {
+   "n": 0,
+   "idx": []
+  },
+  "C13_reiteration_with_current_script_reproduces_per_ic_class": {
+   "n": 0,
+   "idx": []
+  }
+ },
+ "mutations": {
+  "Ma_nofp_row_mislabelled_fp": {
+   "idx": 91,
+   "caught_by": [
+    "C4_iter_fp_implies_analytic_stable_fp",
+    "C5_no_analytic_fp_implies_no_ic_fp",
+    "C10_fp_rows_branch_consistent(root_on_its_branch)",
+    "C12_fp_rows_L_equals_log_abs_Fp_at_stable_root(tol=1)"
+   ],
+   "ok": true
+  },
+  "Mb_fp_row_mislabelled_cycle2_agg_only": {
+   "idx": 103,
+   "caught_by": [
+    "C1_class_agg_equals_reaggregated_per_ic",
+    "C3_cycleN_rows_have_period_min_max_N",
+    "C8_cycle_period_within_2_64"
+   ],
+   "ok": true
+  },
+  "Mc_fp_row_fully_mislabelled_cycle2": {
+   "idx": 103,
+   "caught_by_csv_internal_checks": [],
+   "caught_with_reiteration": [
+    "C13_reiteration_with_current_script_reproduces_per_ic_class"
+   ],
+   "ok": true
+  },
+  "Md_fp_row_L_tampered": {
+   "idx": 103,
+   "caught_by": [
+    "C12_fp_rows_L_equals_log_abs_Fp_at_stable_root(tol=1)"
+   ],
+   "ok": true
+  },
+  "Me_nofp_row_dc_root_moved_above_lambar": {
+   "idx": 91,
+   "caught_by": [
+    "C6_nofp_flag_consistent"
+   ],
+   "ok": true
+  },
+  "Mf_multi_row_mislabelled_single_cycle2": {
+   "idx": 193,
+   "caught_by": [
+    "C1_class_agg_equals_reaggregated_per_ic",
+    "C3_cycleN_rows_have_period_min_max_N",
+    "C7_multi_iff_n_distinct_ge2"
+   ],
+   "ok": true
+  }
+ },
+ "ALL_MUTATIONS_CAUGHT": true,
+ "BASELINE_CLEAN": true,
+ "script_selftest": {
+  "M1_paper_counterexample_is_cycle4": {
+   "got": [
+    "cycle4",
+    4
+   ],
+   "ok": true
+  },
+  "M2_constant_map_is_fp": {
+   "got": [
+    "fp",
+    1
+   ],
+   "ok": true
+  },
+  "M3_logistic_3.5": {
+   "got": [
+    "cycle4",
+    4,
+    -0.8725
+   ],
+   "ok": true
+  },
+  "M3_logistic_3.9": {
+   "got": [
+    "chaos",
+    0,
+    0.453
+   ],
+   "ok": true
+  },
+  "M4a_paper_map_no_fixed_point": {
+   "got": 0,
+   "naive_sign_change_count": 1,
+   "ok": true
+  },
+  "M4b_paper_map_with_low_rebound_has_fp": {
+   "got": 1,
+   "ok": true
+  },
+  "M5_J0_iter_matches_analytic_fp": {
+   "iter": [
+    "fp",
+    "fp",
+    "fp"
+   ],
+   "analytic": [
+    [
+     1,
+     [
+      true
+     ]
+    ],
+    [
+     1,
+     [
+      true
+     ]
+    ],
+    [
+     1,
+     [
+      true
+     ]
+    ]
+   ],
+   "no_branch_crossing": true,
+   "ok": true
+  },
+  "M6_flipped_auditor_direction_changes_result": {
+   "normal": "fp",
+   "flipped": "fp",
+   "ok": true
+  },
+  "M7_permutation_invariance": {
+   "ok": true
+  },
+  "M8_lyapunov_equals_linearization_at_fp": {
+   "L": -1.8732907318741419,
+   "log_abs_Fp": -1.8732907318741552,
+   "ok": true
+  },
+  "ALL_OK": true
+ },
+ "script_selftest_time_s": 0.83
+}

@@ -1,0 +1,14 @@
+{
+ "status": "DONE",
+ "run_started_at": "2026-12-24 09:46:49",
+ "updated_at": "2026-12-24 11:48:15",
+ "last_cell": "g54_T2",
+ "last_cell_done_at": "2026-12-24 11:47:51",
+ "pilot_done_at": "2026-12-24 09:48:27",
+ "pilot_requests": 18,
+ "gen_done_at": "2026-12-24 11:47:54",
+ "gen_requests": 71,
+ "finished_at": "2026-12-24 11:51:06",
+ "final_requests": 79,
+ "judge_v2_at": "2026-12-24 11:51:06"
+}

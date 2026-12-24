@@ -1,0 +1,111 @@
+{
+ "c1_exact_zero_T4": true,
+ "c1_detail": {
+  "n_cells": 6,
+  "analytic_all_x_T_lt_0_and_closed_zero": true,
+  "mc_all_zero": true,
+  "max_x_T": -0.14174878174351369,
+  "max_mc_count": 0,
+  "mc_upper95_cp": 2.995731824828596e-07
+ },
+ "c2_approx_reproduces_paper": false,
+ "c2_detail": {
+  "fourth_gen_shape1": {
+   "value": 0.007044936385852974,
+   "paper": 0.007,
+   "ok": true
+  },
+  "fourth_gen_shape2": {
+   "value": 0.022621429480025046,
+   "paper": 0.023,
+   "ok": true
+  },
+  "first_gen_shape1": {
+   "value": 0.058515482410587794,
+   "paper": 0.058,
+   "ok": true
+  },
+  "first_gen_shape2": {
+   "value": 0.09009452279080014,
+   "paper": 0.09,
+   "ok": true
+  },
+  "table1_fourth_band": {
+   "values": [
+    0.0042350116986620695,
+    0.007044936385852974,
+    0.011148186947696745,
+    0.015545936934458831,
+    0.022621429480025046,
+    0.0314994195435369
+   ],
+   "paper": [
+    0.005,
+    0.03
+   ],
+   "ok": false
+  }
+ },
+ "c3_approx_conservative": true,
+ "c3_detail": {
+  "per_gen_violations": 0,
+  "grid_violations": 0,
+  "n_per_gen": 54,
+  "n_grid": 1200
+ },
+ "c4_detail": {
+  "table1_band_max_abs_gap_pp": {
+   "value": 4.577878367475617,
+   "shape": 2,
+   "dq": 0.1,
+   "T": 2,
+   "approx": 0.06298993108822602,
+   "exact": 0.017211147413469848
+  },
+  "table1_band_T4_max_abs_gap_pp": {
+   "value": 3.1499419543536895,
+   "shape": 2,
+   "dq": 0.1,
+   "approx": 0.0314994195435369
+  },
+  "sensitivity_grid_max_abs_gap_pp": {
+   "value": 7.749208795307728,
+   "shape": 2,
+   "dq": 0.1,
+   "gamma": 0.15,
+   "qs": 0.55,
+   "T": 4
+  },
+  "gamma_noise_T4": [
+   {
+    "shape": 1,
+    "dq": 0.15,
+    "gamma_lo": 0.1,
+    "gamma_hi": 0.2,
+    "qs": 0.404,
+    "T": 4,
+    "p_noise": 0.0,
+    "count": 0,
+    "n": 10000000,
+    "mc_se": 1e-07,
+    "exact_det": 0.0,
+    "approx_det": 0.007044936385852974
+   },
+   {
+    "shape": 2,
+    "dq": 0.15,
+    "gamma_lo": 0.1,
+    "gamma_hi": 0.2,
+    "qs": 0.404,
+    "T": 4,
+    "p_noise": 2e-06,
+    "count": 20,
+    "n": 10000000,
+    "mc_se": 4.472131482861389e-07,
+    "exact_det": 0.0,
+    "approx_det": 0.022621429480025046
+   }
+  ]
+ },
+ "verdict": "部分成立（在本实验设定下）：见不一致登记"
+}

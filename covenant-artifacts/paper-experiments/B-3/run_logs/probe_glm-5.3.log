@@ -1,0 +1,4 @@
+[2026-12-24 06:22:12] START model=glm-5.3 n=1
+OK probe_glm-5.3 tokens=25 1.03s
+DONE ok=1 err=0 total_tokens=25 requests=1
+[2026-12-24 06:22:13] END rc=0

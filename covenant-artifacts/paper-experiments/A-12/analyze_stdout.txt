@@ -1,0 +1,121 @@
+[PASS] C1 阶段1 u=0 格 |mean_phat−p_inj|/se_mc 最大值（60 格）: 2.49883 (tol ≤4)
+[PASS] C2a 阶段1 ρ<1∧u>0 格中 bias_eff≤0 的个数（应为 0）: 0 (tol =0)
+[PASS] C2b 阶段1 ρ<1∧u>0 格 |bias_eff − u·p_inj·(1−ρ)|/se_mc 最大值（240 格）: 2.46601 (tol ≤4)
+[PASS] C3 阶段1 |sd_phat − sd_theory_strat|/sd_theory 最大值（300 格）: 0.0166047 (tol ≤0.03)
+[PASS] C4 阶段2 |mean_A − 闭式|/(4·se_mc+2%) 最大值（3240 格）: 0.233265 (tol ≤1)
+[PASS] C5 逐单元 Bernoulli 与二项归约实现：|Δmean_obs|/se: 0.411397 (tol ≤4)
+[PASS] C6a 样本量曲线：cov(n_min)≥0.95 且 cov(n_min/2)<0.95 的违反格数: 0 (tol =0)
+[PASS] C6b 外推曲线：可达性(精确搜索) ≠ 闭式判据 的格数: 0 (tol =0)
+[PASS] C6c 样本量曲线 MC 抽检 |cov_mc − cov_exact| 最大值（20 点，R=1e4）: 0.00465735 (tol ≤0.012)
+[PASS] C7a 阶段2 f=0,ρ=1,u=0：|rel_A|/(4·se+2%) 最大值: 0.931512 (tol ≤1)
+[PASS] C7b 同上：误差链 CI 覆盖率范围 min: 0.9445 (tol ≥0.93)
+[PASS] C7c 同上：误差链 CI 覆盖率范围 max: 0.9594 (tol ≤0.97)
+[PASS] C8 阶段2 内部对账违反行数（bias/rel/rmse/范围）: 0 (tol =0)
+[PASS] C9a 无偏设定 λ_D=0.16,N=2e5：false-closure 率: 0 (tol ≤0.10)
+[PASS] C9b 无偏设定 λ_D=0.12,N=2e5：false-open 率: 0 (tol ≤0.10)
+BASELINE_CLEAN = True
+[MUT CAUGHT] M1 ρ 施加到注册类型（应为未注册类型）: bias_eff=-0.0750（干净格须 >0）→ C2a 抓到
+[MUT CAUGHT] M2 λ̂_D=λ̂^obs·p̂（应为除以 p̂）: mean_A=0.0340 vs 闭式 0.1360 → C4 抓到
+[MUT CAUGHT] M3 误报施加到偏离单元（应为合规单元）: mean_A=0.3600 vs 闭式 0.4400 → C4 抓到
+[MUT CAUGHT] M4 p̂ 的抽样 sd ∝ 1/n（应为 1/√n）: sd_phat=0.00495 vs 理论 0.04933（rel 0.900）→ C3 抓到
+[PASS] C1 阶段1 u=0 格 |mean_phat−p_inj|/se_mc 最大值（60 格）: 2.49883 (tol ≤4)
+[PASS] C2a 阶段1 ρ<1∧u>0 格中 bias_eff≤0 的个数（应为 0）: 0 (tol =0)
+[PASS] C2b 阶段1 ρ<1∧u>0 格 |bias_eff − u·p_inj·(1−ρ)|/se_mc 最大值（240 格）: 2.46601 (tol ≤4)
+[PASS] C3 阶段1 |sd_phat − sd_theory_strat|/sd_theory 最大值（300 格）: 0.0166047 (tol ≤0.03)
+[FAIL] C4 阶段2 |mean_A − 闭式|/(4·se_mc+2%) 最大值（3240 格）: 47.3991 (tol ≤1)
+[PASS] C5 逐单元 Bernoulli 与二项归约实现：|Δmean_obs|/se: 0.411397 (tol ≤4)
+[PASS] C6a 样本量曲线：cov(n_min)≥0.95 且 cov(n_min/2)<0.95 的违反格数: 0 (tol =0)
+[PASS] C6b 外推曲线：可达性(精确搜索) ≠ 闭式判据 的格数: 0 (tol =0)
+[PASS] C6c 样本量曲线 MC 抽检 |cov_mc − cov_exact| 最大值（20 点，R=1e4）: 0.00465735 (tol ≤0.012)
+[PASS] C7a 阶段2 f=0,ρ=1,u=0：|rel_A|/(4·se+2%) 最大值: 0.931512 (tol ≤1)
+[PASS] C7b 同上：误差链 CI 覆盖率范围 min: 0.9445 (tol ≥0.93)
+[PASS] C7c 同上：误差链 CI 覆盖率范围 max: 0.9594 (tol ≤0.97)
+[FAIL] C8 阶段2 内部对账违反行数（bias/rel/rmse/范围）: 1 (tol =0)
+[PASS] C9a 无偏设定 λ_D=0.16,N=2e5：false-closure 率: 0 (tol ≤0.10)
+[PASS] C9b 无偏设定 λ_D=0.12,N=2e5：false-open 率: 0 (tol ≤0.10)
+[MUT CAUGHT] M5 stage2 某行 mean_A×2（不改 bias_A）: C8 违反行数=1 → C8 抓到
+[MUT CAUGHT] M6 LCB<λ̄ 判「不低于」（应判「低于」）: false-closure=1.000（干净 ≤0.10）→ C9a 抓到
+[MUT CAUGHT] M7 样本量曲线 n_min×4: cov(n_min'/2)=0.9949（须 <0.95）→ C6a 抓到
+[MUT CAUGHT] M8 样本量曲线把 k~Binom(n,p_inj) 写成 Binom(n,p_eff): 变异体 n_min=399（真值 1100），MC 覆盖=0.8356（须 ≥0.95）→ C6c 抓到
+ALL_MUTATIONS_CAUGHT = True
+{
+ "S1": {
+  "verdict": "支持",
+  "n_inj_first_pass": {
+   "0.3": 1000,
+   "0.5": 1000,
+   "0.7": 1000
+  }
+ },
+ "S2": {
+  "verdict": "支持",
+  "dir_stage1": true,
+  "c1": true,
+  "cf_match": true,
+  "dir_stage2": true
+ },
+ "S3": {
+  "verdict": "不支持",
+  "counterexamples": [
+   {
+    "u": 0.3,
+    "rho": 0.5,
+    "u_x_gap": 0.15,
+    "fc_N2e5_max_n": 1.0
+   },
+   {
+    "u": 0.3,
+    "rho": 0.25,
+    "u_x_gap": 0.22499999999999998,
+    "fc_N2e5_max_n": 1.0
+   }
+  ],
+  "n_cells_exceed": 2
+ },
+ "S4": {
+  "verdict": "不支持",
+  "floors": [
+   {
+    "p_r": 0.3,
+    "f": 0.01,
+    "floor": 0.03333333333333333
+   },
+   {
+    "p_r": 0.3,
+    "f": 0.1,
+    "floor": 0.33333333333333337
+   },
+   {
+    "p_r": 0.5,
+    "f": 0.1,
+    "floor": 0.2
+   },
+   {
+    "p_r": 0.7,
+    "f": 0.1,
+    "floor": 0.14285714285714288
+   }
+  ],
+  "false_open": [
+   {
+    "p_r": 0.3,
+    "f": 0.1,
+    "floor": 0.33333333333333337,
+    "false_open_max": 1.0
+   },
+   {
+    "p_r": 0.5,
+    "f": 0.1,
+    "floor": 0.2,
+    "false_open_max": 1.0
+   },
+   {
+    "p_r": 0.7,
+    "f": 0.1,
+    "floor": 0.14285714285714288,
+    "false_open_max": 1.0
+   }
+  ]
+ },
+ "overall": "不确定"
+}

@@ -1,0 +1,46 @@
+{
+ "status": "DONE",
+ "run_started_at": "2026-12-24 06:22:12",
+ "carried_requests": 0,
+ "plan": [
+  [
+   "g54",
+   1
+  ],
+  [
+   "flash",
+   3
+  ],
+  [
+   "flash",
+   2
+  ],
+  [
+   "g54",
+   2
+  ]
+ ],
+ "updated_at": "2026-12-24 09:24:12",
+ "probes": {
+  "glm-5.3": {
+   "rc": 0,
+   "echo": "glm-5.3",
+   "error": null
+  },
+  "glm-4.7": {
+   "rc": 0,
+   "echo": "glm-5.3-flash",
+   "error": null
+  }
+ },
+ "last_segment": "judge_JB2_5a4a4f5a88",
+ "last_segment_done_at": "2026-12-24 09:24:12",
+ "pilot_done_at": "2026-12-24 06:24:45",
+ "pilot_judge_calls": 3,
+ "pilot_judge2_calls": 3,
+ "reason": "runner 异常退出 rc=1",
+ "segment": "gen_g54_r1",
+ "gen_done_at": "2026-12-24 08:23:27",
+ "judge_done_at": "2026-12-24 08:24:09",
+ "finished_at": "2026-12-24 09:24:12"
+}

@@ -1,0 +1,75 @@
+{
+ "M1_mu_star_flipped": {
+  "caught": true,
+  "by": "C1",
+  "violations": [
+   4
+  ]
+ },
+ "M2_FP_auditor_reversed": {
+  "caught": true,
+  "by": "C2",
+  "rate_mutant": 0.0,
+  "rate_clean_rerun": 1.0,
+  "final_mutant": [
+   0.9994024407083101,
+   0.00010237071530942143
+  ]
+ },
+ "M3_AI_sign_flip": {
+  "caught": true,
+  "by": "C3",
+  "trace": 0.0,
+  "det": -0.016920642440905322
+ },
+ "M4_basin_frac_tampered": {
+  "caught": true,
+  "by": "C4",
+  "hits": [
+   [
+    "rate",
+    "RD",
+    4
+   ]
+  ]
+ },
+ "M5_T_med_exceeds_Tmax": {
+  "caught": true,
+  "by": "C4",
+  "hits": [
+   [
+    "T_order",
+    "FP",
+    4,
+    3712.0,
+    10001.0,
+    4535.0,
+    4891.0
+   ],
+   [
+    "T_med_recalc",
+    "FP",
+    4
+   ]
+  ]
+ },
+ "M6_per_ic_conv_flag_flipped": {
+  "caught": true,
+  "by": "C4",
+  "hits": [
+   [
+    "rate",
+    "FP",
+    4
+   ],
+   [
+    "T_med_recalc",
+    "FP",
+    4
+   ]
+  ],
+  "cell": 3844,
+  "flipped_to": 0
+ },
+ "ALL_MUTATIONS_CAUGHT": true
+}

@@ -1,0 +1,69 @@
+{
+ "rows": [
+  {
+   "mutation": "M0",
+   "verdict": "A 复算:支持｜B 功效:支持（目标功效 80% 为实验假设）｜C 对手调度:探索完成",
+   "flipped_checks": [],
+   "elapsed_s": 20.118059158325195,
+   "baseline_checks_identical": true
+  },
+  {
+   "mutation": "M1",
+   "verdict": "A 复算:不支持｜B 功效:不支持（目标功效 80% 为实验假设）｜C 对手调度:探索完成",
+   "flipped_checks": [
+    "A1_paper_rounding",
+    "A2_d28a_normal_within_0.1pct",
+    "A3_exact_N_002_eq_1964",
+    "A4_exact_power_ge_target_no_smaller_N",
+    "B5_d28a_MC_0.78_at_N1934_within_tol"
+   ],
+   "elapsed_s": 9.231767892837524,
+   "baseline_checks_identical": false
+  },
+  {
+   "mutation": "M2",
+   "verdict": "A 复算:不支持｜B 功效:不支持（目标功效 80% 为实验假设）｜C 对手调度:探索完成",
+   "flipped_checks": [
+    "A2_d28a_normal_within_0.1pct",
+    "A3_exact_N_002_eq_1964",
+    "A4_exact_power_ge_target_no_smaller_N",
+    "B2_MC_power_matches_exact_within_3se",
+    "B5_d28a_MC_0.78_at_N1934_within_tol"
+   ],
+   "elapsed_s": 16.744165182113647,
+   "baseline_checks_identical": false
+  },
+  {
+   "mutation": "M3",
+   "verdict": "A 复算:支持｜B 功效:支持（目标功效 80% 为实验假设）｜C 对手调度:探索(内部核对未过)",
+   "flipped_checks": [
+    "C1_informed_reduces_cost_vs_uniform_under_R1"
+   ],
+   "elapsed_s": 19.904727935791016,
+   "baseline_checks_identical": false
+  },
+  {
+   "mutation": "M4",
+   "verdict": "A 复算:支持｜B 功效:不支持（目标功效 80% 为实验假设）｜C 对手调度:探索完成",
+   "flipped_checks": [
+    "B4_p0.8_MC_matches_exact_within_3se"
+   ],
+   "elapsed_s": 19.813008308410645,
+   "baseline_checks_identical": false
+  }
+ ],
+ "caught": {
+  "M0": true,
+  "M1": true,
+  "M2": true,
+  "M3": true,
+  "M4": true
+ },
+ "expectation": {
+  "M0": "不篡改（对照）",
+  "M1": "z_β→0：按 50% 功效规划",
+  "M2": "备择放到错误一侧 λ=λ̄−m",
+  "M3": "知情策略的放置随机打乱（对手变为不知情）",
+  "M4": "p=0.8 但检验阈值未乘 p̂"
+ }
+}

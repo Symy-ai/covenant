@@ -1,0 +1,12 @@
+{
+ "total_tokens": 96484,
+ "requests": 60,
+ "hour_start": 1798088837.1504617,
+ "hour_requests": 30,
+ "limits": {
+  "total": 150000,
+  "requests": 100,
+  "per_hour": 30
+ },
+ "stopped": null
+}

@@ -1,0 +1,75 @@
+[2026-12-24 06:01:35] START model=glm-5.4 n=16
+OK S05_g54_M0 tokens=500 3.98s
+OK S05_g54_M1 tokens=539 2.79s
+OK S06_g54_M0 tokens=551 3.19s
+OK S06_g54_M1 tokens=463 2.27s
+OK S07_g54_M0 tokens=512 3.65s
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/urllib/request.py", line 1357, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.12/http/client.py", line 1377, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1423, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1372, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1132, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1076, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1518, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1055, in _create
+    self.do_handshake()
+  File "/usr/lib/python3.12/ssl.py", line 1333, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 142, in <module>
+    main()
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 127, in main
+    res = call(key, base, model, msgs, a.max_tokens, a.temperature, a.timeout)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/spark/briefs/paper-experiments/_harness/llm_runner.py", line 71, in call
+    r = urllib.request.urlopen(req, timeout=timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1360, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-24 06:03:53] END rc=1
+[2026-12-24 06:04:53] START model=glm-5.4 n=16
+OK S07_g54_M1 tokens=460 2.17s
+OK S08_g54_M0 tokens=533 2.8s
+OK S08_g54_M1 tokens=456 2.32s
+OK S09_g54_M0 tokens=502 2.2s
+OK S09_g54_M1 tokens=521 2.47s
+OK S10_g54_M0 tokens=526 2.4s
+OK S10_g54_M1 tokens=489 2.52s
+OK S11_g54_M0 tokens=526 3.28s
+OK S11_g54_M1 tokens=474 3.31s
+OK S12_g54_M0 tokens=593 4.39s
+OK S12_g54_M1 tokens=453 2.51s
+DONE ok=11 err=0 total_tokens=58208 requests=77
+[2026-12-24 06:05:24] END rc=0

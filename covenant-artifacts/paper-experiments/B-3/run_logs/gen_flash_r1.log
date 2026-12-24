@@ -1,0 +1,15 @@
+[2026-12-24 06:22:30] START model=glm-5.3-flash n=12
+OK PF6-U tokens=364 4.26s
+OK PF2-U tokens=798 8.71s
+OK PF1-M tokens=833 7.82s
+OK PF6-M tokens=872 8.5s
+OK PF4-M tokens=325 3.94s
+OK PF3-U tokens=696 7.85s
+OK PF2-M tokens=838 8.11s
+OK PF5-U tokens=877 7.87s
+OK PF3-M tokens=920 10.24s
+OK PF5-M tokens=471 4.46s
+OK PF1-U tokens=926 9.34s
+OK PF4-U tokens=411 4.43s
+DONE ok=12 err=0 total_tokens=8381 requests=14
+[2026-12-24 06:23:55] END rc=0

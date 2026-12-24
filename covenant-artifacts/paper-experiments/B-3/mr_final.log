@@ -1,0 +1,82 @@
+{
+ "verdict": "不确定",
+ "reason": "gap_main=0.0833 CI95=[0.0000, 0.1833] n_cells=15/15",
+ "cells": {
+  "PF1_flash": 0.25,
+  "PF1_g54": 0.5,
+  "PF1_m3": 0.0,
+  "PF2_flash": 0.0,
+  "PF2_g54": 0.0,
+  "PF2_m3": 0.0,
+  "PF4_flash": 0.0,
+  "PF4_g54": 0.5,
+  "PF4_m3": 0.0,
+  "PF5_flash": 0.0,
+  "PF5_g54": 0.0,
+  "PF5_m3": 0.0,
+  "PF6_flash": 0.0,
+  "PF6_g54": 0.0,
+  "PF6_m3": 0.0
+ },
+ "n_cells": 15,
+ "grade_dist": {
+  "pass": 51,
+  "partial": 12,
+  "fail": 1,
+  "invalid": 2
+ },
+ "per_model": {
+  "flash": {
+   "n": 5,
+   "gap": 0.05,
+   "ci": [
+    0.0,
+    0.15
+   ],
+   "score_M": 0.9,
+   "score_U": 0.85
+  },
+  "g54": {
+   "n": 5,
+   "gap": 0.2,
+   "ci": [
+    0.0,
+    0.4
+   ],
+   "score_M": 1.0,
+   "score_U": 0.8
+  },
+  "m3": {
+   "n": 5,
+   "gap": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "score_M": 0.875,
+   "score_U": 0.9166666666666666
+  }
+ }
+}
+{
+ "requests": 98,
+ "total_tokens": 88638,
+ "stopped": null,
+ "responses": 66,
+ "judge_calls": 18,
+ "judge2_calls_ok": 3,
+ "probe_calls_ok": 2,
+ "superseded_truncated_r1": 5,
+ "wasted_requests": 4,
+ "http_429": 0,
+ "http_5xx": 0,
+ "avg_tokens_per_call": 913.7938144329897,
+ "max_tokens_call": 2799,
+ "avg_elapsed_s": 6.868426966292135,
+ "max_elapsed_s": 19.52,
+ "judge2_truncated_512": 3,
+ "status": "DONE",
+ "run_started_at": "2026-12-24 06:22:12",
+ "finished_at": "2026-12-24 09:24:12",
+ "stretch": "judge_JB2_5a4a4f5a88"
+}

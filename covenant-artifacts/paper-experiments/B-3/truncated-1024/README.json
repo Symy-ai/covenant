@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-24 08:34:35",
+ "archived_r1": [
+  "PF3-U_m3_r1",
+  "PF1-M_m3_r1",
+  "PF5-U_m3_r1",
+  "PF3-M_m3_r1",
+  "PF6-U_m3_r1"
+ ],
+ "kept_invalid_r2": [
+  "PF1-M_m3_r2",
+  "PF3-M_m3_r2"
+ ],
+ "completion_tokens": [
+  1024,
+  1024,
+  1024,
+  1024,
+  1024
+ ]
+}

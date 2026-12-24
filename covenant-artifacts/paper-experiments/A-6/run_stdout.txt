@@ -1,0 +1,15 @@
+[main] FP           39.7s
+[main] HEDGE        45.3s
+[main] RD          139.9s
+[main] LRD         142.2s
+[main] WF           73.2s
+[main] HEDGE_BR     44.2s
+[main] RD_BR        39.8s
+[sens] 10/70
+[sens] 20/70
+[sens] 30/70
+[sens] 40/70
+[sens] 50/70
+[sens] 60/70
+[sens] 70/70
+TOTAL 657.8s

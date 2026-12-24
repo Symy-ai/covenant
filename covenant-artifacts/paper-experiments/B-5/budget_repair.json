@@ -1,0 +1,7 @@
+{
+ "repaired_at": "2026-12-24 12:18:20",
+ "requests": 20,
+ "total_tokens": 48117,
+ "missing_usage_ids": [],
+ "hour_start_source": "run_pilot.log START 行 2026-12-24 12:07:02"
+}

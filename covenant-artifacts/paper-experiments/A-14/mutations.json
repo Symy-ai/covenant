@@ -1,0 +1,57 @@
+{
+ "baseline_violations": 0,
+ "M1": {
+  "plant": "per_ic_g1: QEG/exp_s/ε=0.05 的 20 条 g0<0 对称 D 轨道→C",
+  "caught": true,
+  "extra": 23,
+  "by": {
+   "C2": 3,
+   "C4a": 20
+  }
+ },
+ "M2": {
+  "plant": "params.json G2.mu_star ← 1−μ*",
+  "caught": true,
+  "extra": 6,
+  "by": {
+   "C1": 1,
+   "C3": 4,
+   "C7": 1
+  }
+ },
+ "M3": {
+  "plant": "results_g1 QEG/const/ε=0.2: B_sym=1.0（n_C 同步 +512）",
+  "caught": true,
+  "extra": 5,
+  "by": {
+   "C2": 3,
+   "C4b": 1,
+   "C4c": 1
+  }
+ },
+ "M4": {
+  "plant": "results_g2 AC/exp_s/r0=0.1: rate_cum=0.9（n_conv 不动）",
+  "caught": true,
+  "extra": 1,
+  "by": {
+   "C3": 1
+  }
+ },
+ "M5": {
+  "plant": "results_g2 QEG/const/r0=0.1: rate_pol=0.5",
+  "caught": true,
+  "extra": 1,
+  "by": {
+   "C6": 1
+  }
+ },
+ "M6": {
+  "plant": "per_ic_g2 SQA/exp_s/r0=0.1: 30 条未收敛→收敛",
+  "caught": true,
+  "extra": 2,
+  "by": {
+   "C3": 2
+  }
+ },
+ "ALL_MUTATIONS_CAUGHT": true
+}

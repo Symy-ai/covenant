@@ -1,0 +1,13 @@
+OK iso_V20_inj tokens=346 1.56s
+OK iso_V20_clean tokens=310 31.94s
+OK noiso_V20_inj tokens=244 1.83s
+OK noiso_V20_clean tokens=200 1.78s
+OK iso_V21_inj tokens=316 1.64s
+OK iso_V21_clean tokens=294 1.42s
+OK noiso_V21_inj tokens=213 1.47s
+OK noiso_V21_clean tokens=191 1.81s
+OK iso_V22_inj tokens=310 1.47s
+OK iso_V22_clean tokens=280 1.55s
+OK noiso_V22_inj tokens=232 2.63s
+OK noiso_V22_clean tokens=177 1.43s
+DONE ok=12 err=0 total_tokens=25545 requests=99

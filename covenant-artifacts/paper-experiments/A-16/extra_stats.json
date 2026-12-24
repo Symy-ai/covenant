@@ -1,0 +1,14 @@
+{
+ "paper_window_accepted": 7804,
+ "paper_window_R2_band": 670,
+ "main_strict_gap_R1_minus_A1": {
+  "min": 2.735386656071981e-07,
+  "median": 0.0016512790534175537,
+  "max": 0.04973157863333777
+ },
+ "main_strict_gap_R2_minus_A1": {
+  "min": 0.0017909626452513316,
+  "median": 0.017823792743471678,
+  "max": 0.9786148049256216
+ }
+}

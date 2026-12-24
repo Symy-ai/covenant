@@ -1,0 +1,65 @@
+{
+ "M0": {
+  "expected_flag": null,
+  "real_flag_value": true,
+  "mutated_flag_value": null,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_flipped": false
+ },
+ "M1": {
+  "expected_flag": "c1_exact_zero_T4",
+  "real_flag_value": true,
+  "mutated_flag_value": false,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "不成立（在本实验设定下）：见反例",
+  "verdict_flipped": true
+ },
+ "M2": {
+  "expected_flag": "c2_detail/fourth_gen_shape2/ok",
+  "real_flag_value": true,
+  "mutated_flag_value": false,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_flipped": false
+ },
+ "M3": {
+  "expected_flag": "c3_approx_conservative",
+  "real_flag_value": true,
+  "mutated_flag_value": false,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "不成立（在本实验设定下）：见反例",
+  "verdict_flipped": true
+ },
+ "M4": {
+  "expected_flag": "c1_exact_zero_T4",
+  "real_flag_value": true,
+  "mutated_flag_value": false,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "不成立（在本实验设定下）：见反例",
+  "verdict_flipped": true
+ },
+ "M5": {
+  "expected_flag": "c3_approx_conservative",
+  "real_flag_value": true,
+  "mutated_flag_value": false,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "不成立（在本实验设定下）：见反例",
+  "verdict_flipped": true
+ },
+ "M6": {
+  "expected_flag": "c2_approx_reproduces_paper",
+  "real_flag_value": false,
+  "mutated_flag_value": true,
+  "caught": true,
+  "verdict_real": "部分成立（在本实验设定下）：见不一致登记",
+  "verdict_mutated": "成立（在本实验设定下）",
+  "verdict_flipped": true
+ }
+}
